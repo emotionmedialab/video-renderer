@@ -1,0 +1,24 @@
+[
+  {
+    "id": "s2_city",
+    "sceneKey": "scene2",
+    "query": "Mainz cathedral",
+    "start": 9.3,
+    "end": 16.2,
+    "pexelsId": 35088681,
+    "file": "broll/s2_city.mp4",
+    "credit": "Alyona Nagel",
+    "pexelsUrl": "https://www.pexels.com/video/beautiful-view-of-mainz-cathedral-in-autumn-35088681/"
+  },
+  {
+    "id": "s5_vials",
+    "sceneKey": "scene5",
+    "query": "vaccine in a glass vial",
+    "start": 32.2,
+    "end": 36.6,
+    "pexelsId": 5893876,
+    "file": "broll/s5_vials.mp4",
+    "credit": "Artem Podrez",
+    "pexelsUrl": "https://www.pexels.com/video/vaccine-in-a-glass-vial-5893876/"
+  }
+]

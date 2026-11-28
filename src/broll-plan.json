@@ -1,0 +1,18 @@
+[
+ {
+  "id": "s2_city",
+  "sceneKey": "scene2",
+  "query": "Mainz cathedral",
+  "start": 9.3,
+  "end": 16.2,
+  "pexelsId": 35088681
+ },
+ {
+  "id": "s5_vials",
+  "sceneKey": "scene5",
+  "query": "vaccine in a glass vial",
+  "start": 32.2,
+  "end": 36.6,
+  "pexelsId": 5893876
+ }
+]

@@ -1,0 +1,191 @@
+{
+ "composition": "BiontechArifeShort",
+ "compFile": "src/BiontechArifeShort.tsx",
+ "chunk": 1,
+ "kit": [
+  "src/kit/arife1.tsx"
+ ],
+ "scenes": [
+  {
+   "n": 1,
+   "title": "coin seeds the ARIFE block",
+   "peakFrame": 208,
+   "world": "red",
+   "hero": "white ARIFE block",
+   "supports": [
+    "ink €120,000 SHARE CAPITAL coin standing on it"
+   ],
+   "move": "fall-and-squash",
+   "note": "two founders drop in from depth; on '120,000' an ink coin drops between them and squashes (camera pushes in with the fall); SHARE CAPITAL prints on it; on 'And' they step out; on 'new' the white block rises under the coin and lifts it (camera cranes up); ARIFE lands on its face",
+   "camera": [
+    {
+     "cue": "120,000",
+     "after": 0
+    },
+    {
+     "cue": "new",
+     "after": 0
+    }
+   ],
+   "movers": [
+    {
+     "what": "founders drop in",
+     "ms": 0,
+     "durMs": 600
+    },
+    {
+     "what": "coin drops + squash (push)",
+     "ms": 1470,
+     "durMs": 700
+    },
+    {
+     "what": "SHARE CAPITAL prints",
+     "cue": "share",
+     "after": 0,
+     "durMs": 380
+    },
+    {
+     "what": "founders step out",
+     "cue": "And",
+     "after": 0,
+     "durMs": 400
+    },
+    {
+     "what": "block rises, lifts coin (crane)",
+     "ms": 5320,
+     "durMs": 800
+    },
+    {
+     "what": "ARIFE lands",
+     "ms": 6200,
+     "durMs": 450
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "title": "Arife rises next to BioNTech in Mainz",
+   "peakFrame": 480,
+   "world": "ink",
+   "hero": "BIONTECH tower + ARIFE SE building on the MAINZ slab",
+   "supports": [
+    "SEP 1, 2026"
+   ],
+   "move": "NEW: building-springs-up",
+   "note": "the two founders' names drop; on 'founded' the white Arife building springs up out of the ground slab (names retire); ARIFE SE prints; SEP 1, 2026 drops; on 'Mainz' MAINZ prints on the slab as the camera pulls back; on 'same city' BioNTech's taller tower rises at left while Arife steps right",
+   "camera": [
+    {
+     "cue": "Mainz,",
+     "after": 7585
+    }
+   ],
+   "movers": [
+    {
+     "what": "UĞUR ŞAHIN drops",
+     "cue": "Uğur",
+     "after": 7585,
+     "durMs": 300
+    },
+    {
+     "what": "ÖZLEM TÜRECI drops",
+     "cue": "Özlem",
+     "after": 7585,
+     "durMs": 300
+    },
+    {
+     "what": "ARIFE SE prints",
+     "cue": "Arife",
+     "after": 9310,
+     "durMs": 380
+    },
+    {
+     "what": "SEP 1, 2026 drops",
+     "cue": "September 1,",
+     "after": 7585,
+     "durMs": 300
+    },
+    {
+     "what": "MAINZ prints (pull-back)",
+     "cue": "Mainz,",
+     "after": 7585,
+     "durMs": 900
+    },
+    {
+     "what": "slab springs in",
+     "ms": 8950,
+     "durMs": 500
+    },
+    {
+     "what": "Arife building springs up",
+     "ms": 9260,
+     "durMs": 700
+    },
+    {
+     "what": "BioNTech tower rises, Arife steps right",
+     "ms": 14440,
+     "durMs": 700
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "title": "the CEO seat changes hands",
+   "peakFrame": 765,
+   "world": "red",
+   "hero": "BIONTECH CEO chair with the ink Oelkers figure in it",
+   "supports": [
+    "GUIDO OELKERS / FROM SOBI",
+    "FEB 1, 2027"
+   ],
+   "move": "NEW: seat-changes-hands",
+   "note": "the chair springs in with Şahin seated and Türeci beside it; on 'leave' both hop out to the left, gone; BY END OF 2026 drops then retires; on 'Guido' the ink figure walks in from the right; on 'seat' he jumps into the chair and squashes (camera pushes in with the jump); FEB 1, 2027 drops",
+   "camera": [
+    {
+     "cue": "seat",
+     "after": 16200
+    }
+   ],
+   "movers": [
+    {
+     "what": "chair + founders spring in",
+     "ms": 16420,
+     "durMs": 600
+    },
+    {
+     "what": "founders hop out",
+     "cue": "leave",
+     "after": 16200,
+     "durMs": 760
+    },
+    {
+     "what": "BY END OF 2026 drops",
+     "cue": "end of",
+     "after": 16200,
+     "durMs": 300
+    },
+    {
+     "what": "Oelkers walks in + name",
+     "ms": 20370,
+     "durMs": 700
+    },
+    {
+     "what": "FROM SOBI prints",
+     "cue": "Sobi",
+     "after": 16200,
+     "durMs": 380
+    },
+    {
+     "what": "jump into the seat (push)",
+     "ms": 22370,
+     "durMs": 700
+    },
+    {
+     "what": "FEB 1, 2027 drops",
+     "cue": "February",
+     "after": 16200,
+     "durMs": 300
+    }
+   ]
+  }
+ ]
+}

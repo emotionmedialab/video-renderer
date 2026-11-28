@@ -1,0 +1,35 @@
+{
+  "name": "The Catalyst Brief",
+  "format": "vertical",
+  "captions": {
+    "color": "#0D1117",
+    "background": "#ffffff"
+  },
+  "corrections": [
+    {
+      "pattern": "\\b(the\\s+)?catalyst\\s*brief\\b",
+      "flags": "gi",
+      "right": "The Catalyst Brief"
+    },
+    {
+      "pattern": "\\bUrshahin\\b",
+      "flags": "gi",
+      "right": "Uğur Şahin"
+    },
+    {
+      "pattern": "\\bOzdam\\b",
+      "flags": "gi",
+      "right": "Özlem"
+    },
+    {
+      "pattern": "\\bTureji\\b",
+      "flags": "gi",
+      "right": "Türeci"
+    },
+    {
+      "pattern": "\\bUrkers\\b",
+      "flags": "gi",
+      "right": "Oelkers"
+    }
+  ]
+}

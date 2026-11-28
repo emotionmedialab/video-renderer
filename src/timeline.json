@@ -1,0 +1,845 @@
+{
+  "durationMs": 48000,
+  "fps": 30,
+  "meta": {
+    "title": "BioNTech's founders split the bet",
+    "intro": "Two cofounders, a new company, the same city",
+    "cta": "Subscribe free: signal over noise."
+  },
+  "sections": [
+    {
+      "index": 0,
+      "title": "The new name",
+      "startMs": 140
+    },
+    {
+      "index": 1,
+      "title": "The founding",
+      "startMs": 7586
+    },
+    {
+      "index": 2,
+      "title": "The succession",
+      "startMs": 16720
+    },
+    {
+      "index": 3,
+      "title": "The split",
+      "startMs": 26011
+    },
+    {
+      "index": 4,
+      "title": "The signal",
+      "startMs": 36942
+    }
+  ],
+  "beats": [
+    {
+      "index": 0,
+      "sectionIndex": 0,
+      "section": "The new name",
+      "text": "Two co-founders. 120,000 euros of share capital. And a new name… Arife.",
+      "cue": {
+        "type": "stat",
+        "raw": "€120,000 | share capital",
+        "value": "€120,000",
+        "label": "share capital"
+      },
+      "startMs": 140,
+      "endMs": 7586
+    },
+    {
+      "index": 1,
+      "sectionIndex": 1,
+      "section": "The founding",
+      "text": "Uğur Şahin and Özlem Türeci founded Arife SE on September 1, 2026, in Mainz. The same city as BioNTech.",
+      "cue": null,
+      "startMs": 7586,
+      "endMs": 16720
+    },
+    {
+      "index": 2,
+      "sectionIndex": 2,
+      "section": "The succession",
+      "text": "They will both leave BioNTech by the end of this year to run it. Guido Oelkers from Sobi takes the CEO seat on February 1, 2027.",
+      "cue": null,
+      "startMs": 16720,
+      "endMs": 26011
+    },
+    {
+      "index": 3,
+      "sectionIndex": 3,
+      "section": "The split",
+      "text": "BioNTech will hand selected mRNA technology to Arife in exchange for a minority stake. The vaccine franchise stays at the parent. The frontier bets move next door.",
+      "cue": null,
+      "startMs": 26011,
+      "endMs": 36942
+    },
+    {
+      "index": 4,
+      "sectionIndex": 4,
+      "section": "The signal",
+      "text": "One founder duo, two mRNA cap tables, 20 minutes' walk apart. That's this week's structural signal in The Catalyst Brief. Subscribe free: signal over noise.",
+      "cue": {
+        "type": "emphasize",
+        "raw": "\"two mRNA cap tables\"",
+        "phrase": "two mRNA cap tables"
+      },
+      "startMs": 36942,
+      "endMs": 48000
+    }
+  ],
+  "words": [
+    {
+      "raw": "Two",
+      "beat": 0,
+      "startMs": 140,
+      "endMs": 420
+    },
+    {
+      "raw": "co-founders.",
+      "beat": 0,
+      "startMs": 420,
+      "endMs": 1850
+    },
+    {
+      "raw": "120,000",
+      "beat": 0,
+      "startMs": 1850,
+      "endMs": 3540
+    },
+    {
+      "raw": "euros",
+      "beat": 0,
+      "startMs": 3540,
+      "endMs": 3890
+    },
+    {
+      "raw": "of",
+      "beat": 0,
+      "startMs": 3890,
+      "endMs": 4070
+    },
+    {
+      "raw": "share",
+      "beat": 0,
+      "startMs": 4070,
+      "endMs": 4380
+    },
+    {
+      "raw": "capital.",
+      "beat": 0,
+      "startMs": 4380,
+      "endMs": 5060
+    },
+    {
+      "raw": "And",
+      "beat": 0,
+      "startMs": 5060,
+      "endMs": 5330
+    },
+    {
+      "raw": "a",
+      "beat": 0,
+      "startMs": 5330,
+      "endMs": 5440
+    },
+    {
+      "raw": "new",
+      "beat": 0,
+      "startMs": 5440,
+      "endMs": 5690
+    },
+    {
+      "raw": "name…",
+      "beat": 0,
+      "startMs": 5690,
+      "endMs": 6114
+    },
+    {
+      "raw": "Arife.",
+      "beat": 0,
+      "startMs": 6600,
+      "endMs": 7440
+    },
+    {
+      "raw": "Uğur",
+      "beat": 1,
+      "startMs": 7586,
+      "endMs": 7850
+    },
+    {
+      "raw": "Şahin",
+      "beat": 1,
+      "startMs": 7850,
+      "endMs": 7900
+    },
+    {
+      "raw": "and",
+      "beat": 1,
+      "startMs": 8300,
+      "endMs": 8300
+    },
+    {
+      "raw": "Özlem",
+      "beat": 1,
+      "startMs": 8450,
+      "endMs": 8710
+    },
+    {
+      "raw": "Türeci",
+      "beat": 1,
+      "startMs": 8710,
+      "endMs": 9310
+    },
+    {
+      "raw": "founded",
+      "beat": 1,
+      "startMs": 9310,
+      "endMs": 10030
+    },
+    {
+      "raw": "Arife",
+      "beat": 1,
+      "startMs": 10030,
+      "endMs": 10530
+    },
+    {
+      "raw": "SE",
+      "beat": 1,
+      "startMs": 10530,
+      "endMs": 11120
+    },
+    {
+      "raw": "on",
+      "beat": 1,
+      "startMs": 11120,
+      "endMs": 11270
+    },
+    {
+      "raw": "September",
+      "beat": 1,
+      "startMs": 11270,
+      "endMs": 11990
+    },
+    {
+      "raw": "1,",
+      "beat": 1,
+      "startMs": 11990,
+      "endMs": 12430
+    },
+    {
+      "raw": "2026,",
+      "beat": 1,
+      "startMs": 12430,
+      "endMs": 13360
+    },
+    {
+      "raw": "in",
+      "beat": 1,
+      "startMs": 13360,
+      "endMs": 13650
+    },
+    {
+      "raw": "Mainz.",
+      "beat": 1,
+      "startMs": 13650,
+      "endMs": 14570
+    },
+    {
+      "raw": "The",
+      "beat": 1,
+      "startMs": 14576,
+      "endMs": 14640
+    },
+    {
+      "raw": "same",
+      "beat": 1,
+      "startMs": 14640,
+      "endMs": 14880
+    },
+    {
+      "raw": "city",
+      "beat": 1,
+      "startMs": 14880,
+      "endMs": 15200
+    },
+    {
+      "raw": "as",
+      "beat": 1,
+      "startMs": 15200,
+      "endMs": 15430
+    },
+    {
+      "raw": "BioNTech.",
+      "beat": 1,
+      "startMs": 15430,
+      "endMs": 16720
+    },
+    {
+      "raw": "They",
+      "beat": 2,
+      "startMs": 16720,
+      "endMs": 17010
+    },
+    {
+      "raw": "will",
+      "beat": 2,
+      "startMs": 17010,
+      "endMs": 17280
+    },
+    {
+      "raw": "both",
+      "beat": 2,
+      "startMs": 17280,
+      "endMs": 17530
+    },
+    {
+      "raw": "leave",
+      "beat": 2,
+      "startMs": 17530,
+      "endMs": 17860
+    },
+    {
+      "raw": "BioNTech",
+      "beat": 2,
+      "startMs": 17860,
+      "endMs": 18390
+    },
+    {
+      "raw": "by",
+      "beat": 2,
+      "startMs": 18390,
+      "endMs": 18550
+    },
+    {
+      "raw": "the",
+      "beat": 2,
+      "startMs": 18550,
+      "endMs": 18720
+    },
+    {
+      "raw": "end",
+      "beat": 2,
+      "startMs": 18720,
+      "endMs": 18920
+    },
+    {
+      "raw": "of",
+      "beat": 2,
+      "startMs": 18920,
+      "endMs": 19070
+    },
+    {
+      "raw": "this",
+      "beat": 2,
+      "startMs": 19070,
+      "endMs": 19320
+    },
+    {
+      "raw": "year",
+      "beat": 2,
+      "startMs": 19320,
+      "endMs": 19590
+    },
+    {
+      "raw": "to",
+      "beat": 2,
+      "startMs": 19590,
+      "endMs": 19720
+    },
+    {
+      "raw": "run",
+      "beat": 2,
+      "startMs": 19720,
+      "endMs": 19910
+    },
+    {
+      "raw": "it.",
+      "beat": 2,
+      "startMs": 19910,
+      "endMs": 20320
+    },
+    {
+      "raw": "Guido",
+      "beat": 2,
+      "startMs": 20468,
+      "endMs": 20740
+    },
+    {
+      "raw": "Oelkers",
+      "beat": 2,
+      "startMs": 20740,
+      "endMs": 21250
+    },
+    {
+      "raw": "from",
+      "beat": 2,
+      "startMs": 21250,
+      "endMs": 21590
+    },
+    {
+      "raw": "Sobi",
+      "beat": 2,
+      "startMs": 21590,
+      "endMs": 21920
+    },
+    {
+      "raw": "takes",
+      "beat": 2,
+      "startMs": 21920,
+      "endMs": 22390
+    },
+    {
+      "raw": "the",
+      "beat": 2,
+      "startMs": 22390,
+      "endMs": 22610
+    },
+    {
+      "raw": "CEO",
+      "beat": 2,
+      "startMs": 22610,
+      "endMs": 22850
+    },
+    {
+      "raw": "seat",
+      "beat": 2,
+      "startMs": 22850,
+      "endMs": 23190
+    },
+    {
+      "raw": "on",
+      "beat": 2,
+      "startMs": 23190,
+      "endMs": 23410
+    },
+    {
+      "raw": "February",
+      "beat": 2,
+      "startMs": 23410,
+      "endMs": 24050
+    },
+    {
+      "raw": "1,",
+      "beat": 2,
+      "startMs": 24050,
+      "endMs": 24660
+    },
+    {
+      "raw": "2027.",
+      "beat": 2,
+      "startMs": 24660,
+      "endMs": 26010
+    },
+    {
+      "raw": "BioNTech",
+      "beat": 3,
+      "startMs": 26011,
+      "endMs": 26450
+    },
+    {
+      "raw": "will",
+      "beat": 3,
+      "startMs": 26450,
+      "endMs": 26700
+    },
+    {
+      "raw": "hand",
+      "beat": 3,
+      "startMs": 26700,
+      "endMs": 27000
+    },
+    {
+      "raw": "selected",
+      "beat": 3,
+      "startMs": 27000,
+      "endMs": 27600
+    },
+    {
+      "raw": "mRNA",
+      "beat": 3,
+      "startMs": 27600,
+      "endMs": 28020
+    },
+    {
+      "raw": "technology",
+      "beat": 3,
+      "startMs": 28020,
+      "endMs": 28890
+    },
+    {
+      "raw": "to",
+      "beat": 3,
+      "startMs": 28890,
+      "endMs": 29060
+    },
+    {
+      "raw": "Arife",
+      "beat": 3,
+      "startMs": 29060,
+      "endMs": 29470
+    },
+    {
+      "raw": "in",
+      "beat": 3,
+      "startMs": 29470,
+      "endMs": 29640
+    },
+    {
+      "raw": "exchange",
+      "beat": 3,
+      "startMs": 29640,
+      "endMs": 30320
+    },
+    {
+      "raw": "for",
+      "beat": 3,
+      "startMs": 30320,
+      "endMs": 30570
+    },
+    {
+      "raw": "a",
+      "beat": 3,
+      "startMs": 30570,
+      "endMs": 30650
+    },
+    {
+      "raw": "minority",
+      "beat": 3,
+      "startMs": 30650,
+      "endMs": 31320
+    },
+    {
+      "raw": "stake.",
+      "beat": 3,
+      "startMs": 31320,
+      "endMs": 32130
+    },
+    {
+      "raw": "The",
+      "beat": 3,
+      "startMs": 32130,
+      "endMs": 32260
+    },
+    {
+      "raw": "vaccine",
+      "beat": 3,
+      "startMs": 32260,
+      "endMs": 32750
+    },
+    {
+      "raw": "franchise",
+      "beat": 3,
+      "startMs": 32750,
+      "endMs": 33280
+    },
+    {
+      "raw": "stays",
+      "beat": 3,
+      "startMs": 33280,
+      "endMs": 33640
+    },
+    {
+      "raw": "at",
+      "beat": 3,
+      "startMs": 33640,
+      "endMs": 33770
+    },
+    {
+      "raw": "the",
+      "beat": 3,
+      "startMs": 33770,
+      "endMs": 34000
+    },
+    {
+      "raw": "parent.",
+      "beat": 3,
+      "startMs": 34000,
+      "endMs": 34760
+    },
+    {
+      "raw": "The",
+      "beat": 3,
+      "startMs": 34762,
+      "endMs": 34880
+    },
+    {
+      "raw": "frontier",
+      "beat": 3,
+      "startMs": 34880,
+      "endMs": 35450
+    },
+    {
+      "raw": "bets",
+      "beat": 3,
+      "startMs": 35450,
+      "endMs": 35740
+    },
+    {
+      "raw": "move",
+      "beat": 3,
+      "startMs": 35740,
+      "endMs": 36030
+    },
+    {
+      "raw": "next",
+      "beat": 3,
+      "startMs": 36030,
+      "endMs": 36320
+    },
+    {
+      "raw": "door.",
+      "beat": 3,
+      "startMs": 36320,
+      "endMs": 36880
+    },
+    {
+      "raw": "One",
+      "beat": 4,
+      "startMs": 36942,
+      "endMs": 37170
+    },
+    {
+      "raw": "founder",
+      "beat": 4,
+      "startMs": 37170,
+      "endMs": 37860
+    },
+    {
+      "raw": "duo,",
+      "beat": 4,
+      "startMs": 37860,
+      "endMs": 38340
+    },
+    {
+      "raw": "two",
+      "beat": 4,
+      "startMs": 38340,
+      "endMs": 38630
+    },
+    {
+      "raw": "mRNA",
+      "beat": 4,
+      "startMs": 38630,
+      "endMs": 39020
+    },
+    {
+      "raw": "cap",
+      "beat": 4,
+      "startMs": 39020,
+      "endMs": 39310
+    },
+    {
+      "raw": "tables,",
+      "beat": 4,
+      "startMs": 39310,
+      "endMs": 40290
+    },
+    {
+      "raw": "20",
+      "beat": 4,
+      "startMs": 40290,
+      "endMs": 40480
+    },
+    {
+      "raw": "minutes'",
+      "beat": 4,
+      "startMs": 40480,
+      "endMs": 40860
+    },
+    {
+      "raw": "walk",
+      "beat": 4,
+      "startMs": 40860,
+      "endMs": 41070
+    },
+    {
+      "raw": "apart.",
+      "beat": 4,
+      "startMs": 41070,
+      "endMs": 41520
+    },
+    {
+      "raw": "That's",
+      "beat": 4,
+      "startMs": 42100,
+      "endMs": 42110
+    },
+    {
+      "raw": "this",
+      "beat": 4,
+      "startMs": 42250,
+      "endMs": 42250
+    },
+    {
+      "raw": "week's",
+      "beat": 4,
+      "startMs": 42420,
+      "endMs": 42590
+    },
+    {
+      "raw": "structural",
+      "beat": 4,
+      "startMs": 42590,
+      "endMs": 43280
+    },
+    {
+      "raw": "signal",
+      "beat": 4,
+      "startMs": 43280,
+      "endMs": 43690
+    },
+    {
+      "raw": "in",
+      "beat": 4,
+      "startMs": 43690,
+      "endMs": 43860
+    },
+    {
+      "raw": "The",
+      "beat": 4,
+      "startMs": 43860,
+      "endMs": 44020
+    },
+    {
+      "raw": "Catalyst",
+      "beat": 4,
+      "startMs": 44020,
+      "endMs": 44640
+    },
+    {
+      "raw": "Brief.",
+      "beat": 4,
+      "startMs": 44640,
+      "endMs": 45250
+    },
+    {
+      "raw": "Subscribe",
+      "beat": 4,
+      "startMs": 45250,
+      "endMs": 45640
+    },
+    {
+      "raw": "free:",
+      "beat": 4,
+      "startMs": 45640,
+      "endMs": 46000
+    },
+    {
+      "raw": "signal",
+      "beat": 4,
+      "startMs": 46480,
+      "endMs": 47100
+    },
+    {
+      "raw": "over",
+      "beat": 4,
+      "startMs": 47100,
+      "endMs": 47430
+    },
+    {
+      "raw": "noise.",
+      "beat": 4,
+      "startMs": 47430,
+      "endMs": 48000
+    }
+  ],
+  "captions": [
+    {
+      "text": "Two co-founders.",
+      "startMs": 140,
+      "endMs": 1850
+    },
+    {
+      "text": "120,000 euros of share capital.",
+      "startMs": 1850,
+      "endMs": 5060
+    },
+    {
+      "text": "And a new name… Arife.",
+      "startMs": 5060,
+      "endMs": 7586
+    },
+    {
+      "text": "Uğur Şahin and Özlem Türeci founded Arife",
+      "startMs": 7586,
+      "endMs": 10530
+    },
+    {
+      "text": "SE on September 1, 2026, in Mainz.",
+      "startMs": 10530,
+      "endMs": 14576
+    },
+    {
+      "text": "The same city as BioNTech.",
+      "startMs": 14576,
+      "endMs": 16720
+    },
+    {
+      "text": "They will both leave BioNTech by the end of",
+      "startMs": 16720,
+      "endMs": 19070
+    },
+    {
+      "text": "this year to run it.",
+      "startMs": 19070,
+      "endMs": 20468
+    },
+    {
+      "text": "Guido Oelkers from Sobi takes the CEO seat",
+      "startMs": 20468,
+      "endMs": 23190
+    },
+    {
+      "text": "on February 1, 2027.",
+      "startMs": 23190,
+      "endMs": 26011
+    },
+    {
+      "text": "BioNTech will hand selected mRNA technology",
+      "startMs": 26011,
+      "endMs": 28890
+    },
+    {
+      "text": "to Arife in exchange for a minority stake.",
+      "startMs": 28890,
+      "endMs": 32130
+    },
+    {
+      "text": "The vaccine franchise stays at the parent.",
+      "startMs": 32130,
+      "endMs": 34762
+    },
+    {
+      "text": "The frontier bets move next door.",
+      "startMs": 34762,
+      "endMs": 36942
+    },
+    {
+      "text": "One founder duo, two mRNA cap tables, 20 minutes'",
+      "startMs": 36942,
+      "endMs": 40860
+    },
+    {
+      "text": "walk apart.",
+      "startMs": 40860,
+      "endMs": 42100
+    },
+    {
+      "text": "That's this week's structural signal in The",
+      "startMs": 42100,
+      "endMs": 44020
+    },
+    {
+      "text": "Catalyst Brief.",
+      "startMs": 44020,
+      "endMs": 45250
+    },
+    {
+      "text": "Subscribe free: signal over noise.",
+      "startMs": 45250,
+      "endMs": 48400
+    }
+  ]
+}

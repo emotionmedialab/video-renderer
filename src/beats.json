@@ -1,0 +1,46 @@
+[
+  {
+    "index": 0,
+    "sectionIndex": 0,
+    "section": "The new name",
+    "text": "Two co-founders. 120,000 euros of share capital. And a new name… Arife.",
+    "cue": {
+      "type": "stat",
+      "raw": "€120,000 | share capital",
+      "value": "€120,000",
+      "label": "share capital"
+    }
+  },
+  {
+    "index": 1,
+    "sectionIndex": 1,
+    "section": "The founding",
+    "text": "Uğur Şahin and Özlem Türeci founded Arife SE on September 1, 2026, in Mainz. The same city as BioNTech.",
+    "cue": null
+  },
+  {
+    "index": 2,
+    "sectionIndex": 2,
+    "section": "The succession",
+    "text": "They will both leave BioNTech by the end of this year to run it. Guido Oelkers from Sobi takes the CEO seat on February 1, 2027.",
+    "cue": null
+  },
+  {
+    "index": 3,
+    "sectionIndex": 3,
+    "section": "The split",
+    "text": "BioNTech will hand selected mRNA technology to Arife in exchange for a minority stake. The vaccine franchise stays at the parent. The frontier bets move next door.",
+    "cue": null
+  },
+  {
+    "index": 4,
+    "sectionIndex": 4,
+    "section": "The signal",
+    "text": "One founder duo, two mRNA cap tables, 20 minutes' walk apart. That's this week's structural signal in The Catalyst Brief. Subscribe free: signal over noise.",
+    "cue": {
+      "type": "emphasize",
+      "raw": "\"two mRNA cap tables\"",
+      "phrase": "two mRNA cap tables"
+    }
+  }
+]

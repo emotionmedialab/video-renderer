@@ -1,0 +1,152 @@
+{
+ "composition": "BiontechArifeShort",
+ "compFile": "src/BiontechArifeShort.tsx",
+ "chunk": 2,
+ "kit": [
+  "src/kit/arife2.tsx"
+ ],
+ "scenes": [
+  {
+   "n": 4,
+   "title": "mRNA down, a minority wedge up",
+   "peakFrame": 935,
+   "world": "paper",
+   "hero": "BIONTECH block over the ARIFE disc with the red mRNA capsule seated on it",
+   "supports": [
+    "ink wedge sitting flush on the block's top",
+    "MINORITY STAKE IN ARIFE printed on the block"
+   ],
+   "move": "camera-pull-to-icon",
+   "note": "the ink BIONTECH block springs in; the ARIFE disc springs in below on 'hand'; on 'mRNA' a red capsule slides out under the block; on 'Arife' it drops into the disc and squashes; on 'exchange' a thin wedge breaks out of the disc, swings up round the block's right side, turning flat-side down, and lands on its top (camera pulls back with it); MINORITY STAKE IN ARIFE prints on the block's face",
+   "camera": [
+    {
+     "ms": 29190
+    }
+   ],
+   "movers": [
+    {
+     "what": "block springs in",
+     "ms": 25760,
+     "durMs": 600
+    },
+    {
+     "what": "disc springs in",
+     "ms": 26550,
+     "durMs": 600
+    },
+    {
+     "what": "capsule slides out",
+     "ms": 27450,
+     "durMs": 500
+    },
+    {
+     "what": "capsule drops into disc",
+     "ms": 28640,
+     "durMs": 600
+    },
+    {
+     "what": "wedge arcs up, lands on block (pull-back)",
+     "cue": "exchange",
+     "after": 25620,
+     "durMs": 800
+    },
+    {
+     "what": "MINORITY STAKE IN ARIFE prints on block",
+     "ms": 30350,
+     "durMs": 300
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "title": "vaccines stay, bets hop next door",
+   "peakFrame": 1100,
+   "world": "ink",
+   "hero": "BIONTECH and ARIFE SE buildings on the MAINZ slab (scene 2 seats)",
+   "supports": [
+    "VACCINES vial on BioNTech's roof",
+    "FRONTIER BETS (red chips now at Arife)"
+   ],
+   "move": "NEW: bets-hop-next-door",
+   "note": "callback: the scene 2 city springs back in on its seats; on 'stays' a VACCINES vial lands on BioNTech's roof and squashes; three red chips pop up in front of BioNTech; FRONTIER BETS drops; on 'bets' the chips hop one after another to Arife's door (camera pushes in with them)",
+   "camera": [
+    {
+     "cue": "bets",
+     "after": 32120
+    }
+   ],
+   "movers": [
+    {
+     "what": "city springs back in",
+     "ms": 32070,
+     "durMs": 600
+    },
+    {
+     "what": "vial lands on roof",
+     "ms": 32680,
+     "durMs": 600
+    },
+    {
+     "what": "chips pop up",
+     "ms": 33900,
+     "durMs": 500
+    },
+    {
+     "what": "FRONTIER BETS drops",
+     "cue": "frontier",
+     "after": 32120,
+     "durMs": 300
+    },
+    {
+     "what": "chips hop next door (push)",
+     "cue": "bets",
+     "after": 32120,
+     "durMs": 940
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "title": "one duo, two cap tables",
+   "peakFrame": 1245,
+   "world": "red",
+   "hero": "BIONTECH and ARIFE cap-table discs",
+   "supports": [
+    "founder duo",
+    "SAME CITY · MAINZ plate"
+   ],
+   "move": "NEW: duo-splits-two-tables",
+   "note": "the founder duo drops on its plate on 'duo' and squashes; on 'two' two cap-table discs spring out of it, BIONTECH up, ARIFE down; SAME CITY · MAINZ prints on the plate on 'cap'; on '20' the tables part further as the camera pulls back",
+   "camera": [
+    {
+     "cue": "20",
+     "after": 36940
+    }
+   ],
+   "movers": [
+    {
+     "what": "duo drops + squash",
+     "ms": 37480,
+     "durMs": 600
+    },
+    {
+     "what": "tables spring out",
+     "ms": 38220,
+     "durMs": 700
+    },
+    {
+     "what": "SAME CITY · MAINZ prints",
+     "cue": "cap",
+     "after": 36940,
+     "durMs": 380
+    },
+    {
+     "what": "tables part (pull-back)",
+     "cue": "20",
+     "after": 36940,
+     "durMs": 800
+    }
+   ]
+  }
+ ]
+}

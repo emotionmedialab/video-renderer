@@ -1,0 +1,247 @@
+[
+ {
+  "label": "seed: coin lands",
+  "phrase": "120,000",
+  "after": 0,
+  "expect": 1850,
+  "blockFrom": 0
+ },
+ {
+  "label": "seed: SHARE CAPITAL",
+  "phrase": "share",
+  "after": 0,
+  "expect": 4070,
+  "blockFrom": 0
+ },
+ {
+  "label": "seed: founders out",
+  "phrase": "And",
+  "after": 0,
+  "expect": 5060,
+  "blockFrom": 0
+ },
+ {
+  "label": "seed: block rises",
+  "phrase": "new",
+  "after": 0,
+  "expect": 5440,
+  "blockFrom": 0
+ },
+ {
+  "label": "city: Ugur",
+  "phrase": "Uğur",
+  "after": 7585,
+  "expect": 7590,
+  "blockFrom": 7585
+ },
+ {
+  "label": "city: Ozlem",
+  "phrase": "Özlem",
+  "after": 7585,
+  "expect": 8450,
+  "blockFrom": 7585
+ },
+ {
+  "label": "city: founded",
+  "phrase": "founded",
+  "after": 7585,
+  "expect": 9310,
+  "blockFrom": 7585
+ },
+ {
+  "label": "city: ARIFE SE",
+  "phrase": "Arife",
+  "after": 9310,
+  "expect": 10030,
+  "blockFrom": 7585
+ },
+ {
+  "label": "city: date",
+  "phrase": "September 1,",
+  "after": 7585,
+  "expect": 11270,
+  "blockFrom": 7585
+ },
+ {
+  "label": "city: MAINZ",
+  "phrase": "Mainz,",
+  "after": 7585,
+  "expect": 13650,
+  "blockFrom": 7585
+ },
+ {
+  "label": "city: BioNTech rises",
+  "phrase": "same city",
+  "after": 7585,
+  "expect": 14640,
+  "blockFrom": 7585
+ },
+ {
+  "label": "seat: they",
+  "phrase": "They",
+  "after": 16200,
+  "expect": 16720,
+  "blockFrom": 16200
+ },
+ {
+  "label": "seat: leave",
+  "phrase": "leave",
+  "after": 16200,
+  "expect": 17530,
+  "blockFrom": 16200
+ },
+ {
+  "label": "seat: end of",
+  "phrase": "end of",
+  "after": 16200,
+  "expect": 18720,
+  "blockFrom": 16200
+ },
+ {
+  "label": "seat: Guido",
+  "phrase": "Guido",
+  "after": 16200,
+  "expect": 20470,
+  "blockFrom": 16200
+ },
+ {
+  "label": "seat: Sobi",
+  "phrase": "Sobi",
+  "after": 16200,
+  "expect": 21590,
+  "blockFrom": 16200
+ },
+ {
+  "label": "seat: seat",
+  "phrase": "seat",
+  "after": 16200,
+  "expect": 22850,
+  "blockFrom": 16200
+ },
+ {
+  "label": "seat: February",
+  "phrase": "February",
+  "after": 16200,
+  "expect": 23410,
+  "blockFrom": 16200
+ },
+ {
+  "label": "trade: BioNTech",
+  "phrase": "BioNTech",
+  "after": 25620,
+  "expect": 26010,
+  "blockFrom": 25620
+ },
+ {
+  "label": "trade: hand",
+  "phrase": "hand",
+  "after": 25620,
+  "expect": 26700,
+  "blockFrom": 25620
+ },
+ {
+  "label": "trade: mRNA",
+  "phrase": "mRNA",
+  "after": 25620,
+  "expect": 27600,
+  "blockFrom": 25620
+ },
+ {
+  "label": "trade: Arife",
+  "phrase": "Arife",
+  "after": 25620,
+  "expect": 29060,
+  "blockFrom": 25620
+ },
+ {
+  "label": "trade: exchange",
+  "phrase": "exchange",
+  "after": 25620,
+  "expect": 29640,
+  "blockFrom": 25620
+ },
+ {
+  "label": "split: stays",
+  "phrase": "stays",
+  "after": 32120,
+  "expect": 33280,
+  "blockFrom": 32120
+ },
+ {
+  "label": "split: parent",
+  "phrase": "parent.",
+  "after": 32120,
+  "expect": 34000,
+  "blockFrom": 32120
+ },
+ {
+  "label": "split: frontier",
+  "phrase": "frontier",
+  "after": 32120,
+  "expect": 34880,
+  "blockFrom": 32120
+ },
+ {
+  "label": "split: bets",
+  "phrase": "bets",
+  "after": 32120,
+  "expect": 35450,
+  "blockFrom": 32120
+ },
+ {
+  "label": "tables: duo",
+  "phrase": "duo,",
+  "after": 36940,
+  "expect": 37860,
+  "blockFrom": 36940
+ },
+ {
+  "label": "tables: two",
+  "phrase": "two",
+  "after": 36940,
+  "expect": 38340,
+  "blockFrom": 36940
+ },
+ {
+  "label": "tables: cap",
+  "phrase": "cap",
+  "after": 36940,
+  "expect": 39020,
+  "blockFrom": 36940
+ },
+ {
+  "label": "tables: 20",
+  "phrase": "20",
+  "after": 36940,
+  "expect": 40290,
+  "blockFrom": 36940
+ },
+ {
+  "label": "cta: logo",
+  "phrase": "That's",
+  "after": 41700,
+  "expect": 42100,
+  "blockFrom": 41700
+ },
+ {
+  "label": "cta: sub",
+  "phrase": "Catalyst Brief",
+  "after": 41700,
+  "expect": 44020,
+  "blockFrom": 41700
+ },
+ {
+  "label": "cta: button",
+  "phrase": "Subscribe free",
+  "after": 41700,
+  "expect": 45250,
+  "blockFrom": 41700
+ },
+ {
+  "label": "cta: tail",
+  "phrase": "Signal over",
+  "after": 41700,
+  "expect": 46480,
+  "blockFrom": 41700
+ }
+]
