@@ -1,0 +1,843 @@
+{
+  "durationMs": 54240,
+  "fps": 30,
+  "meta": {
+    "title": "Bayer × Hansoh — $150M upfront for a Phase 1 ADC",
+    "intro": "",
+    "cta": "The full read lands free in this week's Catalyst Brief."
+  },
+  "sections": [
+    {
+      "index": 0,
+      "title": "The deal",
+      "startMs": 90
+    },
+    {
+      "index": 1,
+      "title": "The pattern",
+      "startMs": 26180
+    },
+    {
+      "index": 2,
+      "title": "The read",
+      "startMs": 41280
+    }
+  ],
+  "beats": [
+    {
+      "index": 0,
+      "sectionIndex": 0,
+      "section": "The deal",
+      "text": "$150 million, upfront, for a drug still in Phase 1.",
+      "cue": {
+        "type": "stat",
+        "raw": "$150M | upfront",
+        "value": "$150M",
+        "label": "upfront"
+      },
+      "startMs": 90,
+      "endMs": 6050
+    },
+    {
+      "index": 1,
+      "sectionIndex": 0,
+      "section": "The deal",
+      "text": "Bayer just licensed HS-20122 from Hansoh Pharma, a bispecific antibody-drug conjugate, targeting EGFR and c-MET, in advanced solid tumors.",
+      "cue": null,
+      "startMs": 6050,
+      "endMs": 17600
+    },
+    {
+      "index": 2,
+      "sectionIndex": 0,
+      "section": "The deal",
+      "text": "Hansoh keeps Greater China. Bayer gets the rest. Up to $3.1 billion in milestones, plus tiered royalties.",
+      "cue": null,
+      "startMs": 17600,
+      "endMs": 26180
+    },
+    {
+      "index": 3,
+      "sectionIndex": 1,
+      "section": "The pattern",
+      "text": "In October, Roche paid Hansoh $400 million up front, for a broader ADC pact. GSK paid $185 million last year.",
+      "cue": null,
+      "startMs": 26180,
+      "endMs": 35600
+    },
+    {
+      "index": 4,
+      "sectionIndex": 1,
+      "section": "The pattern",
+      "text": "Three Western giants, three Chinese ADCs, inside 18 months.",
+      "cue": {
+        "type": "emphasize",
+        "raw": "\"inside 18 months\"",
+        "phrase": "inside 18 months"
+      },
+      "startMs": 35600,
+      "endMs": 41280
+    },
+    {
+      "index": 5,
+      "sectionIndex": 2,
+      "section": "The read",
+      "text": "The next wave of cancer medicines is being built in Shanghai and Suzhou. The clinical finishing happens in Leverkusen.",
+      "cue": null,
+      "startMs": 41280,
+      "endMs": 48240
+    },
+    {
+      "index": 6,
+      "sectionIndex": 2,
+      "section": "The read",
+      "text": "The full read lands free in this week's Catalyst Brief. Subscribe free, signal over noise.",
+      "cue": null,
+      "startMs": 48240,
+      "endMs": 54240
+    }
+  ],
+  "words": [
+    {
+      "raw": "$150",
+      "beat": 0,
+      "startMs": 90,
+      "endMs": 1080
+    },
+    {
+      "raw": "million,",
+      "beat": 0,
+      "startMs": 1080,
+      "endMs": 2800
+    },
+    {
+      "raw": "upfront,",
+      "beat": 0,
+      "startMs": 2800,
+      "endMs": 3720
+    },
+    {
+      "raw": "for",
+      "beat": 0,
+      "startMs": 3720,
+      "endMs": 3930
+    },
+    {
+      "raw": "a",
+      "beat": 0,
+      "startMs": 3930,
+      "endMs": 4040
+    },
+    {
+      "raw": "drug",
+      "beat": 0,
+      "startMs": 4040,
+      "endMs": 4520
+    },
+    {
+      "raw": "still",
+      "beat": 0,
+      "startMs": 4520,
+      "endMs": 4900
+    },
+    {
+      "raw": "in",
+      "beat": 0,
+      "startMs": 4900,
+      "endMs": 5000
+    },
+    {
+      "raw": "Phase",
+      "beat": 0,
+      "startMs": 5000,
+      "endMs": 5250
+    },
+    {
+      "raw": "1.",
+      "beat": 0,
+      "startMs": 5250,
+      "endMs": 6050
+    },
+    {
+      "raw": "Bayer",
+      "beat": 1,
+      "startMs": 6050,
+      "endMs": 6500
+    },
+    {
+      "raw": "just",
+      "beat": 1,
+      "startMs": 6500,
+      "endMs": 6700
+    },
+    {
+      "raw": "licensed",
+      "beat": 1,
+      "startMs": 6700,
+      "endMs": 7300
+    },
+    {
+      "raw": "HS-20122",
+      "beat": 1,
+      "startMs": 7300,
+      "endMs": 8400
+    },
+    {
+      "raw": "from",
+      "beat": 1,
+      "startMs": 8400,
+      "endMs": 8600
+    },
+    {
+      "raw": "Hansoh",
+      "beat": 1,
+      "startMs": 8600,
+      "endMs": 9100
+    },
+    {
+      "raw": "Pharma,",
+      "beat": 1,
+      "startMs": 9100,
+      "endMs": 10310
+    },
+    {
+      "raw": "a",
+      "beat": 1,
+      "startMs": 10310,
+      "endMs": 10480
+    },
+    {
+      "raw": "bispecific",
+      "beat": 1,
+      "startMs": 10480,
+      "endMs": 11200
+    },
+    {
+      "raw": "antibody-drug",
+      "beat": 1,
+      "startMs": 11200,
+      "endMs": 12160
+    },
+    {
+      "raw": "conjugate,",
+      "beat": 1,
+      "startMs": 12160,
+      "endMs": 12880
+    },
+    {
+      "raw": "targeting",
+      "beat": 1,
+      "startMs": 13250,
+      "endMs": 13660
+    },
+    {
+      "raw": "EGFR",
+      "beat": 1,
+      "startMs": 13750,
+      "endMs": 14110
+    },
+    {
+      "raw": "and",
+      "beat": 1,
+      "startMs": 14110,
+      "endMs": 14450
+    },
+    {
+      "raw": "c-MET,",
+      "beat": 1,
+      "startMs": 14450,
+      "endMs": 15210
+    },
+    {
+      "raw": "in",
+      "beat": 1,
+      "startMs": 15550,
+      "endMs": 15560
+    },
+    {
+      "raw": "advanced",
+      "beat": 1,
+      "startMs": 15850,
+      "endMs": 16360
+    },
+    {
+      "raw": "solid",
+      "beat": 1,
+      "startMs": 16360,
+      "endMs": 16930
+    },
+    {
+      "raw": "tumors.",
+      "beat": 1,
+      "startMs": 16930,
+      "endMs": 17600
+    },
+    {
+      "raw": "Hansoh",
+      "beat": 2,
+      "startMs": 17600,
+      "endMs": 18150
+    },
+    {
+      "raw": "keeps",
+      "beat": 2,
+      "startMs": 18150,
+      "endMs": 18500
+    },
+    {
+      "raw": "Greater",
+      "beat": 2,
+      "startMs": 18500,
+      "endMs": 18950
+    },
+    {
+      "raw": "China.",
+      "beat": 2,
+      "startMs": 18950,
+      "endMs": 19750
+    },
+    {
+      "raw": "Bayer",
+      "beat": 2,
+      "startMs": 19750,
+      "endMs": 20490
+    },
+    {
+      "raw": "gets",
+      "beat": 2,
+      "startMs": 20490,
+      "endMs": 20700
+    },
+    {
+      "raw": "the",
+      "beat": 2,
+      "startMs": 20700,
+      "endMs": 20800
+    },
+    {
+      "raw": "rest.",
+      "beat": 2,
+      "startMs": 20800,
+      "endMs": 21500
+    },
+    {
+      "raw": "Up",
+      "beat": 2,
+      "startMs": 21500,
+      "endMs": 21650
+    },
+    {
+      "raw": "to",
+      "beat": 2,
+      "startMs": 21650,
+      "endMs": 21850
+    },
+    {
+      "raw": "$3.1",
+      "beat": 2,
+      "startMs": 21850,
+      "endMs": 22850
+    },
+    {
+      "raw": "billion",
+      "beat": 2,
+      "startMs": 22850,
+      "endMs": 23280
+    },
+    {
+      "raw": "in",
+      "beat": 2,
+      "startMs": 23280,
+      "endMs": 23440
+    },
+    {
+      "raw": "milestones,",
+      "beat": 2,
+      "startMs": 23440,
+      "endMs": 24400
+    },
+    {
+      "raw": "plus",
+      "beat": 2,
+      "startMs": 24400,
+      "endMs": 24760
+    },
+    {
+      "raw": "tiered",
+      "beat": 2,
+      "startMs": 24760,
+      "endMs": 25200
+    },
+    {
+      "raw": "royalties.",
+      "beat": 2,
+      "startMs": 25200,
+      "endMs": 26180
+    },
+    {
+      "raw": "In",
+      "beat": 3,
+      "startMs": 26180,
+      "endMs": 26380
+    },
+    {
+      "raw": "October,",
+      "beat": 3,
+      "startMs": 26380,
+      "endMs": 27070
+    },
+    {
+      "raw": "Roche",
+      "beat": 3,
+      "startMs": 27070,
+      "endMs": 27470
+    },
+    {
+      "raw": "paid",
+      "beat": 3,
+      "startMs": 27470,
+      "endMs": 27790
+    },
+    {
+      "raw": "Hansoh",
+      "beat": 3,
+      "startMs": 27790,
+      "endMs": 28280
+    },
+    {
+      "raw": "$400",
+      "beat": 3,
+      "startMs": 28280,
+      "endMs": 29080
+    },
+    {
+      "raw": "million",
+      "beat": 3,
+      "startMs": 29080,
+      "endMs": 29650
+    },
+    {
+      "raw": "up",
+      "beat": 3,
+      "startMs": 29650,
+      "endMs": 29810
+    },
+    {
+      "raw": "front,",
+      "beat": 3,
+      "startMs": 29810,
+      "endMs": 30430
+    },
+    {
+      "raw": "for",
+      "beat": 3,
+      "startMs": 30430,
+      "endMs": 30610
+    },
+    {
+      "raw": "a",
+      "beat": 3,
+      "startMs": 30610,
+      "endMs": 30690
+    },
+    {
+      "raw": "broader",
+      "beat": 3,
+      "startMs": 30690,
+      "endMs": 31260
+    },
+    {
+      "raw": "ADC",
+      "beat": 3,
+      "startMs": 31260,
+      "endMs": 31500
+    },
+    {
+      "raw": "pact.",
+      "beat": 3,
+      "startMs": 31500,
+      "endMs": 32160
+    },
+    {
+      "raw": "GSK",
+      "beat": 3,
+      "startMs": 32186,
+      "endMs": 32440
+    },
+    {
+      "raw": "paid",
+      "beat": 3,
+      "startMs": 32440,
+      "endMs": 32650
+    },
+    {
+      "raw": "$185",
+      "beat": 3,
+      "startMs": 32650,
+      "endMs": 33800
+    },
+    {
+      "raw": "million",
+      "beat": 3,
+      "startMs": 33800,
+      "endMs": 34480
+    },
+    {
+      "raw": "last",
+      "beat": 3,
+      "startMs": 34480,
+      "endMs": 34870
+    },
+    {
+      "raw": "year.",
+      "beat": 3,
+      "startMs": 34870,
+      "endMs": 35600
+    },
+    {
+      "raw": "Three",
+      "beat": 4,
+      "startMs": 35600,
+      "endMs": 36080
+    },
+    {
+      "raw": "Western",
+      "beat": 4,
+      "startMs": 36080,
+      "endMs": 36750
+    },
+    {
+      "raw": "giants,",
+      "beat": 4,
+      "startMs": 36750,
+      "endMs": 37510
+    },
+    {
+      "raw": "three",
+      "beat": 4,
+      "startMs": 37510,
+      "endMs": 37990
+    },
+    {
+      "raw": "Chinese",
+      "beat": 4,
+      "startMs": 37990,
+      "endMs": 38660
+    },
+    {
+      "raw": "ADCs,",
+      "beat": 4,
+      "startMs": 38660,
+      "endMs": 39310
+    },
+    {
+      "raw": "inside",
+      "beat": 4,
+      "startMs": 39312,
+      "endMs": 39870
+    },
+    {
+      "raw": "18",
+      "beat": 4,
+      "startMs": 39870,
+      "endMs": 40370
+    },
+    {
+      "raw": "months.",
+      "beat": 4,
+      "startMs": 40370,
+      "endMs": 41280
+    },
+    {
+      "raw": "The",
+      "beat": 5,
+      "startMs": 41280,
+      "endMs": 41500
+    },
+    {
+      "raw": "next",
+      "beat": 5,
+      "startMs": 41500,
+      "endMs": 41770
+    },
+    {
+      "raw": "wave",
+      "beat": 5,
+      "startMs": 41770,
+      "endMs": 42050
+    },
+    {
+      "raw": "of",
+      "beat": 5,
+      "startMs": 42050,
+      "endMs": 42200
+    },
+    {
+      "raw": "cancer",
+      "beat": 5,
+      "startMs": 42200,
+      "endMs": 42610
+    },
+    {
+      "raw": "medicines",
+      "beat": 5,
+      "startMs": 42610,
+      "endMs": 43240
+    },
+    {
+      "raw": "is",
+      "beat": 5,
+      "startMs": 43240,
+      "endMs": 43380
+    },
+    {
+      "raw": "being",
+      "beat": 5,
+      "startMs": 43380,
+      "endMs": 43730
+    },
+    {
+      "raw": "built",
+      "beat": 5,
+      "startMs": 43730,
+      "endMs": 44080
+    },
+    {
+      "raw": "in",
+      "beat": 5,
+      "startMs": 44080,
+      "endMs": 44220
+    },
+    {
+      "raw": "Shanghai",
+      "beat": 5,
+      "startMs": 44220,
+      "endMs": 44780
+    },
+    {
+      "raw": "and",
+      "beat": 5,
+      "startMs": 44780,
+      "endMs": 44990
+    },
+    {
+      "raw": "Suzhou.",
+      "beat": 5,
+      "startMs": 44990,
+      "endMs": 45680
+    },
+    {
+      "raw": "The",
+      "beat": 5,
+      "startMs": 45680,
+      "endMs": 45860
+    },
+    {
+      "raw": "clinical",
+      "beat": 5,
+      "startMs": 45860,
+      "endMs": 46330
+    },
+    {
+      "raw": "finishing",
+      "beat": 5,
+      "startMs": 46330,
+      "endMs": 46880
+    },
+    {
+      "raw": "happens",
+      "beat": 5,
+      "startMs": 46880,
+      "endMs": 47300
+    },
+    {
+      "raw": "in",
+      "beat": 5,
+      "startMs": 47300,
+      "endMs": 47440
+    },
+    {
+      "raw": "Leverkusen.",
+      "beat": 5,
+      "startMs": 47440,
+      "endMs": 48240
+    },
+    {
+      "raw": "The",
+      "beat": 6,
+      "startMs": 48240,
+      "endMs": 48460
+    },
+    {
+      "raw": "full",
+      "beat": 6,
+      "startMs": 48460,
+      "endMs": 48760
+    },
+    {
+      "raw": "read",
+      "beat": 6,
+      "startMs": 48760,
+      "endMs": 49060
+    },
+    {
+      "raw": "lands",
+      "beat": 6,
+      "startMs": 49060,
+      "endMs": 49430
+    },
+    {
+      "raw": "free",
+      "beat": 6,
+      "startMs": 49430,
+      "endMs": 49730
+    },
+    {
+      "raw": "in",
+      "beat": 6,
+      "startMs": 49730,
+      "endMs": 49880
+    },
+    {
+      "raw": "this",
+      "beat": 6,
+      "startMs": 49880,
+      "endMs": 50180
+    },
+    {
+      "raw": "week's",
+      "beat": 6,
+      "startMs": 50180,
+      "endMs": 50630
+    },
+    {
+      "raw": "Catalyst",
+      "beat": 6,
+      "startMs": 50630,
+      "endMs": 51190
+    },
+    {
+      "raw": "Brief.",
+      "beat": 6,
+      "startMs": 51190,
+      "endMs": 51640
+    },
+    {
+      "raw": "Subscribe",
+      "beat": 6,
+      "startMs": 51666,
+      "endMs": 52310
+    },
+    {
+      "raw": "free,",
+      "beat": 6,
+      "startMs": 52310,
+      "endMs": 52840
+    },
+    {
+      "raw": "signal",
+      "beat": 6,
+      "startMs": 52879,
+      "endMs": 53390
+    },
+    {
+      "raw": "over",
+      "beat": 6,
+      "startMs": 53390,
+      "endMs": 53760
+    },
+    {
+      "raw": "noise.",
+      "beat": 6,
+      "startMs": 53760,
+      "endMs": 54240
+    }
+  ],
+  "captions": [
+    {
+      "text": "$150 million, upfront, for a drug still in Phase 1.",
+      "startMs": 90,
+      "endMs": 6050
+    },
+    {
+      "text": "Bayer just licensed HS-20122 from Hansoh Pharma,",
+      "startMs": 6050,
+      "endMs": 10310
+    },
+    {
+      "text": "a bispecific antibody-drug conjugate, targeting",
+      "startMs": 10310,
+      "endMs": 13750
+    },
+    {
+      "text": "EGFR and c-MET, in advanced solid tumors.",
+      "startMs": 13750,
+      "endMs": 17600
+    },
+    {
+      "text": "Hansoh keeps Greater China.",
+      "startMs": 17600,
+      "endMs": 19750
+    },
+    {
+      "text": "Bayer gets the rest.",
+      "startMs": 19750,
+      "endMs": 21500
+    },
+    {
+      "text": "Up to $3.1 billion in milestones, plus tiered royalties.",
+      "startMs": 21500,
+      "endMs": 26180
+    },
+    {
+      "text": "In October, Roche paid Hansoh $400 million",
+      "startMs": 26180,
+      "endMs": 29650
+    },
+    {
+      "text": "up front, for a broader ADC pact.",
+      "startMs": 29650,
+      "endMs": 32186
+    },
+    {
+      "text": "GSK paid $185 million last year.",
+      "startMs": 32186,
+      "endMs": 35600
+    },
+    {
+      "text": "Three Western giants, three Chinese ADCs,",
+      "startMs": 35600,
+      "endMs": 39312
+    },
+    {
+      "text": "inside 18 months.",
+      "startMs": 39312,
+      "endMs": 41280
+    },
+    {
+      "text": "The next wave of cancer medicines is being",
+      "startMs": 41280,
+      "endMs": 43730
+    },
+    {
+      "text": "built in Shanghai and Suzhou.",
+      "startMs": 43730,
+      "endMs": 45680
+    },
+    {
+      "text": "The clinical finishing happens in Leverkusen.",
+      "startMs": 45680,
+      "endMs": 48240
+    },
+    {
+      "text": "The full read lands free in this week's Catalyst Brief.",
+      "startMs": 48240,
+      "endMs": 51666
+    },
+    {
+      "text": "Subscribe free, signal over noise.",
+      "startMs": 51666,
+      "endMs": 54640
+    }
+  ]
+}

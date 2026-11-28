@@ -1,0 +1,60 @@
+[
+  {
+    "index": 0,
+    "sectionIndex": 0,
+    "section": "The deal",
+    "text": "$150 million, upfront, for a drug still in Phase 1.",
+    "cue": {
+      "type": "stat",
+      "raw": "$150M | upfront",
+      "value": "$150M",
+      "label": "upfront"
+    }
+  },
+  {
+    "index": 1,
+    "sectionIndex": 0,
+    "section": "The deal",
+    "text": "Bayer just licensed HS-20122 from Hansoh Pharma, a bispecific antibody-drug conjugate, targeting EGFR and c-MET, in advanced solid tumors.",
+    "cue": null
+  },
+  {
+    "index": 2,
+    "sectionIndex": 0,
+    "section": "The deal",
+    "text": "Hansoh keeps Greater China. Bayer gets the rest. Up to $3.1 billion in milestones, plus tiered royalties.",
+    "cue": null
+  },
+  {
+    "index": 3,
+    "sectionIndex": 1,
+    "section": "The pattern",
+    "text": "In October, Roche paid Hansoh $400 million up front, for a broader ADC pact. GSK paid $185 million last year.",
+    "cue": null
+  },
+  {
+    "index": 4,
+    "sectionIndex": 1,
+    "section": "The pattern",
+    "text": "Three Western giants, three Chinese ADCs, inside 18 months.",
+    "cue": {
+      "type": "emphasize",
+      "raw": "\"inside 18 months\"",
+      "phrase": "inside 18 months"
+    }
+  },
+  {
+    "index": 5,
+    "sectionIndex": 2,
+    "section": "The read",
+    "text": "The next wave of cancer medicines is being built in Shanghai and Suzhou. The clinical finishing happens in Leverkusen.",
+    "cue": null
+  },
+  {
+    "index": 6,
+    "sectionIndex": 2,
+    "section": "The read",
+    "text": "The full read lands free in this week's Catalyst Brief. Subscribe free, signal over noise.",
+    "cue": null
+  }
+]

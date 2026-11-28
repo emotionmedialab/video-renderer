@@ -1,0 +1,183 @@
+{
+ "composition": "BayerHansohShort",
+ "compFile": "src/BayerHansohShort.tsx",
+ "chunk": 2,
+ "kit": [
+  "src/kit/bay2.tsx"
+ ],
+ "scenes": [
+  {
+   "n": 6,
+   "title": "coins into the Hansoh slot",
+   "peakFrame": 1035,
+   "world": "red",
+   "hero": "white HANSOH box with a slot",
+   "supports": [
+    "GSK $185M coin hovering over the slot"
+   ],
+   "move": "NEW: coin-drops-through-slot",
+   "note": "the HANSOH box lands on 'In October'; the ROCHE coin flies in from depth on 'Roche', $400M lands on it, and on 'up front' it drops through the slot (camera cranes with it); the GSK coin arcs in on 'GSK' and $185M lands; it stays",
+   "camera": [
+    {
+     "cue": "up front,",
+     "after": 25700
+    }
+   ],
+   "movers": [
+    {
+     "what": "box lands",
+     "ms": 25800,
+     "durMs": 500
+    },
+    {
+     "what": "ROCHE coin flies in",
+     "cue": "Roche",
+     "after": 25700,
+     "durMs": 600
+    },
+    {
+     "what": "HANSOH prints",
+     "cue": "Hansoh",
+     "after": 25700,
+     "durMs": 380
+    },
+    {
+     "what": "$400M lands",
+     "cue": "$400",
+     "after": 25700,
+     "durMs": 400
+    },
+    {
+     "what": "coin drops through slot (crane)",
+     "cue": "up front,",
+     "after": 25700,
+     "durMs": 420
+    },
+    {
+     "what": "GSK coin arcs in",
+     "cue": "GSK",
+     "after": 25700,
+     "durMs": 600
+    },
+    {
+     "what": "$185M lands",
+     "cue": "$185",
+     "after": 25700,
+     "durMs": 400
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "title": "three giants, three ADCs",
+   "peakFrame": 1209,
+   "world": "paper",
+   "hero": "three ink pillars, an ADC vial (red cap) under each",
+   "supports": [
+    "ROCHE · GSK · BAYER (one row)",
+    "ADC (one row)"
+   ],
+   "move": "NEW: pillars-and-vials-pair",
+   "note": "on 'Three western giants' three ink pillars slam down one after another; on 'three Chinese ADCs' a red-capped ADC vial springs up under each; on 'inside' the camera pushes in on the three pairs",
+   "camera": [
+    {
+     "cue": "inside 18",
+     "after": 35270
+    }
+   ],
+   "movers": [
+    {
+     "what": "pillar ROCHE",
+     "ms": 35220,
+     "durMs": 500
+    },
+    {
+     "what": "pillar GSK",
+     "ms": 35540,
+     "durMs": 500
+    },
+    {
+     "what": "pillar BAYER",
+     "ms": 35860,
+     "durMs": 500
+    },
+    {
+     "what": "vial 1",
+     "cue": "three Chinese",
+     "after": 35270,
+     "durMs": 500
+    },
+    {
+     "what": "vial 2",
+     "ms": 37830,
+     "durMs": 500
+    },
+    {
+     "what": "vial 3",
+     "ms": 38150,
+     "durMs": 500
+    },
+    {
+     "what": "push-in",
+     "cue": "inside 18",
+     "after": 35270,
+     "durMs": 800
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "title": "vial flies to Leverkusen",
+   "peakFrame": 1430,
+   "world": "ink",
+   "hero": "the red-capped vial on the far LEVERKUSEN plinth",
+   "supports": [
+    "LEVERKUSEN (on the plinth)"
+   ],
+   "move": "fly-through-track",
+   "note": "over a dark lab-automation scrim: the SHANGHAI · SUZHOU plinth rises; a vial lands on it on 'medicines', its red cap slams on on 'built'; a LEVERKUSEN plinth rises far away on 'clinical'; on 'finishing' the vial flies down into depth to it, the camera flying with it",
+   "camera": [
+    {
+     "cue": "finishing",
+     "after": 40850
+    }
+   ],
+   "movers": [
+    {
+     "what": "near plinth rises",
+     "cue": "The next",
+     "after": 40850,
+     "durMs": 600
+    },
+    {
+     "what": "vial lands",
+     "ms": 42270,
+     "durMs": 500
+    },
+    {
+     "what": "red cap slams on",
+     "ms": 43390,
+     "durMs": 450
+    },
+    {
+     "what": "SHANGHAI · SUZHOU prints",
+     "cue": "Shanghai",
+     "after": 40850,
+     "durMs": 380
+    },
+    {
+     "what": "far plinth rises",
+     "cue": "clinical",
+     "after": 40850,
+     "durMs": 600
+    },
+    {
+     "what": "vial flies into depth (camera with it)",
+     "cue": "finishing",
+     "after": 40850,
+     "durMs": 1000
+    }
+   ]
+  }
+ ]
+}

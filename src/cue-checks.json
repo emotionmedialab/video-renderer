@@ -1,0 +1,268 @@
+[
+ {
+  "label": "stair: $150M figure",
+  "phrase": "$150",
+  "after": 0,
+  "expect": 90,
+  "blockFrom": 0
+ },
+ {
+  "label": "stair: UPFRONT",
+  "phrase": "upfront,",
+  "after": 0,
+  "expect": 2800,
+  "blockFrom": 0
+ },
+ {
+  "label": "stair: rises + pull-back",
+  "phrase": "drug",
+  "after": 0,
+  "expect": 4040,
+  "blockFrom": 0
+ },
+ {
+  "label": "turn: platter + BAYER",
+  "phrase": "Bayer",
+  "after": 6000,
+  "expect": 6050,
+  "blockFrom": 6000
+ },
+ {
+  "label": "turn: vial lands",
+  "phrase": "HS-20122",
+  "after": 6000,
+  "expect": 7300,
+  "blockFrom": 6000
+ },
+ {
+  "label": "turn: HANSOH drops",
+  "phrase": "from",
+  "after": 6000,
+  "expect": 8400,
+  "blockFrom": 6000
+ },
+ {
+  "label": "turn: platter turns + crane",
+  "phrase": "Hansoh",
+  "after": 6000,
+  "expect": 8600,
+  "blockFrom": 6000
+ },
+ {
+  "label": "adc: carrier lands",
+  "phrase": "bispecific",
+  "after": 10100,
+  "expect": 10480,
+  "blockFrom": 10100
+ },
+ {
+  "label": "adc: payload clicks",
+  "phrase": "conjugate,",
+  "after": 10100,
+  "expect": 12160,
+  "blockFrom": 10100
+ },
+ {
+  "label": "adc: cell rises",
+  "phrase": "targeting",
+  "after": 10100,
+  "expect": 13250,
+  "blockFrom": 10100
+ },
+ {
+  "label": "adc: EGFR",
+  "phrase": "EGFR",
+  "after": 10100,
+  "expect": 13750,
+  "blockFrom": 10100
+ },
+ {
+  "label": "adc: c-MET label",
+  "phrase": "and c-MET,",
+  "after": 10100,
+  "expect": 14110,
+  "blockFrom": 10100
+ },
+ {
+  "label": "adc: latch",
+  "phrase": "c-MET,",
+  "after": 10100,
+  "expect": 14450,
+  "blockFrom": 10100
+ },
+ {
+  "label": "adc: payload sinks + push",
+  "phrase": "advanced solid",
+  "after": 10100,
+  "expect": 15850,
+  "blockFrom": 10100
+ },
+ {
+  "label": "globe: spins in",
+  "phrase": "Hansoh",
+  "after": 17250,
+  "expect": 17600,
+  "blockFrom": 17250
+ },
+ {
+  "label": "globe: wedge lifts",
+  "phrase": "Greater",
+  "after": 17250,
+  "expect": 18500,
+  "blockFrom": 17250
+ },
+ {
+  "label": "stair2: $3.1B slab",
+  "phrase": "$3.1",
+  "after": 21050,
+  "expect": 21850,
+  "blockFrom": 21050
+ },
+ {
+  "label": "stair2: MILESTONES",
+  "phrase": "milestones,",
+  "after": 21050,
+  "expect": 23440,
+  "blockFrom": 21050
+ },
+ {
+  "label": "slot: box lands",
+  "phrase": "In October,",
+  "after": 25700,
+  "expect": 26180,
+  "blockFrom": 25700
+ },
+ {
+  "label": "slot: ROCHE coin",
+  "phrase": "Roche",
+  "after": 25700,
+  "expect": 27070,
+  "blockFrom": 25700
+ },
+ {
+  "label": "slot: HANSOH prints",
+  "phrase": "Hansoh",
+  "after": 25700,
+  "expect": 27790,
+  "blockFrom": 25700
+ },
+ {
+  "label": "slot: $400M",
+  "phrase": "$400",
+  "after": 25700,
+  "expect": 28280,
+  "blockFrom": 25700
+ },
+ {
+  "label": "slot: coin through slot + crane",
+  "phrase": "up front,",
+  "after": 25700,
+  "expect": 29650,
+  "blockFrom": 25700
+ },
+ {
+  "label": "slot: GSK coin",
+  "phrase": "GSK",
+  "after": 25700,
+  "expect": 32190,
+  "blockFrom": 25700
+ },
+ {
+  "label": "slot: $185M",
+  "phrase": "$185",
+  "after": 25700,
+  "expect": 32650,
+  "blockFrom": 25700
+ },
+ {
+  "label": "giants: pillars",
+  "phrase": "Three western",
+  "after": 35270,
+  "expect": 35600,
+  "blockFrom": 35270
+ },
+ {
+  "label": "giants: vials",
+  "phrase": "three Chinese",
+  "after": 35270,
+  "expect": 37510,
+  "blockFrom": 35270
+ },
+ {
+  "label": "giants: push-in",
+  "phrase": "inside 18",
+  "after": 35270,
+  "expect": 39312,
+  "blockFrom": 35270
+ },
+ {
+  "label": "finish: near plinth",
+  "phrase": "The next",
+  "after": 40850,
+  "expect": 41280,
+  "blockFrom": 40850
+ },
+ {
+  "label": "finish: vial lands",
+  "phrase": "medicines",
+  "after": 40850,
+  "expect": 42610,
+  "blockFrom": 40850
+ },
+ {
+  "label": "finish: cap slams",
+  "phrase": "built",
+  "after": 40850,
+  "expect": 43730,
+  "blockFrom": 40850
+ },
+ {
+  "label": "finish: SHANGHAI",
+  "phrase": "Shanghai",
+  "after": 40850,
+  "expect": 44220,
+  "blockFrom": 40850
+ },
+ {
+  "label": "finish: far plinth",
+  "phrase": "clinical",
+  "after": 40850,
+  "expect": 45860,
+  "blockFrom": 40850
+ },
+ {
+  "label": "finish: flight + dolly",
+  "phrase": "finishing",
+  "after": 40850,
+  "expect": 46330,
+  "blockFrom": 40850
+ },
+ {
+  "label": "cta: logo + headline",
+  "phrase": "The full",
+  "after": 47850,
+  "expect": 48240,
+  "blockFrom": 47850
+ },
+ {
+  "label": "cta: sub",
+  "phrase": "Catalyst Brief",
+  "after": 47850,
+  "expect": 50630,
+  "blockFrom": 47850
+ },
+ {
+  "label": "cta: button",
+  "phrase": "Subscribe free",
+  "after": 47850,
+  "expect": 51666,
+  "blockFrom": 47850
+ },
+ {
+  "label": "cta: tail",
+  "phrase": "Signal over",
+  "after": 47850,
+  "expect": 52879,
+  "blockFrom": 47850
+ }
+]

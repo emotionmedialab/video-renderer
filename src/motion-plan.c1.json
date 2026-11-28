@@ -1,0 +1,236 @@
+{
+ "composition": "BayerHansohShort",
+ "compFile": "src/BayerHansohShort.tsx",
+ "chunk": 1,
+ "kit": [
+  "src/kit/bay1.tsx"
+ ],
+ "scenes": [
+  {
+   "n": 1,
+   "title": "coin drops onto Phase 1",
+   "peakFrame": 162,
+   "world": "red",
+   "hero": "PHASE 1-2-3 staircase with the $150M coin resting on step 1",
+   "supports": [
+    "UPFRONT (on the coin)"
+   ],
+   "move": "NEW: coin-hops-onto-first-step",
+   "note": "the ink $150M coin lands close to camera on frame 0; UPFRONT prints on 'upfront'; on 'drug' the staircase rises and the camera pulls back; the coin hops off and drops onto PHASE 1, squash + step thump",
+   "camera": [
+    {
+     "cue": "drug",
+     "after": 0
+    }
+   ],
+   "movers": [
+    {
+     "what": "coin flies in",
+     "ms": -260,
+     "durMs": 500
+    },
+    {
+     "what": "UPFRONT prints",
+     "cue": "upfront,",
+     "after": 0,
+     "durMs": 380
+    },
+    {
+     "what": "staircase rises (camera pulls back)",
+     "cue": "drug",
+     "after": 0,
+     "durMs": 450
+    },
+    {
+     "what": "coin hops onto step 1",
+     "ms": 4320,
+     "durMs": 700
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "title": "platter turns the vial to Bayer",
+   "peakFrame": 294,
+   "world": "ink",
+   "hero": "white platter with the HS-20122 vial on Bayer's side",
+   "supports": [
+    "HANSOH",
+    "BAYER"
+   ],
+   "move": "NEW: platter-turns-over",
+   "note": "platter + BAYER fly in from depth on 'Bayer'; the HS-20122 vial lands on the top seat on 'HS-20122'; HANSOH drops on 'from'; on 'Hansoh' the platter turns 180° and carries the vial down to Bayer, camera cranes with it",
+   "camera": [
+    {
+     "cue": "Hansoh",
+     "after": 6000
+    }
+   ],
+   "movers": [
+    {
+     "what": "platter + BAYER fly in",
+     "cue": "Bayer",
+     "after": 6000,
+     "durMs": 600
+    },
+    {
+     "what": "vial drops on top seat",
+     "ms": 6960,
+     "durMs": 600
+    },
+    {
+     "what": "HANSOH drops",
+     "cue": "from",
+     "after": 6000,
+     "durMs": 300
+    },
+    {
+     "what": "platter turns 180 (crane)",
+     "cue": "Hansoh",
+     "after": 6000,
+     "durMs": 900
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "title": "ADC latches, payload sinks in",
+   "peakFrame": 508,
+   "world": "paper",
+   "hero": "two-pronged carrier latched into the tumour cell, red payload inside",
+   "supports": [
+    "EGFR",
+    "c-MET"
+   ],
+   "move": "NEW: payload-latch-and-sink",
+   "note": "carrier drops on 'bispecific'; red payload flies from depth and clicks under it on 'conjugate'; the cell rises on 'targeting'; EGFR / c-MET print by the sockets; on 'c-MET' the carrier latches both; on 'advanced' the payload sinks into the cell as the camera pushes in",
+   "camera": [
+    {
+     "cue": "advanced solid",
+     "after": 10100
+    }
+   ],
+   "movers": [
+    {
+     "what": "carrier drops",
+     "ms": 10140,
+     "durMs": 600
+    },
+    {
+     "what": "payload clicks on",
+     "cue": "conjugate,",
+     "after": 10100,
+     "durMs": 600
+    },
+    {
+     "what": "cell rises",
+     "cue": "targeting",
+     "after": 10100,
+     "durMs": 500
+    },
+    {
+     "what": "EGFR prints",
+     "cue": "EGFR",
+     "after": 10100,
+     "durMs": 300
+    },
+    {
+     "what": "c-MET prints",
+     "cue": "and c-MET,",
+     "after": 10100,
+     "durMs": 300
+    },
+    {
+     "what": "carrier latches",
+     "cue": "c-MET,",
+     "after": 10100,
+     "durMs": 600
+    },
+    {
+     "what": "payload sinks (push-in)",
+     "cue": "advanced solid",
+     "after": 10100,
+     "durMs": 800
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "title": "globe gives up Greater China",
+   "peakFrame": 624,
+   "world": "ink",
+   "hero": "globe split: red wedge lifted above, the rest below",
+   "supports": [
+    "HANSOH · GREATER CHINA (on the wedge)",
+    "BAYER · EVERYWHERE ELSE (on the rest)"
+   ],
+   "move": "NEW: wedge-lifts-out",
+   "note": "the globe spins in from depth on 'Hansoh'; on 'Greater' the red wedge lifts up out of it and prints HANSOH · GREATER CHINA; leading 'Bayer' the rest drops and prints BAYER · EVERYWHERE ELSE, camera cranes with it",
+   "camera": [
+    {
+     "ms": 19600
+    }
+   ],
+   "movers": [
+    {
+     "what": "globe spins in",
+     "cue": "Hansoh",
+     "after": 17250,
+     "durMs": 600
+    },
+    {
+     "what": "wedge lifts out",
+     "cue": "Greater",
+     "after": 17250,
+     "durMs": 600
+    },
+    {
+     "what": "rest drops (crane)",
+     "ms": 19600,
+     "durMs": 600
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "title": "UP TO $3.1B on the top step",
+   "peakFrame": 762,
+   "world": "paper",
+   "hero": "the S1 staircase again, $150M coin on step 1, red slab on step 3",
+   "supports": [
+    "$150M UPFRONT (coin)",
+    "UP TO $3.1B · MILESTONES · + ROYALTIES (slab)"
+   ],
+   "move": "fall-and-squash",
+   "note": "callback on S1's seats: the staircase rises with the coin on step 1; the red UP TO $3.1B slab drops onto the TOP step on '$3.1' as the camera pulls back; MILESTONES prints on 'milestones', + ROYALTIES leading 'plus'",
+   "camera": [
+    {
+     "ms": 21510
+    }
+   ],
+   "movers": [
+    {
+     "what": "staircase returns",
+     "ms": 21150,
+     "durMs": 500
+    },
+    {
+     "what": "slab drops (pull-back)",
+     "ms": 21510,
+     "durMs": 700
+    },
+    {
+     "what": "MILESTONES prints",
+     "cue": "milestones,",
+     "after": 21050,
+     "durMs": 380
+    },
+    {
+     "what": "+ ROYALTIES prints",
+     "ms": 24300,
+     "durMs": 380
+    }
+   ]
+  }
+ ]
+}
