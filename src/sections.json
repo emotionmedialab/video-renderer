@@ -1,0 +1,32 @@
+[
+  {
+    "index": 0,
+    "title": "Three months",
+    "firstBeat": 0
+  },
+  {
+    "index": 1,
+    "title": "The delay",
+    "firstBeat": 2
+  },
+  {
+    "index": 2,
+    "title": "What Vertex has",
+    "firstBeat": 6
+  },
+  {
+    "index": 3,
+    "title": "What the rivals have",
+    "firstBeat": 10
+  },
+  {
+    "index": 4,
+    "title": "The read",
+    "firstBeat": 17
+  },
+  {
+    "index": 5,
+    "title": "Before February 28",
+    "firstBeat": 19
+  }
+]

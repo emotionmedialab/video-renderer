@@ -1,0 +1,24 @@
+[
+  {
+    "id": "s3_clinic",
+    "sceneKey": "s3",
+    "query": "doctor patient consultation hospital",
+    "start": 13.9,
+    "end": 21.2,
+    "pexelsId": 6130537,
+    "file": "broll/s3_clinic.mp4",
+    "credit": "RDNE Stock project",
+    "pexelsUrl": "https://www.pexels.com/video/nurse-and-doctor-checking-a-patient-6130537/"
+  },
+  {
+    "id": "s10_blood",
+    "sceneKey": "s10",
+    "query": "blood test tube laboratory",
+    "start": 74.2,
+    "end": 82.7,
+    "pexelsId": 8534426,
+    "file": "broll/s10_blood.mp4",
+    "credit": "Artem Podrez",
+    "pexelsUrl": "https://www.pexels.com/video/blood-samples-on-a-test-tub-rack-8534426/"
+  }
+]

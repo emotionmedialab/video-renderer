@@ -1,0 +1,3291 @@
+{
+  "durationMs": 187120,
+  "fps": 30,
+  "meta": {
+    "title": "Vertex Povetacicept Delayed: The Bigger Gap Is Two-Year Data",
+    "intro": "A three-month delay. A bigger gap.",
+    "cta": "Subscribe free at thecatalystbrief.com"
+  },
+  "sections": [
+    {
+      "index": 0,
+      "title": "Three months",
+      "startMs": 40
+    },
+    {
+      "index": 1,
+      "title": "The delay",
+      "startMs": 13938
+    },
+    {
+      "index": 2,
+      "title": "What Vertex has",
+      "startMs": 46550
+    },
+    {
+      "index": 3,
+      "title": "What the rivals have",
+      "startMs": 91680
+    },
+    {
+      "index": 4,
+      "title": "The read",
+      "startMs": 144478
+    },
+    {
+      "index": 5,
+      "title": "Before February 28",
+      "startMs": 165487
+    }
+  ],
+  "beats": [
+    {
+      "index": 0,
+      "sectionIndex": 0,
+      "section": "Three months",
+      "text": "Vertex was six days from an FDA decision on its kidney drug. Then the agency moved the date.",
+      "cue": null,
+      "startMs": 40,
+      "endMs": 6826
+    },
+    {
+      "index": 1,
+      "sectionIndex": 0,
+      "section": "Three months",
+      "text": "But three months may be the smaller problem. Two rivals already hold something povetacicept does not have yet.",
+      "cue": null,
+      "startMs": 6826,
+      "endMs": 13938
+    },
+    {
+      "index": 2,
+      "sectionIndex": 1,
+      "section": "The delay",
+      "text": "Povetacicept is Vertex's drug for IgA nephropathy, an immune disease that damages the kidney's filters.",
+      "cue": null,
+      "startMs": 13938,
+      "endMs": 21190
+    },
+    {
+      "index": 3,
+      "sectionIndex": 1,
+      "section": "The delay",
+      "text": "The FDA was due to decide by November 30. On November 24, it told Vertex it needed more time. The new date is no later than February 28, 2027.",
+      "cue": null,
+      "startMs": 21190,
+      "endMs": 32768
+    },
+    {
+      "index": 4,
+      "sectionIndex": 1,
+      "section": "The delay",
+      "text": "Late in the review, the FDA asked for information. It classified Vertex's answer as a major amendment. Vertex has not said what the question was.",
+      "cue": null,
+      "startMs": 32768,
+      "endMs": 42650
+    },
+    {
+      "index": 5,
+      "sectionIndex": 1,
+      "section": "The delay",
+      "text": "An extension is neither a rejection nor an approval.",
+      "cue": null,
+      "startMs": 42650,
+      "endMs": 46550
+    },
+    {
+      "index": 6,
+      "sectionIndex": 2,
+      "section": "What Vertex has",
+      "text": "The application rests on a trial called RAINIER, and on one early marker: protein leaking into the urine.",
+      "cue": null,
+      "startMs": 46550,
+      "endMs": 53570
+    },
+    {
+      "index": 7,
+      "sectionIndex": 2,
+      "section": "What Vertex has",
+      "text": "In an interim analysis of 199 patients, povetacicept cut that protein by 49.8% against placebo at week 36.",
+      "cue": null,
+      "startMs": 53570,
+      "endMs": 63300
+    },
+    {
+      "index": 8,
+      "sectionIndex": 2,
+      "section": "What Vertex has",
+      "text": "Serious infections were the same in both groups, at 0.5%. Infections of any kind were higher on the drug, 46% against 40.5%.",
+      "cue": null,
+      "startMs": 63300,
+      "endMs": 74250
+    },
+    {
+      "index": 9,
+      "sectionIndex": 2,
+      "section": "What Vertex has",
+      "text": "A citizen petition filed in October wants the FDA to require monitoring of IgG, an antibody that helps fight infection. Vertex says its label should not need that. Analysts have tied the delay to that question, or to manufacturing. Neither is confirmed.",
+      "cue": null,
+      "startMs": 74250,
+      "endMs": 91680
+    },
+    {
+      "index": 10,
+      "sectionIndex": 3,
+      "section": "What the rivals have",
+      "text": "Now look at the competition.",
+      "cue": null,
+      "startMs": 91680,
+      "endMs": 93700
+    },
+    {
+      "index": 11,
+      "sectionIndex": 3,
+      "section": "What the rivals have",
+      "text": "Otsuka's Voyxact has had accelerated approval since November 2025. Vera's Trutakna got its own this July, and it blocks the same two targets as povetacicept, BAFF and APRIL.",
+      "cue": null,
+      "startMs": 93700,
+      "endMs": 106270
+    },
+    {
+      "index": 12,
+      "sectionIndex": 3,
+      "section": "What the rivals have",
+      "text": "Both were cleared on that same early marker. Since then, both have reported what matters more to a patient: how fast the kidney loses function over two years.",
+      "cue": null,
+      "startMs": 106270,
+      "endMs": 116400
+    },
+    {
+      "index": 13,
+      "sectionIndex": 3,
+      "section": "What the rivals have",
+      "text": "On Voyxact, the yearly change was a gain of 0.3 points. On placebo, a loss of 4.2.",
+      "cue": null,
+      "startMs": 116400,
+      "endMs": 124128
+    },
+    {
+      "index": 14,
+      "sectionIndex": 3,
+      "section": "What the rivals have",
+      "text": "On Trutakna, a loss of 0.6. On placebo, a loss of 5.6.",
+      "cue": null,
+      "startMs": 124128,
+      "endMs": 130451
+    },
+    {
+      "index": 15,
+      "sectionIndex": 3,
+      "section": "What the rivals have",
+      "text": "These are separate trials, so the drugs cannot be ranked against each other. But both companies have now asked the FDA for full approval.",
+      "cue": null,
+      "startMs": 130451,
+      "endMs": 138580
+    },
+    {
+      "index": 16,
+      "sectionIndex": 3,
+      "section": "What the rivals have",
+      "text": "RAINIER is still running, still blinded. Its kidney function result comes at two years.",
+      "cue": null,
+      "startMs": 138580,
+      "endMs": 144478
+    },
+    {
+      "index": 17,
+      "sectionIndex": 4,
+      "section": "The read",
+      "text": "Here is how we see it. The February date decides whether Vertex can enter this market. It does not settle how strong its case is.",
+      "cue": null,
+      "startMs": 144478,
+      "endMs": 152543
+    },
+    {
+      "index": 18,
+      "sectionIndex": 4,
+      "section": "The read",
+      "text": "If povetacicept is cleared, it would arrive with an early marker, next to two drugs with two-year results. Its schedule, every four weeks, beats Trutakna's weekly dose, but Voyxact already matches it.",
+      "cue": null,
+      "startMs": 152543,
+      "endMs": 165487
+    },
+    {
+      "index": 19,
+      "sectionIndex": 5,
+      "section": "Before February 28",
+      "text": "If approval comes, read the label first. Required IgG monitoring would add a step for doctors.",
+      "cue": null,
+      "startMs": 165487,
+      "endMs": 172300
+    },
+    {
+      "index": 20,
+      "sectionIndex": 5,
+      "section": "Before February 28",
+      "text": "After that, wait for RAINIER's two-year result. That will show whether the early marker carries through to the kidney.",
+      "cue": null,
+      "startMs": 172300,
+      "endMs": 179022
+    },
+    {
+      "index": 21,
+      "sectionIndex": 5,
+      "section": "Before February 28",
+      "text": "The Catalyst Brief follows drugs like this one every week. It's free, at thecatalystbrief.com. Signal over noise.",
+      "cue": null,
+      "startMs": 179022,
+      "endMs": 187120
+    }
+  ],
+  "words": [
+    {
+      "raw": "Vertex",
+      "beat": 0,
+      "startMs": 40,
+      "endMs": 500
+    },
+    {
+      "raw": "was",
+      "beat": 0,
+      "startMs": 500,
+      "endMs": 750
+    },
+    {
+      "raw": "six",
+      "beat": 0,
+      "startMs": 750,
+      "endMs": 1040
+    },
+    {
+      "raw": "days",
+      "beat": 0,
+      "startMs": 1040,
+      "endMs": 1330
+    },
+    {
+      "raw": "from",
+      "beat": 0,
+      "startMs": 1330,
+      "endMs": 1660
+    },
+    {
+      "raw": "an",
+      "beat": 0,
+      "startMs": 1660,
+      "endMs": 1880
+    },
+    {
+      "raw": "FDA",
+      "beat": 0,
+      "startMs": 1880,
+      "endMs": 2100
+    },
+    {
+      "raw": "decision",
+      "beat": 0,
+      "startMs": 2100,
+      "endMs": 2800
+    },
+    {
+      "raw": "on",
+      "beat": 0,
+      "startMs": 2800,
+      "endMs": 2960
+    },
+    {
+      "raw": "its",
+      "beat": 0,
+      "startMs": 2960,
+      "endMs": 3250
+    },
+    {
+      "raw": "kidney",
+      "beat": 0,
+      "startMs": 3250,
+      "endMs": 3710
+    },
+    {
+      "raw": "drug.",
+      "beat": 0,
+      "startMs": 3710,
+      "endMs": 4360
+    },
+    {
+      "raw": "Then",
+      "beat": 0,
+      "startMs": 4360,
+      "endMs": 4710
+    },
+    {
+      "raw": "the",
+      "beat": 0,
+      "startMs": 4710,
+      "endMs": 4980
+    },
+    {
+      "raw": "agency",
+      "beat": 0,
+      "startMs": 4980,
+      "endMs": 5380
+    },
+    {
+      "raw": "moved",
+      "beat": 0,
+      "startMs": 5380,
+      "endMs": 5860
+    },
+    {
+      "raw": "the",
+      "beat": 0,
+      "startMs": 5860,
+      "endMs": 5920
+    },
+    {
+      "raw": "date.",
+      "beat": 0,
+      "startMs": 5920,
+      "endMs": 6640
+    },
+    {
+      "raw": "But",
+      "beat": 1,
+      "startMs": 6826,
+      "endMs": 6850
+    },
+    {
+      "raw": "three",
+      "beat": 1,
+      "startMs": 6850,
+      "endMs": 7200
+    },
+    {
+      "raw": "months",
+      "beat": 1,
+      "startMs": 7200,
+      "endMs": 7620
+    },
+    {
+      "raw": "may",
+      "beat": 1,
+      "startMs": 7620,
+      "endMs": 7840
+    },
+    {
+      "raw": "be",
+      "beat": 1,
+      "startMs": 7840,
+      "endMs": 7970
+    },
+    {
+      "raw": "the",
+      "beat": 1,
+      "startMs": 7970,
+      "endMs": 8190
+    },
+    {
+      "raw": "smaller",
+      "beat": 1,
+      "startMs": 8190,
+      "endMs": 8690
+    },
+    {
+      "raw": "problem.",
+      "beat": 1,
+      "startMs": 8690,
+      "endMs": 9540
+    },
+    {
+      "raw": "Two",
+      "beat": 1,
+      "startMs": 9540,
+      "endMs": 9700
+    },
+    {
+      "raw": "rivals",
+      "beat": 1,
+      "startMs": 9700,
+      "endMs": 10340
+    },
+    {
+      "raw": "already",
+      "beat": 1,
+      "startMs": 10340,
+      "endMs": 10720
+    },
+    {
+      "raw": "hold",
+      "beat": 1,
+      "startMs": 10720,
+      "endMs": 10960
+    },
+    {
+      "raw": "something",
+      "beat": 1,
+      "startMs": 10960,
+      "endMs": 11360
+    },
+    {
+      "raw": "povetacicept",
+      "beat": 1,
+      "startMs": 11360,
+      "endMs": 12240
+    },
+    {
+      "raw": "does",
+      "beat": 1,
+      "startMs": 12240,
+      "endMs": 12560
+    },
+    {
+      "raw": "not",
+      "beat": 1,
+      "startMs": 12560,
+      "endMs": 12790
+    },
+    {
+      "raw": "have",
+      "beat": 1,
+      "startMs": 12790,
+      "endMs": 13120
+    },
+    {
+      "raw": "yet.",
+      "beat": 1,
+      "startMs": 13120,
+      "endMs": 13840
+    },
+    {
+      "raw": "Povetacicept",
+      "beat": 2,
+      "startMs": 13938,
+      "endMs": 14640
+    },
+    {
+      "raw": "is",
+      "beat": 2,
+      "startMs": 14640,
+      "endMs": 14840
+    },
+    {
+      "raw": "Vertex's",
+      "beat": 2,
+      "startMs": 14840,
+      "endMs": 15440
+    },
+    {
+      "raw": "drug",
+      "beat": 2,
+      "startMs": 15440,
+      "endMs": 15840
+    },
+    {
+      "raw": "for",
+      "beat": 2,
+      "startMs": 15840,
+      "endMs": 16080
+    },
+    {
+      "raw": "IgA",
+      "beat": 2,
+      "startMs": 16080,
+      "endMs": 16390
+    },
+    {
+      "raw": "nephropathy,",
+      "beat": 2,
+      "startMs": 16390,
+      "endMs": 17880
+    },
+    {
+      "raw": "an",
+      "beat": 2,
+      "startMs": 17914,
+      "endMs": 17920
+    },
+    {
+      "raw": "immune",
+      "beat": 2,
+      "startMs": 17920,
+      "endMs": 18260
+    },
+    {
+      "raw": "disease",
+      "beat": 2,
+      "startMs": 18260,
+      "endMs": 18720
+    },
+    {
+      "raw": "that",
+      "beat": 2,
+      "startMs": 18720,
+      "endMs": 19060
+    },
+    {
+      "raw": "damages",
+      "beat": 2,
+      "startMs": 19060,
+      "endMs": 19570
+    },
+    {
+      "raw": "the",
+      "beat": 2,
+      "startMs": 19570,
+      "endMs": 19780
+    },
+    {
+      "raw": "kidney's",
+      "beat": 2,
+      "startMs": 19780,
+      "endMs": 20380
+    },
+    {
+      "raw": "filters.",
+      "beat": 2,
+      "startMs": 20380,
+      "endMs": 21190
+    },
+    {
+      "raw": "The",
+      "beat": 3,
+      "startMs": 21190,
+      "endMs": 21360
+    },
+    {
+      "raw": "FDA",
+      "beat": 3,
+      "startMs": 21360,
+      "endMs": 21590
+    },
+    {
+      "raw": "was",
+      "beat": 3,
+      "startMs": 21590,
+      "endMs": 21820
+    },
+    {
+      "raw": "due",
+      "beat": 3,
+      "startMs": 21820,
+      "endMs": 22080
+    },
+    {
+      "raw": "to",
+      "beat": 3,
+      "startMs": 22080,
+      "endMs": 22200
+    },
+    {
+      "raw": "decide",
+      "beat": 3,
+      "startMs": 22200,
+      "endMs": 22650
+    },
+    {
+      "raw": "by",
+      "beat": 3,
+      "startMs": 22650,
+      "endMs": 22800
+    },
+    {
+      "raw": "November",
+      "beat": 3,
+      "startMs": 22800,
+      "endMs": 23410
+    },
+    {
+      "raw": "30.",
+      "beat": 3,
+      "startMs": 23410,
+      "endMs": 24280
+    },
+    {
+      "raw": "On",
+      "beat": 3,
+      "startMs": 24386,
+      "endMs": 24386
+    },
+    {
+      "raw": "November",
+      "beat": 3,
+      "startMs": 24500,
+      "endMs": 24800
+    },
+    {
+      "raw": "24,",
+      "beat": 3,
+      "startMs": 24800,
+      "endMs": 25680
+    },
+    {
+      "raw": "it",
+      "beat": 3,
+      "startMs": 25800,
+      "endMs": 25830
+    },
+    {
+      "raw": "told",
+      "beat": 3,
+      "startMs": 25980,
+      "endMs": 26140
+    },
+    {
+      "raw": "Vertex",
+      "beat": 3,
+      "startMs": 26140,
+      "endMs": 26650
+    },
+    {
+      "raw": "it",
+      "beat": 3,
+      "startMs": 26650,
+      "endMs": 26790
+    },
+    {
+      "raw": "needed",
+      "beat": 3,
+      "startMs": 26790,
+      "endMs": 27210
+    },
+    {
+      "raw": "more",
+      "beat": 3,
+      "startMs": 27210,
+      "endMs": 27510
+    },
+    {
+      "raw": "time.",
+      "beat": 3,
+      "startMs": 27510,
+      "endMs": 28290
+    },
+    {
+      "raw": "The",
+      "beat": 3,
+      "startMs": 28355,
+      "endMs": 28360
+    },
+    {
+      "raw": "new",
+      "beat": 3,
+      "startMs": 28500,
+      "endMs": 28520
+    },
+    {
+      "raw": "date",
+      "beat": 3,
+      "startMs": 28620,
+      "endMs": 28830
+    },
+    {
+      "raw": "is",
+      "beat": 3,
+      "startMs": 28830,
+      "endMs": 29000
+    },
+    {
+      "raw": "no",
+      "beat": 3,
+      "startMs": 29000,
+      "endMs": 29130
+    },
+    {
+      "raw": "later",
+      "beat": 3,
+      "startMs": 29130,
+      "endMs": 29510
+    },
+    {
+      "raw": "than",
+      "beat": 3,
+      "startMs": 29510,
+      "endMs": 29820
+    },
+    {
+      "raw": "February",
+      "beat": 3,
+      "startMs": 29820,
+      "endMs": 30440
+    },
+    {
+      "raw": "28,",
+      "beat": 3,
+      "startMs": 30440,
+      "endMs": 31120
+    },
+    {
+      "raw": "2027.",
+      "beat": 3,
+      "startMs": 31120,
+      "endMs": 32670
+    },
+    {
+      "raw": "Late",
+      "beat": 4,
+      "startMs": 32768,
+      "endMs": 32770
+    },
+    {
+      "raw": "in",
+      "beat": 4,
+      "startMs": 32940,
+      "endMs": 32940
+    },
+    {
+      "raw": "the",
+      "beat": 4,
+      "startMs": 33010,
+      "endMs": 33070
+    },
+    {
+      "raw": "review,",
+      "beat": 4,
+      "startMs": 33070,
+      "endMs": 33960
+    },
+    {
+      "raw": "the",
+      "beat": 4,
+      "startMs": 33962,
+      "endMs": 34000
+    },
+    {
+      "raw": "FDA",
+      "beat": 4,
+      "startMs": 34060,
+      "endMs": 34320
+    },
+    {
+      "raw": "asked",
+      "beat": 4,
+      "startMs": 34320,
+      "endMs": 34640
+    },
+    {
+      "raw": "for",
+      "beat": 4,
+      "startMs": 34640,
+      "endMs": 34880
+    },
+    {
+      "raw": "information.",
+      "beat": 4,
+      "startMs": 34880,
+      "endMs": 36150
+    },
+    {
+      "raw": "It",
+      "beat": 4,
+      "startMs": 36205,
+      "endMs": 36205
+    },
+    {
+      "raw": "classified",
+      "beat": 4,
+      "startMs": 36350,
+      "endMs": 36900
+    },
+    {
+      "raw": "Vertex's",
+      "beat": 4,
+      "startMs": 36900,
+      "endMs": 37520
+    },
+    {
+      "raw": "answer",
+      "beat": 4,
+      "startMs": 37520,
+      "endMs": 38000
+    },
+    {
+      "raw": "as",
+      "beat": 4,
+      "startMs": 38000,
+      "endMs": 38140
+    },
+    {
+      "raw": "a",
+      "beat": 4,
+      "startMs": 38140,
+      "endMs": 38210
+    },
+    {
+      "raw": "major",
+      "beat": 4,
+      "startMs": 38240,
+      "endMs": 38560
+    },
+    {
+      "raw": "amendment.",
+      "beat": 4,
+      "startMs": 38560,
+      "endMs": 39370
+    },
+    {
+      "raw": "Vertex",
+      "beat": 4,
+      "startMs": 39370,
+      "endMs": 39890
+    },
+    {
+      "raw": "has",
+      "beat": 4,
+      "startMs": 39890,
+      "endMs": 40030
+    },
+    {
+      "raw": "not",
+      "beat": 4,
+      "startMs": 40030,
+      "endMs": 40290
+    },
+    {
+      "raw": "said",
+      "beat": 4,
+      "startMs": 40290,
+      "endMs": 40520
+    },
+    {
+      "raw": "what",
+      "beat": 4,
+      "startMs": 40520,
+      "endMs": 40840
+    },
+    {
+      "raw": "the",
+      "beat": 4,
+      "startMs": 40840,
+      "endMs": 41010
+    },
+    {
+      "raw": "question",
+      "beat": 4,
+      "startMs": 41010,
+      "endMs": 41570
+    },
+    {
+      "raw": "was.",
+      "beat": 4,
+      "startMs": 41570,
+      "endMs": 41990
+    },
+    {
+      "raw": "An",
+      "beat": 5,
+      "startMs": 42650,
+      "endMs": 42780
+    },
+    {
+      "raw": "extension",
+      "beat": 5,
+      "startMs": 42850,
+      "endMs": 43440
+    },
+    {
+      "raw": "is",
+      "beat": 5,
+      "startMs": 43440,
+      "endMs": 43600
+    },
+    {
+      "raw": "neither",
+      "beat": 5,
+      "startMs": 43600,
+      "endMs": 44000
+    },
+    {
+      "raw": "a",
+      "beat": 5,
+      "startMs": 44000,
+      "endMs": 44080
+    },
+    {
+      "raw": "rejection",
+      "beat": 5,
+      "startMs": 44080,
+      "endMs": 44810
+    },
+    {
+      "raw": "nor",
+      "beat": 5,
+      "startMs": 44810,
+      "endMs": 45050
+    },
+    {
+      "raw": "an",
+      "beat": 5,
+      "startMs": 45050,
+      "endMs": 45210
+    },
+    {
+      "raw": "approval.",
+      "beat": 5,
+      "startMs": 45210,
+      "endMs": 45970
+    },
+    {
+      "raw": "The",
+      "beat": 6,
+      "startMs": 46550,
+      "endMs": 46600
+    },
+    {
+      "raw": "application",
+      "beat": 6,
+      "startMs": 46680,
+      "endMs": 47240
+    },
+    {
+      "raw": "rests",
+      "beat": 6,
+      "startMs": 47240,
+      "endMs": 47650
+    },
+    {
+      "raw": "on",
+      "beat": 6,
+      "startMs": 47650,
+      "endMs": 47810
+    },
+    {
+      "raw": "a",
+      "beat": 6,
+      "startMs": 47810,
+      "endMs": 47890
+    },
+    {
+      "raw": "trial",
+      "beat": 6,
+      "startMs": 47890,
+      "endMs": 48300
+    },
+    {
+      "raw": "called",
+      "beat": 6,
+      "startMs": 48300,
+      "endMs": 48790
+    },
+    {
+      "raw": "RAINIER,",
+      "beat": 6,
+      "startMs": 48790,
+      "endMs": 49560
+    },
+    {
+      "raw": "and",
+      "beat": 6,
+      "startMs": 49650,
+      "endMs": 49650
+    },
+    {
+      "raw": "on",
+      "beat": 6,
+      "startMs": 49780,
+      "endMs": 49780
+    },
+    {
+      "raw": "one",
+      "beat": 6,
+      "startMs": 49880,
+      "endMs": 50080
+    },
+    {
+      "raw": "early",
+      "beat": 6,
+      "startMs": 50080,
+      "endMs": 50580
+    },
+    {
+      "raw": "marker:",
+      "beat": 6,
+      "startMs": 50580,
+      "endMs": 51200
+    },
+    {
+      "raw": "protein",
+      "beat": 6,
+      "startMs": 51295,
+      "endMs": 51750
+    },
+    {
+      "raw": "leaking",
+      "beat": 6,
+      "startMs": 51750,
+      "endMs": 52300
+    },
+    {
+      "raw": "into",
+      "beat": 6,
+      "startMs": 52300,
+      "endMs": 52620
+    },
+    {
+      "raw": "the",
+      "beat": 6,
+      "startMs": 52620,
+      "endMs": 52860
+    },
+    {
+      "raw": "urine.",
+      "beat": 6,
+      "startMs": 52860,
+      "endMs": 53570
+    },
+    {
+      "raw": "In",
+      "beat": 7,
+      "startMs": 53570,
+      "endMs": 53650
+    },
+    {
+      "raw": "an",
+      "beat": 7,
+      "startMs": 53650,
+      "endMs": 53830
+    },
+    {
+      "raw": "interim",
+      "beat": 7,
+      "startMs": 53830,
+      "endMs": 54360
+    },
+    {
+      "raw": "analysis",
+      "beat": 7,
+      "startMs": 54360,
+      "endMs": 54990
+    },
+    {
+      "raw": "of",
+      "beat": 7,
+      "startMs": 54990,
+      "endMs": 55150
+    },
+    {
+      "raw": "199",
+      "beat": 7,
+      "startMs": 55150,
+      "endMs": 55860
+    },
+    {
+      "raw": "patients,",
+      "beat": 7,
+      "startMs": 55860,
+      "endMs": 56920
+    },
+    {
+      "raw": "povetacicept",
+      "beat": 7,
+      "startMs": 56924,
+      "endMs": 57810
+    },
+    {
+      "raw": "cut",
+      "beat": 7,
+      "startMs": 57810,
+      "endMs": 57920
+    },
+    {
+      "raw": "that",
+      "beat": 7,
+      "startMs": 57920,
+      "endMs": 58310
+    },
+    {
+      "raw": "protein",
+      "beat": 7,
+      "startMs": 58310,
+      "endMs": 58850
+    },
+    {
+      "raw": "by",
+      "beat": 7,
+      "startMs": 58850,
+      "endMs": 59080
+    },
+    {
+      "raw": "49.8%",
+      "beat": 7,
+      "startMs": 59080,
+      "endMs": 60130
+    },
+    {
+      "raw": "against",
+      "beat": 7,
+      "startMs": 60130,
+      "endMs": 60720
+    },
+    {
+      "raw": "placebo",
+      "beat": 7,
+      "startMs": 60720,
+      "endMs": 61290
+    },
+    {
+      "raw": "at",
+      "beat": 7,
+      "startMs": 61290,
+      "endMs": 61460
+    },
+    {
+      "raw": "week",
+      "beat": 7,
+      "startMs": 61460,
+      "endMs": 61800
+    },
+    {
+      "raw": "36.",
+      "beat": 7,
+      "startMs": 61800,
+      "endMs": 62550
+    },
+    {
+      "raw": "Serious",
+      "beat": 8,
+      "startMs": 63300,
+      "endMs": 63380
+    },
+    {
+      "raw": "infections",
+      "beat": 8,
+      "startMs": 63650,
+      "endMs": 64050
+    },
+    {
+      "raw": "were",
+      "beat": 8,
+      "startMs": 64050,
+      "endMs": 64340
+    },
+    {
+      "raw": "the",
+      "beat": 8,
+      "startMs": 64340,
+      "endMs": 64640
+    },
+    {
+      "raw": "same",
+      "beat": 8,
+      "startMs": 64640,
+      "endMs": 64960
+    },
+    {
+      "raw": "in",
+      "beat": 8,
+      "startMs": 64960,
+      "endMs": 65120
+    },
+    {
+      "raw": "both",
+      "beat": 8,
+      "startMs": 65120,
+      "endMs": 65460
+    },
+    {
+      "raw": "groups,",
+      "beat": 8,
+      "startMs": 65460,
+      "endMs": 65920
+    },
+    {
+      "raw": "at",
+      "beat": 8,
+      "startMs": 65920,
+      "endMs": 66090
+    },
+    {
+      "raw": "0.5%.",
+      "beat": 8,
+      "startMs": 66090,
+      "endMs": 67180
+    },
+    {
+      "raw": "Infections",
+      "beat": 8,
+      "startMs": 68000,
+      "endMs": 68030
+    },
+    {
+      "raw": "of",
+      "beat": 8,
+      "startMs": 68560,
+      "endMs": 68560
+    },
+    {
+      "raw": "any",
+      "beat": 8,
+      "startMs": 68650,
+      "endMs": 68650
+    },
+    {
+      "raw": "kind",
+      "beat": 8,
+      "startMs": 68800,
+      "endMs": 68800
+    },
+    {
+      "raw": "were",
+      "beat": 8,
+      "startMs": 68980,
+      "endMs": 69130
+    },
+    {
+      "raw": "higher",
+      "beat": 8,
+      "startMs": 69200,
+      "endMs": 69700
+    },
+    {
+      "raw": "on",
+      "beat": 8,
+      "startMs": 69700,
+      "endMs": 69810
+    },
+    {
+      "raw": "the",
+      "beat": 8,
+      "startMs": 69810,
+      "endMs": 70060
+    },
+    {
+      "raw": "drug,",
+      "beat": 8,
+      "startMs": 70060,
+      "endMs": 71010
+    },
+    {
+      "raw": "46%",
+      "beat": 8,
+      "startMs": 71010,
+      "endMs": 71160
+    },
+    {
+      "raw": "against",
+      "beat": 8,
+      "startMs": 71160,
+      "endMs": 71750
+    },
+    {
+      "raw": "40.5%.",
+      "beat": 8,
+      "startMs": 71750,
+      "endMs": 73200
+    },
+    {
+      "raw": "A",
+      "beat": 9,
+      "startMs": 74250,
+      "endMs": 74320
+    },
+    {
+      "raw": "citizen",
+      "beat": 9,
+      "startMs": 74360,
+      "endMs": 74720
+    },
+    {
+      "raw": "petition",
+      "beat": 9,
+      "startMs": 74720,
+      "endMs": 75280
+    },
+    {
+      "raw": "filed",
+      "beat": 9,
+      "startMs": 75280,
+      "endMs": 75730
+    },
+    {
+      "raw": "in",
+      "beat": 9,
+      "startMs": 75730,
+      "endMs": 75880
+    },
+    {
+      "raw": "October",
+      "beat": 9,
+      "startMs": 75880,
+      "endMs": 76570
+    },
+    {
+      "raw": "wants",
+      "beat": 9,
+      "startMs": 76570,
+      "endMs": 76910
+    },
+    {
+      "raw": "the",
+      "beat": 9,
+      "startMs": 76910,
+      "endMs": 77210
+    },
+    {
+      "raw": "FDA",
+      "beat": 9,
+      "startMs": 77210,
+      "endMs": 77430
+    },
+    {
+      "raw": "to",
+      "beat": 9,
+      "startMs": 77430,
+      "endMs": 77610
+    },
+    {
+      "raw": "require",
+      "beat": 9,
+      "startMs": 77610,
+      "endMs": 78200
+    },
+    {
+      "raw": "monitoring",
+      "beat": 9,
+      "startMs": 78200,
+      "endMs": 79080
+    },
+    {
+      "raw": "of",
+      "beat": 9,
+      "startMs": 79080,
+      "endMs": 79230
+    },
+    {
+      "raw": "IgG,",
+      "beat": 9,
+      "startMs": 79230,
+      "endMs": 79650
+    },
+    {
+      "raw": "an",
+      "beat": 9,
+      "startMs": 79650,
+      "endMs": 79820
+    },
+    {
+      "raw": "antibody",
+      "beat": 9,
+      "startMs": 79820,
+      "endMs": 80510
+    },
+    {
+      "raw": "that",
+      "beat": 9,
+      "startMs": 80510,
+      "endMs": 80850
+    },
+    {
+      "raw": "helps",
+      "beat": 9,
+      "startMs": 80850,
+      "endMs": 81360
+    },
+    {
+      "raw": "fight",
+      "beat": 9,
+      "startMs": 81360,
+      "endMs": 81600
+    },
+    {
+      "raw": "infection.",
+      "beat": 9,
+      "startMs": 81600,
+      "endMs": 82640
+    },
+    {
+      "raw": "Vertex",
+      "beat": 9,
+      "startMs": 82713,
+      "endMs": 83020
+    },
+    {
+      "raw": "says",
+      "beat": 9,
+      "startMs": 83020,
+      "endMs": 83290
+    },
+    {
+      "raw": "its",
+      "beat": 9,
+      "startMs": 83290,
+      "endMs": 83470
+    },
+    {
+      "raw": "label",
+      "beat": 9,
+      "startMs": 83470,
+      "endMs": 83790
+    },
+    {
+      "raw": "should",
+      "beat": 9,
+      "startMs": 83790,
+      "endMs": 84180
+    },
+    {
+      "raw": "not",
+      "beat": 9,
+      "startMs": 84180,
+      "endMs": 84370
+    },
+    {
+      "raw": "need",
+      "beat": 9,
+      "startMs": 84370,
+      "endMs": 84630
+    },
+    {
+      "raw": "that.",
+      "beat": 9,
+      "startMs": 84630,
+      "endMs": 85120
+    },
+    {
+      "raw": "Analysts",
+      "beat": 9,
+      "startMs": 85750,
+      "endMs": 85830
+    },
+    {
+      "raw": "have",
+      "beat": 9,
+      "startMs": 86020,
+      "endMs": 86170
+    },
+    {
+      "raw": "tied",
+      "beat": 9,
+      "startMs": 86170,
+      "endMs": 86520
+    },
+    {
+      "raw": "the",
+      "beat": 9,
+      "startMs": 86520,
+      "endMs": 86820
+    },
+    {
+      "raw": "delay",
+      "beat": 9,
+      "startMs": 86820,
+      "endMs": 87200
+    },
+    {
+      "raw": "to",
+      "beat": 9,
+      "startMs": 87200,
+      "endMs": 87360
+    },
+    {
+      "raw": "that",
+      "beat": 9,
+      "startMs": 87360,
+      "endMs": 87710
+    },
+    {
+      "raw": "question,",
+      "beat": 9,
+      "startMs": 87710,
+      "endMs": 88320
+    },
+    {
+      "raw": "or",
+      "beat": 9,
+      "startMs": 88400,
+      "endMs": 88472
+    },
+    {
+      "raw": "to",
+      "beat": 9,
+      "startMs": 88560,
+      "endMs": 88580
+    },
+    {
+      "raw": "manufacturing.",
+      "beat": 9,
+      "startMs": 88680,
+      "endMs": 90010
+    },
+    {
+      "raw": "Neither",
+      "beat": 9,
+      "startMs": 90010,
+      "endMs": 90130
+    },
+    {
+      "raw": "is",
+      "beat": 9,
+      "startMs": 90130,
+      "endMs": 90260
+    },
+    {
+      "raw": "confirmed.",
+      "beat": 9,
+      "startMs": 90260,
+      "endMs": 91110
+    },
+    {
+      "raw": "Now",
+      "beat": 10,
+      "startMs": 91680,
+      "endMs": 91780
+    },
+    {
+      "raw": "look",
+      "beat": 10,
+      "startMs": 91850,
+      "endMs": 91850
+    },
+    {
+      "raw": "at",
+      "beat": 10,
+      "startMs": 91960,
+      "endMs": 91970
+    },
+    {
+      "raw": "the",
+      "beat": 10,
+      "startMs": 92060,
+      "endMs": 92250
+    },
+    {
+      "raw": "competition.",
+      "beat": 10,
+      "startMs": 92250,
+      "endMs": 93600
+    },
+    {
+      "raw": "Otsuka's",
+      "beat": 11,
+      "startMs": 93700,
+      "endMs": 94170
+    },
+    {
+      "raw": "Voyxact",
+      "beat": 11,
+      "startMs": 94170,
+      "endMs": 94750
+    },
+    {
+      "raw": "has",
+      "beat": 11,
+      "startMs": 94750,
+      "endMs": 95020
+    },
+    {
+      "raw": "had",
+      "beat": 11,
+      "startMs": 95020,
+      "endMs": 95190
+    },
+    {
+      "raw": "accelerated",
+      "beat": 11,
+      "startMs": 95190,
+      "endMs": 96000
+    },
+    {
+      "raw": "approval",
+      "beat": 11,
+      "startMs": 96000,
+      "endMs": 96620
+    },
+    {
+      "raw": "since",
+      "beat": 11,
+      "startMs": 96620,
+      "endMs": 96960
+    },
+    {
+      "raw": "November",
+      "beat": 11,
+      "startMs": 96960,
+      "endMs": 97550
+    },
+    {
+      "raw": "2025.",
+      "beat": 11,
+      "startMs": 97550,
+      "endMs": 98840
+    },
+    {
+      "raw": "Vera's",
+      "beat": 11,
+      "startMs": 98840,
+      "endMs": 99260
+    },
+    {
+      "raw": "Trutakna",
+      "beat": 11,
+      "startMs": 99260,
+      "endMs": 100000
+    },
+    {
+      "raw": "got",
+      "beat": 11,
+      "startMs": 100000,
+      "endMs": 100240
+    },
+    {
+      "raw": "its",
+      "beat": 11,
+      "startMs": 100240,
+      "endMs": 100400
+    },
+    {
+      "raw": "own",
+      "beat": 11,
+      "startMs": 100400,
+      "endMs": 100640
+    },
+    {
+      "raw": "this",
+      "beat": 11,
+      "startMs": 100640,
+      "endMs": 101010
+    },
+    {
+      "raw": "July,",
+      "beat": 11,
+      "startMs": 101010,
+      "endMs": 101390
+    },
+    {
+      "raw": "and",
+      "beat": 11,
+      "startMs": 101680,
+      "endMs": 101730
+    },
+    {
+      "raw": "it",
+      "beat": 11,
+      "startMs": 101760,
+      "endMs": 101770
+    },
+    {
+      "raw": "blocks",
+      "beat": 11,
+      "startMs": 101900,
+      "endMs": 102220
+    },
+    {
+      "raw": "the",
+      "beat": 11,
+      "startMs": 102220,
+      "endMs": 102450
+    },
+    {
+      "raw": "same",
+      "beat": 11,
+      "startMs": 102450,
+      "endMs": 102750
+    },
+    {
+      "raw": "two",
+      "beat": 11,
+      "startMs": 102750,
+      "endMs": 102980
+    },
+    {
+      "raw": "targets",
+      "beat": 11,
+      "startMs": 102980,
+      "endMs": 103510
+    },
+    {
+      "raw": "as",
+      "beat": 11,
+      "startMs": 103510,
+      "endMs": 103680
+    },
+    {
+      "raw": "povetacicept,",
+      "beat": 11,
+      "startMs": 103680,
+      "endMs": 104700
+    },
+    {
+      "raw": "BAFF",
+      "beat": 11,
+      "startMs": 104700,
+      "endMs": 105270
+    },
+    {
+      "raw": "and",
+      "beat": 11,
+      "startMs": 105270,
+      "endMs": 105460
+    },
+    {
+      "raw": "APRIL.",
+      "beat": 11,
+      "startMs": 105460,
+      "endMs": 106270
+    },
+    {
+      "raw": "Both",
+      "beat": 12,
+      "startMs": 106270,
+      "endMs": 106440
+    },
+    {
+      "raw": "were",
+      "beat": 12,
+      "startMs": 106440,
+      "endMs": 106720
+    },
+    {
+      "raw": "cleared",
+      "beat": 12,
+      "startMs": 106720,
+      "endMs": 107190
+    },
+    {
+      "raw": "on",
+      "beat": 12,
+      "startMs": 107190,
+      "endMs": 107320
+    },
+    {
+      "raw": "that",
+      "beat": 12,
+      "startMs": 107320,
+      "endMs": 107580
+    },
+    {
+      "raw": "same",
+      "beat": 12,
+      "startMs": 107580,
+      "endMs": 107840
+    },
+    {
+      "raw": "early",
+      "beat": 12,
+      "startMs": 107840,
+      "endMs": 108170
+    },
+    {
+      "raw": "marker.",
+      "beat": 12,
+      "startMs": 108170,
+      "endMs": 109050
+    },
+    {
+      "raw": "Since",
+      "beat": 12,
+      "startMs": 109050,
+      "endMs": 109140
+    },
+    {
+      "raw": "then,",
+      "beat": 12,
+      "startMs": 109140,
+      "endMs": 109490
+    },
+    {
+      "raw": "both",
+      "beat": 12,
+      "startMs": 109490,
+      "endMs": 109880
+    },
+    {
+      "raw": "have",
+      "beat": 12,
+      "startMs": 109880,
+      "endMs": 110010
+    },
+    {
+      "raw": "reported",
+      "beat": 12,
+      "startMs": 110010,
+      "endMs": 110540
+    },
+    {
+      "raw": "what",
+      "beat": 12,
+      "startMs": 110540,
+      "endMs": 110800
+    },
+    {
+      "raw": "matters",
+      "beat": 12,
+      "startMs": 110800,
+      "endMs": 111360
+    },
+    {
+      "raw": "more",
+      "beat": 12,
+      "startMs": 111360,
+      "endMs": 111600
+    },
+    {
+      "raw": "to",
+      "beat": 12,
+      "startMs": 111600,
+      "endMs": 111790
+    },
+    {
+      "raw": "a",
+      "beat": 12,
+      "startMs": 111790,
+      "endMs": 111900
+    },
+    {
+      "raw": "patient:",
+      "beat": 12,
+      "startMs": 111900,
+      "endMs": 112640
+    },
+    {
+      "raw": "how",
+      "beat": 12,
+      "startMs": 112700,
+      "endMs": 112840
+    },
+    {
+      "raw": "fast",
+      "beat": 12,
+      "startMs": 112900,
+      "endMs": 113160
+    },
+    {
+      "raw": "the",
+      "beat": 12,
+      "startMs": 113160,
+      "endMs": 113310
+    },
+    {
+      "raw": "kidney",
+      "beat": 12,
+      "startMs": 113310,
+      "endMs": 113740
+    },
+    {
+      "raw": "loses",
+      "beat": 12,
+      "startMs": 113740,
+      "endMs": 114060
+    },
+    {
+      "raw": "function",
+      "beat": 12,
+      "startMs": 114060,
+      "endMs": 114610
+    },
+    {
+      "raw": "over",
+      "beat": 12,
+      "startMs": 114610,
+      "endMs": 114880
+    },
+    {
+      "raw": "two",
+      "beat": 12,
+      "startMs": 114880,
+      "endMs": 115080
+    },
+    {
+      "raw": "years.",
+      "beat": 12,
+      "startMs": 115080,
+      "endMs": 115670
+    },
+    {
+      "raw": "On",
+      "beat": 13,
+      "startMs": 116400,
+      "endMs": 116400
+    },
+    {
+      "raw": "Voyxact,",
+      "beat": 13,
+      "startMs": 116550,
+      "endMs": 117400
+    },
+    {
+      "raw": "the",
+      "beat": 13,
+      "startMs": 117400,
+      "endMs": 117490
+    },
+    {
+      "raw": "yearly",
+      "beat": 13,
+      "startMs": 117490,
+      "endMs": 117920
+    },
+    {
+      "raw": "change",
+      "beat": 13,
+      "startMs": 117920,
+      "endMs": 118240
+    },
+    {
+      "raw": "was",
+      "beat": 13,
+      "startMs": 118240,
+      "endMs": 118400
+    },
+    {
+      "raw": "a",
+      "beat": 13,
+      "startMs": 118400,
+      "endMs": 118560
+    },
+    {
+      "raw": "gain",
+      "beat": 13,
+      "startMs": 118560,
+      "endMs": 118880
+    },
+    {
+      "raw": "of",
+      "beat": 13,
+      "startMs": 118880,
+      "endMs": 119040
+    },
+    {
+      "raw": "0.3",
+      "beat": 13,
+      "startMs": 119040,
+      "endMs": 120000
+    },
+    {
+      "raw": "points.",
+      "beat": 13,
+      "startMs": 120000,
+      "endMs": 120950
+    },
+    {
+      "raw": "On",
+      "beat": 13,
+      "startMs": 120955,
+      "endMs": 121110
+    },
+    {
+      "raw": "placebo,",
+      "beat": 13,
+      "startMs": 121110,
+      "endMs": 122030
+    },
+    {
+      "raw": "a",
+      "beat": 13,
+      "startMs": 122030,
+      "endMs": 122130
+    },
+    {
+      "raw": "loss",
+      "beat": 13,
+      "startMs": 122130,
+      "endMs": 122590
+    },
+    {
+      "raw": "of",
+      "beat": 13,
+      "startMs": 122590,
+      "endMs": 122810
+    },
+    {
+      "raw": "4.2.",
+      "beat": 13,
+      "startMs": 122810,
+      "endMs": 124120
+    },
+    {
+      "raw": "On",
+      "beat": 14,
+      "startMs": 124128,
+      "endMs": 124150
+    },
+    {
+      "raw": "Trutakna,",
+      "beat": 14,
+      "startMs": 124300,
+      "endMs": 125190
+    },
+    {
+      "raw": "a",
+      "beat": 14,
+      "startMs": 125196,
+      "endMs": 125260
+    },
+    {
+      "raw": "loss",
+      "beat": 14,
+      "startMs": 125330,
+      "endMs": 125690
+    },
+    {
+      "raw": "of",
+      "beat": 14,
+      "startMs": 125690,
+      "endMs": 125870
+    },
+    {
+      "raw": "0.6.",
+      "beat": 14,
+      "startMs": 125870,
+      "endMs": 127280
+    },
+    {
+      "raw": "On",
+      "beat": 14,
+      "startMs": 127286,
+      "endMs": 127286
+    },
+    {
+      "raw": "placebo,",
+      "beat": 14,
+      "startMs": 127420,
+      "endMs": 128290
+    },
+    {
+      "raw": "a",
+      "beat": 14,
+      "startMs": 128297,
+      "endMs": 128300
+    },
+    {
+      "raw": "loss",
+      "beat": 14,
+      "startMs": 128420,
+      "endMs": 128700
+    },
+    {
+      "raw": "of",
+      "beat": 14,
+      "startMs": 128700,
+      "endMs": 129040
+    },
+    {
+      "raw": "5.6.",
+      "beat": 14,
+      "startMs": 129040,
+      "endMs": 130320
+    },
+    {
+      "raw": "These",
+      "beat": 15,
+      "startMs": 130451,
+      "endMs": 130620
+    },
+    {
+      "raw": "are",
+      "beat": 15,
+      "startMs": 130620,
+      "endMs": 130800
+    },
+    {
+      "raw": "separate",
+      "beat": 15,
+      "startMs": 130800,
+      "endMs": 131280
+    },
+    {
+      "raw": "trials,",
+      "beat": 15,
+      "startMs": 131280,
+      "endMs": 131760
+    },
+    {
+      "raw": "so",
+      "beat": 15,
+      "startMs": 131760,
+      "endMs": 131990
+    },
+    {
+      "raw": "the",
+      "beat": 15,
+      "startMs": 131990,
+      "endMs": 132060
+    },
+    {
+      "raw": "drugs",
+      "beat": 15,
+      "startMs": 132090,
+      "endMs": 132360
+    },
+    {
+      "raw": "cannot",
+      "beat": 15,
+      "startMs": 132360,
+      "endMs": 132720
+    },
+    {
+      "raw": "be",
+      "beat": 15,
+      "startMs": 132720,
+      "endMs": 132840
+    },
+    {
+      "raw": "ranked",
+      "beat": 15,
+      "startMs": 132840,
+      "endMs": 133200
+    },
+    {
+      "raw": "against",
+      "beat": 15,
+      "startMs": 133200,
+      "endMs": 133620
+    },
+    {
+      "raw": "each",
+      "beat": 15,
+      "startMs": 133620,
+      "endMs": 133860
+    },
+    {
+      "raw": "other.",
+      "beat": 15,
+      "startMs": 133860,
+      "endMs": 134320
+    },
+    {
+      "raw": "But",
+      "beat": 15,
+      "startMs": 134516,
+      "endMs": 134520
+    },
+    {
+      "raw": "both",
+      "beat": 15,
+      "startMs": 134620,
+      "endMs": 134790
+    },
+    {
+      "raw": "companies",
+      "beat": 15,
+      "startMs": 134790,
+      "endMs": 135410
+    },
+    {
+      "raw": "have",
+      "beat": 15,
+      "startMs": 135410,
+      "endMs": 135680
+    },
+    {
+      "raw": "now",
+      "beat": 15,
+      "startMs": 135680,
+      "endMs": 135880
+    },
+    {
+      "raw": "asked",
+      "beat": 15,
+      "startMs": 135880,
+      "endMs": 136270
+    },
+    {
+      "raw": "the",
+      "beat": 15,
+      "startMs": 136270,
+      "endMs": 136420
+    },
+    {
+      "raw": "FDA",
+      "beat": 15,
+      "startMs": 136420,
+      "endMs": 136620
+    },
+    {
+      "raw": "for",
+      "beat": 15,
+      "startMs": 136620,
+      "endMs": 136820
+    },
+    {
+      "raw": "full",
+      "beat": 15,
+      "startMs": 136820,
+      "endMs": 137090
+    },
+    {
+      "raw": "approval.",
+      "beat": 15,
+      "startMs": 137090,
+      "endMs": 137920
+    },
+    {
+      "raw": "RAINIER",
+      "beat": 16,
+      "startMs": 138580,
+      "endMs": 138610
+    },
+    {
+      "raw": "is",
+      "beat": 16,
+      "startMs": 139150,
+      "endMs": 139150
+    },
+    {
+      "raw": "still",
+      "beat": 16,
+      "startMs": 139300,
+      "endMs": 139300
+    },
+    {
+      "raw": "running,",
+      "beat": 16,
+      "startMs": 139560,
+      "endMs": 139870
+    },
+    {
+      "raw": "still",
+      "beat": 16,
+      "startMs": 140250,
+      "endMs": 140310
+    },
+    {
+      "raw": "blinded.",
+      "beat": 16,
+      "startMs": 140560,
+      "endMs": 141370
+    },
+    {
+      "raw": "Its",
+      "beat": 16,
+      "startMs": 141374,
+      "endMs": 141400
+    },
+    {
+      "raw": "kidney",
+      "beat": 16,
+      "startMs": 141500,
+      "endMs": 141810
+    },
+    {
+      "raw": "function",
+      "beat": 16,
+      "startMs": 141810,
+      "endMs": 142360
+    },
+    {
+      "raw": "result",
+      "beat": 16,
+      "startMs": 142360,
+      "endMs": 142810
+    },
+    {
+      "raw": "comes",
+      "beat": 16,
+      "startMs": 142810,
+      "endMs": 143110
+    },
+    {
+      "raw": "at",
+      "beat": 16,
+      "startMs": 143110,
+      "endMs": 143330
+    },
+    {
+      "raw": "two",
+      "beat": 16,
+      "startMs": 143330,
+      "endMs": 143520
+    },
+    {
+      "raw": "years.",
+      "beat": 16,
+      "startMs": 143520,
+      "endMs": 144320
+    },
+    {
+      "raw": "Here",
+      "beat": 17,
+      "startMs": 144478,
+      "endMs": 144600
+    },
+    {
+      "raw": "is",
+      "beat": 17,
+      "startMs": 144600,
+      "endMs": 144740
+    },
+    {
+      "raw": "how",
+      "beat": 17,
+      "startMs": 144740,
+      "endMs": 144950
+    },
+    {
+      "raw": "we",
+      "beat": 17,
+      "startMs": 144950,
+      "endMs": 145090
+    },
+    {
+      "raw": "see",
+      "beat": 17,
+      "startMs": 145090,
+      "endMs": 145290
+    },
+    {
+      "raw": "it.",
+      "beat": 17,
+      "startMs": 145290,
+      "endMs": 145870
+    },
+    {
+      "raw": "The",
+      "beat": 17,
+      "startMs": 145870,
+      "endMs": 145890
+    },
+    {
+      "raw": "February",
+      "beat": 17,
+      "startMs": 145980,
+      "endMs": 146470
+    },
+    {
+      "raw": "date",
+      "beat": 17,
+      "startMs": 146470,
+      "endMs": 146760
+    },
+    {
+      "raw": "decides",
+      "beat": 17,
+      "startMs": 146760,
+      "endMs": 147280
+    },
+    {
+      "raw": "whether",
+      "beat": 17,
+      "startMs": 147280,
+      "endMs": 147520
+    },
+    {
+      "raw": "Vertex",
+      "beat": 17,
+      "startMs": 147520,
+      "endMs": 148110
+    },
+    {
+      "raw": "can",
+      "beat": 17,
+      "startMs": 148110,
+      "endMs": 148320
+    },
+    {
+      "raw": "enter",
+      "beat": 17,
+      "startMs": 148320,
+      "endMs": 148640
+    },
+    {
+      "raw": "this",
+      "beat": 17,
+      "startMs": 148640,
+      "endMs": 148880
+    },
+    {
+      "raw": "market.",
+      "beat": 17,
+      "startMs": 148880,
+      "endMs": 149600
+    },
+    {
+      "raw": "It",
+      "beat": 17,
+      "startMs": 149756,
+      "endMs": 149760
+    },
+    {
+      "raw": "does",
+      "beat": 17,
+      "startMs": 149880,
+      "endMs": 150060
+    },
+    {
+      "raw": "not",
+      "beat": 17,
+      "startMs": 150060,
+      "endMs": 150330
+    },
+    {
+      "raw": "settle",
+      "beat": 17,
+      "startMs": 150330,
+      "endMs": 150750
+    },
+    {
+      "raw": "how",
+      "beat": 17,
+      "startMs": 150750,
+      "endMs": 150980
+    },
+    {
+      "raw": "strong",
+      "beat": 17,
+      "startMs": 150980,
+      "endMs": 151430
+    },
+    {
+      "raw": "its",
+      "beat": 17,
+      "startMs": 151430,
+      "endMs": 151670
+    },
+    {
+      "raw": "case",
+      "beat": 17,
+      "startMs": 151670,
+      "endMs": 151980
+    },
+    {
+      "raw": "is.",
+      "beat": 17,
+      "startMs": 151980,
+      "endMs": 152540
+    },
+    {
+      "raw": "If",
+      "beat": 18,
+      "startMs": 152543,
+      "endMs": 152543
+    },
+    {
+      "raw": "povetacicept",
+      "beat": 18,
+      "startMs": 152680,
+      "endMs": 153480
+    },
+    {
+      "raw": "is",
+      "beat": 18,
+      "startMs": 153480,
+      "endMs": 153620
+    },
+    {
+      "raw": "cleared,",
+      "beat": 18,
+      "startMs": 153620,
+      "endMs": 154410
+    },
+    {
+      "raw": "it",
+      "beat": 18,
+      "startMs": 154420,
+      "endMs": 154495
+    },
+    {
+      "raw": "would",
+      "beat": 18,
+      "startMs": 154560,
+      "endMs": 154640
+    },
+    {
+      "raw": "arrive",
+      "beat": 18,
+      "startMs": 154640,
+      "endMs": 155040
+    },
+    {
+      "raw": "with",
+      "beat": 18,
+      "startMs": 155040,
+      "endMs": 155200
+    },
+    {
+      "raw": "an",
+      "beat": 18,
+      "startMs": 155200,
+      "endMs": 155340
+    },
+    {
+      "raw": "early",
+      "beat": 18,
+      "startMs": 155340,
+      "endMs": 155700
+    },
+    {
+      "raw": "marker,",
+      "beat": 18,
+      "startMs": 155700,
+      "endMs": 156410
+    },
+    {
+      "raw": "next",
+      "beat": 18,
+      "startMs": 156415,
+      "endMs": 156570
+    },
+    {
+      "raw": "to",
+      "beat": 18,
+      "startMs": 156570,
+      "endMs": 156700
+    },
+    {
+      "raw": "two",
+      "beat": 18,
+      "startMs": 156700,
+      "endMs": 156910
+    },
+    {
+      "raw": "drugs",
+      "beat": 18,
+      "startMs": 156910,
+      "endMs": 157270
+    },
+    {
+      "raw": "with",
+      "beat": 18,
+      "startMs": 157270,
+      "endMs": 157550
+    },
+    {
+      "raw": "two-year",
+      "beat": 18,
+      "startMs": 157550,
+      "endMs": 158130
+    },
+    {
+      "raw": "results.",
+      "beat": 18,
+      "startMs": 158130,
+      "endMs": 159060
+    },
+    {
+      "raw": "Its",
+      "beat": 18,
+      "startMs": 159119,
+      "endMs": 159120
+    },
+    {
+      "raw": "schedule,",
+      "beat": 18,
+      "startMs": 159250,
+      "endMs": 159780
+    },
+    {
+      "raw": "every",
+      "beat": 18,
+      "startMs": 159780,
+      "endMs": 160140
+    },
+    {
+      "raw": "four",
+      "beat": 18,
+      "startMs": 160140,
+      "endMs": 160430
+    },
+    {
+      "raw": "weeks,",
+      "beat": 18,
+      "startMs": 160430,
+      "endMs": 161050
+    },
+    {
+      "raw": "beats",
+      "beat": 18,
+      "startMs": 161050,
+      "endMs": 161360
+    },
+    {
+      "raw": "Trutakna's",
+      "beat": 18,
+      "startMs": 161360,
+      "endMs": 162110
+    },
+    {
+      "raw": "weekly",
+      "beat": 18,
+      "startMs": 162110,
+      "endMs": 162570
+    },
+    {
+      "raw": "dose,",
+      "beat": 18,
+      "startMs": 162570,
+      "endMs": 163250
+    },
+    {
+      "raw": "but",
+      "beat": 18,
+      "startMs": 163256,
+      "endMs": 163256
+    },
+    {
+      "raw": "Voyxact",
+      "beat": 18,
+      "startMs": 163420,
+      "endMs": 163860
+    },
+    {
+      "raw": "already",
+      "beat": 18,
+      "startMs": 163860,
+      "endMs": 164390
+    },
+    {
+      "raw": "matches",
+      "beat": 18,
+      "startMs": 164390,
+      "endMs": 164910
+    },
+    {
+      "raw": "it.",
+      "beat": 18,
+      "startMs": 164910,
+      "endMs": 165450
+    },
+    {
+      "raw": "If",
+      "beat": 19,
+      "startMs": 165487,
+      "endMs": 165490
+    },
+    {
+      "raw": "approval",
+      "beat": 19,
+      "startMs": 165580,
+      "endMs": 166060
+    },
+    {
+      "raw": "comes,",
+      "beat": 19,
+      "startMs": 166060,
+      "endMs": 166720
+    },
+    {
+      "raw": "read",
+      "beat": 19,
+      "startMs": 166720,
+      "endMs": 166890
+    },
+    {
+      "raw": "the",
+      "beat": 19,
+      "startMs": 166890,
+      "endMs": 167120
+    },
+    {
+      "raw": "label",
+      "beat": 19,
+      "startMs": 167120,
+      "endMs": 167600
+    },
+    {
+      "raw": "first.",
+      "beat": 19,
+      "startMs": 167600,
+      "endMs": 168480
+    },
+    {
+      "raw": "Required",
+      "beat": 19,
+      "startMs": 168480,
+      "endMs": 168910
+    },
+    {
+      "raw": "IgG",
+      "beat": 19,
+      "startMs": 168910,
+      "endMs": 169150
+    },
+    {
+      "raw": "monitoring",
+      "beat": 19,
+      "startMs": 169150,
+      "endMs": 169970
+    },
+    {
+      "raw": "would",
+      "beat": 19,
+      "startMs": 169970,
+      "endMs": 170380
+    },
+    {
+      "raw": "add",
+      "beat": 19,
+      "startMs": 170380,
+      "endMs": 170620
+    },
+    {
+      "raw": "a",
+      "beat": 19,
+      "startMs": 170620,
+      "endMs": 170700
+    },
+    {
+      "raw": "step",
+      "beat": 19,
+      "startMs": 170700,
+      "endMs": 171030
+    },
+    {
+      "raw": "for",
+      "beat": 19,
+      "startMs": 171030,
+      "endMs": 171270
+    },
+    {
+      "raw": "doctors.",
+      "beat": 19,
+      "startMs": 171270,
+      "endMs": 172300
+    },
+    {
+      "raw": "After",
+      "beat": 20,
+      "startMs": 172300,
+      "endMs": 172560
+    },
+    {
+      "raw": "that,",
+      "beat": 20,
+      "startMs": 172560,
+      "endMs": 173110
+    },
+    {
+      "raw": "wait",
+      "beat": 20,
+      "startMs": 173115,
+      "endMs": 173260
+    },
+    {
+      "raw": "for",
+      "beat": 20,
+      "startMs": 173260,
+      "endMs": 173440
+    },
+    {
+      "raw": "RAINIER's",
+      "beat": 20,
+      "startMs": 173440,
+      "endMs": 174080
+    },
+    {
+      "raw": "two-year",
+      "beat": 20,
+      "startMs": 174080,
+      "endMs": 174560
+    },
+    {
+      "raw": "result.",
+      "beat": 20,
+      "startMs": 174560,
+      "endMs": 175340
+    },
+    {
+      "raw": "That",
+      "beat": 20,
+      "startMs": 175431,
+      "endMs": 175440
+    },
+    {
+      "raw": "will",
+      "beat": 20,
+      "startMs": 175560,
+      "endMs": 175580
+    },
+    {
+      "raw": "show",
+      "beat": 20,
+      "startMs": 175660,
+      "endMs": 175820
+    },
+    {
+      "raw": "whether",
+      "beat": 20,
+      "startMs": 175820,
+      "endMs": 176250
+    },
+    {
+      "raw": "the",
+      "beat": 20,
+      "startMs": 176250,
+      "endMs": 176430
+    },
+    {
+      "raw": "early",
+      "beat": 20,
+      "startMs": 176430,
+      "endMs": 176730
+    },
+    {
+      "raw": "marker",
+      "beat": 20,
+      "startMs": 176730,
+      "endMs": 177090
+    },
+    {
+      "raw": "carries",
+      "beat": 20,
+      "startMs": 177090,
+      "endMs": 177520
+    },
+    {
+      "raw": "through",
+      "beat": 20,
+      "startMs": 177520,
+      "endMs": 177950
+    },
+    {
+      "raw": "to",
+      "beat": 20,
+      "startMs": 177950,
+      "endMs": 178070
+    },
+    {
+      "raw": "the",
+      "beat": 20,
+      "startMs": 178070,
+      "endMs": 178250
+    },
+    {
+      "raw": "kidney.",
+      "beat": 20,
+      "startMs": 178250,
+      "endMs": 178880
+    },
+    {
+      "raw": "The",
+      "beat": 21,
+      "startMs": 179022,
+      "endMs": 179130
+    },
+    {
+      "raw": "Catalyst",
+      "beat": 21,
+      "startMs": 179130,
+      "endMs": 179760
+    },
+    {
+      "raw": "Brief",
+      "beat": 21,
+      "startMs": 179760,
+      "endMs": 180160
+    },
+    {
+      "raw": "follows",
+      "beat": 21,
+      "startMs": 180160,
+      "endMs": 180720
+    },
+    {
+      "raw": "drugs",
+      "beat": 21,
+      "startMs": 180720,
+      "endMs": 181120
+    },
+    {
+      "raw": "like",
+      "beat": 21,
+      "startMs": 181120,
+      "endMs": 181440
+    },
+    {
+      "raw": "this",
+      "beat": 21,
+      "startMs": 181440,
+      "endMs": 181760
+    },
+    {
+      "raw": "one",
+      "beat": 21,
+      "startMs": 181760,
+      "endMs": 182000
+    },
+    {
+      "raw": "every",
+      "beat": 21,
+      "startMs": 182000,
+      "endMs": 182400
+    },
+    {
+      "raw": "week.",
+      "beat": 21,
+      "startMs": 182400,
+      "endMs": 183110
+    },
+    {
+      "raw": "It's",
+      "beat": 21,
+      "startMs": 183117,
+      "endMs": 183280
+    },
+    {
+      "raw": "free,",
+      "beat": 21,
+      "startMs": 183280,
+      "endMs": 183600
+    },
+    {
+      "raw": "at",
+      "beat": 21,
+      "startMs": 183600,
+      "endMs": 183870
+    },
+    {
+      "raw": "thecatalystbrief.com.",
+      "beat": 21,
+      "startMs": 183870,
+      "endMs": 185680
+    },
+    {
+      "raw": "Signal",
+      "beat": 21,
+      "startMs": 185680,
+      "endMs": 186200
+    },
+    {
+      "raw": "over",
+      "beat": 21,
+      "startMs": 186200,
+      "endMs": 186480
+    },
+    {
+      "raw": "noise.",
+      "beat": 21,
+      "startMs": 186480,
+      "endMs": 187120
+    }
+  ],
+  "captions": [
+    {
+      "text": "Vertex was six days from an FDA decision on",
+      "startMs": 40,
+      "endMs": 2960
+    },
+    {
+      "text": "its kidney drug.",
+      "startMs": 2960,
+      "endMs": 4360
+    },
+    {
+      "text": "Then the agency moved the date.",
+      "startMs": 4360,
+      "endMs": 6826
+    },
+    {
+      "text": "But three months may be the smaller problem.",
+      "startMs": 6826,
+      "endMs": 9540
+    },
+    {
+      "text": "Two rivals already hold something povetacicept",
+      "startMs": 9540,
+      "endMs": 12240
+    },
+    {
+      "text": "does not have yet.",
+      "startMs": 12240,
+      "endMs": 13938
+    },
+    {
+      "text": "Povetacicept is Vertex's drug for IgA nephropathy,",
+      "startMs": 13938,
+      "endMs": 17914
+    },
+    {
+      "text": "an immune disease that damages the kidney's filters.",
+      "startMs": 17914,
+      "endMs": 21190
+    },
+    {
+      "text": "The FDA was due to decide by November 30.",
+      "startMs": 21190,
+      "endMs": 24386
+    },
+    {
+      "text": "On November 24, it told Vertex it needed more time.",
+      "startMs": 24386,
+      "endMs": 28355
+    },
+    {
+      "text": "The new date is no later than February 28, 2027.",
+      "startMs": 28355,
+      "endMs": 32768
+    },
+    {
+      "text": "Late in the review, the FDA asked for information.",
+      "startMs": 32768,
+      "endMs": 36205
+    },
+    {
+      "text": "It classified Vertex's answer as a major amendment.",
+      "startMs": 36205,
+      "endMs": 39370
+    },
+    {
+      "text": "Vertex has not said what the question was.",
+      "startMs": 39370,
+      "endMs": 42650
+    },
+    {
+      "text": "An extension is neither a rejection nor an approval.",
+      "startMs": 42650,
+      "endMs": 46550
+    },
+    {
+      "text": "The application rests on a trial called RAINIER,",
+      "startMs": 46550,
+      "endMs": 49650
+    },
+    {
+      "text": "and on one early marker: protein leaking into the urine.",
+      "startMs": 49650,
+      "endMs": 53570
+    },
+    {
+      "text": "In an interim analysis of 199 patients, povetacicept",
+      "startMs": 53570,
+      "endMs": 57810
+    },
+    {
+      "text": "cut that protein by 49.8% against placebo",
+      "startMs": 57810,
+      "endMs": 61290
+    },
+    {
+      "text": "at week 36.",
+      "startMs": 61290,
+      "endMs": 63300
+    },
+    {
+      "text": "Serious infections were the same in both groups, at 0.5%.",
+      "startMs": 63300,
+      "endMs": 68000
+    },
+    {
+      "text": "Infections of any kind were higher on the",
+      "startMs": 68000,
+      "endMs": 70060
+    },
+    {
+      "text": "drug, 46% against 40.5%.",
+      "startMs": 70060,
+      "endMs": 74250
+    },
+    {
+      "text": "A citizen petition filed in October wants",
+      "startMs": 74250,
+      "endMs": 76910
+    },
+    {
+      "text": "the FDA to require monitoring of IgG, an antibody",
+      "startMs": 76910,
+      "endMs": 80510
+    },
+    {
+      "text": "that helps fight infection.",
+      "startMs": 80510,
+      "endMs": 82713
+    },
+    {
+      "text": "Vertex says its label should not need that.",
+      "startMs": 82713,
+      "endMs": 85750
+    },
+    {
+      "text": "Analysts have tied the delay to that question,",
+      "startMs": 85750,
+      "endMs": 88400
+    },
+    {
+      "text": "or to manufacturing.",
+      "startMs": 88400,
+      "endMs": 90010
+    },
+    {
+      "text": "Neither is confirmed.",
+      "startMs": 90010,
+      "endMs": 91680
+    },
+    {
+      "text": "Now look at the competition.",
+      "startMs": 91680,
+      "endMs": 93700
+    },
+    {
+      "text": "Otsuka's Voyxact has had accelerated approval",
+      "startMs": 93700,
+      "endMs": 96620
+    },
+    {
+      "text": "since November 2025.",
+      "startMs": 96620,
+      "endMs": 98840
+    },
+    {
+      "text": "Vera's Trutakna got its own this July, and",
+      "startMs": 98840,
+      "endMs": 101760
+    },
+    {
+      "text": "it blocks the same two targets as povetacicept,",
+      "startMs": 101760,
+      "endMs": 104700
+    },
+    {
+      "text": "BAFF and APRIL.",
+      "startMs": 104700,
+      "endMs": 106270
+    },
+    {
+      "text": "Both were cleared on that same early marker.",
+      "startMs": 106270,
+      "endMs": 109050
+    },
+    {
+      "text": "Since then, both have reported what matters",
+      "startMs": 109050,
+      "endMs": 111360
+    },
+    {
+      "text": "more to a patient: how fast the kidney loses",
+      "startMs": 111360,
+      "endMs": 114060
+    },
+    {
+      "text": "function over two years.",
+      "startMs": 114060,
+      "endMs": 116400
+    },
+    {
+      "text": "On Voyxact, the yearly change was a gain of 0.3 points.",
+      "startMs": 116400,
+      "endMs": 120955
+    },
+    {
+      "text": "On placebo, a loss of 4.2.",
+      "startMs": 120955,
+      "endMs": 124128
+    },
+    {
+      "text": "On Trutakna, a loss of 0.6.",
+      "startMs": 124128,
+      "endMs": 127286
+    },
+    {
+      "text": "On placebo, a loss of 5.6.",
+      "startMs": 127286,
+      "endMs": 130451
+    },
+    {
+      "text": "These are separate trials, so the drugs cannot",
+      "startMs": 130451,
+      "endMs": 132720
+    },
+    {
+      "text": "be ranked against each other.",
+      "startMs": 132720,
+      "endMs": 134516
+    },
+    {
+      "text": "But both companies have now asked the FDA",
+      "startMs": 134516,
+      "endMs": 136620
+    },
+    {
+      "text": "for full approval.",
+      "startMs": 136620,
+      "endMs": 138580
+    },
+    {
+      "text": "RAINIER is still running, still blinded.",
+      "startMs": 138580,
+      "endMs": 141374
+    },
+    {
+      "text": "Its kidney function result comes at two years.",
+      "startMs": 141374,
+      "endMs": 144478
+    },
+    {
+      "text": "Here is how we see it.",
+      "startMs": 144478,
+      "endMs": 145870
+    },
+    {
+      "text": "The February date decides whether Vertex can",
+      "startMs": 145870,
+      "endMs": 148320
+    },
+    {
+      "text": "enter this market.",
+      "startMs": 148320,
+      "endMs": 149756
+    },
+    {
+      "text": "It does not settle how strong its case is.",
+      "startMs": 149756,
+      "endMs": 152543
+    },
+    {
+      "text": "If povetacicept is cleared, it would arrive",
+      "startMs": 152543,
+      "endMs": 155040
+    },
+    {
+      "text": "with an early marker, next to two drugs with",
+      "startMs": 155040,
+      "endMs": 157550
+    },
+    {
+      "text": "two-year results.",
+      "startMs": 157550,
+      "endMs": 159119
+    },
+    {
+      "text": "Its schedule, every four weeks, beats Trutakna's",
+      "startMs": 159119,
+      "endMs": 162110
+    },
+    {
+      "text": "weekly dose, but Voyxact already matches it.",
+      "startMs": 162110,
+      "endMs": 165487
+    },
+    {
+      "text": "If approval comes, read the label first.",
+      "startMs": 165487,
+      "endMs": 168480
+    },
+    {
+      "text": "Required IgG monitoring would add a step for doctors.",
+      "startMs": 168480,
+      "endMs": 172300
+    },
+    {
+      "text": "After that, wait for RAINIER's two-year result.",
+      "startMs": 172300,
+      "endMs": 175431
+    },
+    {
+      "text": "That will show whether the early marker carries",
+      "startMs": 175431,
+      "endMs": 177520
+    },
+    {
+      "text": "through to the kidney.",
+      "startMs": 177520,
+      "endMs": 179022
+    },
+    {
+      "text": "The Catalyst Brief follows drugs like this",
+      "startMs": 179022,
+      "endMs": 181760
+    },
+    {
+      "text": "one every week.",
+      "startMs": 181760,
+      "endMs": 183117
+    },
+    {
+      "text": "It's free, at thecatalystbrief.com.",
+      "startMs": 183117,
+      "endMs": 185680
+    },
+    {
+      "text": "Signal over noise.",
+      "startMs": 185680,
+      "endMs": 187520
+    }
+  ]
+}
