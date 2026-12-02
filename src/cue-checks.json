@@ -1,0 +1,170 @@
+[
+ {
+  "label": "S1 $800M lands",
+  "phrase": "$800",
+  "after": 0,
+  "expect": 100,
+  "blockFrom": 0
+ },
+ {
+  "label": "S1 UPFRONT",
+  "phrase": "upfront,",
+  "after": 0,
+  "expect": 1680,
+  "blockFrom": 0
+ },
+ {
+  "label": "S1 grows",
+  "phrase": "$1.55",
+  "after": 0,
+  "expect": 2862,
+  "blockFrom": 0
+ },
+ {
+  "label": "S1 IN TOTAL",
+  "phrase": "billion",
+  "after": 0,
+  "expect": 3880,
+  "blockFrom": 0
+ },
+ {
+  "label": "S2 UK plinth",
+  "phrase": "UK biotech",
+  "after": 5650,
+  "expect": 7280,
+  "blockFrom": 5650
+ },
+ {
+  "label": "S2 F2G",
+  "phrase": "F2G",
+  "after": 5650,
+  "expect": 8530,
+  "blockFrom": 5650
+ },
+ {
+  "label": "S2 seat",
+  "phrase": "control",
+  "after": 5650,
+  "expect": 9970,
+  "blockFrom": 5650
+ },
+ {
+  "label": "S2 capsule",
+  "phrase": "antifungal called",
+  "after": 5650,
+  "expect": 11470,
+  "blockFrom": 5650
+ },
+ {
+  "label": "S3 target",
+  "phrase": "Its global",
+  "after": 13300,
+  "expect": 13752,
+  "blockFrom": 13300
+ },
+ {
+  "label": "S3 PHASE",
+  "phrase": "Phase",
+  "after": 13300,
+  "expect": 14310,
+  "blockFrom": 13300
+ },
+ {
+  "label": "S3 dart",
+  "phrase": "hit",
+  "after": 13300,
+  "expect": 15740,
+  "blockFrom": 13300
+ },
+ {
+  "label": "S3 PRIMARY",
+  "phrase": "primary",
+  "after": 13300,
+  "expect": 16300,
+  "blockFrom": 13300
+ },
+ {
+  "label": "S3 IA",
+  "phrase": "invasive aspergillosis",
+  "after": 13300,
+  "expect": 17490,
+  "blockFrom": 13300
+ },
+ {
+  "label": "S4 $150M",
+  "phrase": "$150",
+  "after": 19150,
+  "expect": 19505,
+  "blockFrom": 19150
+ },
+ {
+  "label": "S4 unlocks",
+  "phrase": "unlocks",
+  "after": 19150,
+  "expect": 20880,
+  "blockFrom": 19150
+ },
+ {
+  "label": "S4 FDA",
+  "phrase": "FDA",
+  "after": 19150,
+  "expect": 21780,
+  "blockFrom": 19150
+ },
+ {
+  "label": "S4 $600M",
+  "phrase": "$600",
+  "after": 19150,
+  "expect": 23100,
+  "blockFrom": 19150
+ },
+ {
+  "label": "S4 rides",
+  "phrase": "rides",
+  "after": 19150,
+  "expect": 24290,
+  "blockFrom": 19150
+ },
+ {
+  "label": "S6 says",
+  "phrase": "says",
+  "after": 28350,
+  "expect": 29330,
+  "blockFrom": 28350
+ },
+ {
+  "label": "S6 first",
+  "phrase": "first new-mechanism",
+  "after": 28350,
+  "expect": 30420,
+  "blockFrom": 28350
+ },
+ {
+  "label": "CTA logo",
+  "phrase": "More signals",
+  "after": 34250,
+  "expect": 34663,
+  "blockFrom": 34250
+ },
+ {
+  "label": "CTA sub",
+  "phrase": "Catalyst Brief",
+  "after": 34250,
+  "expect": 36480,
+  "blockFrom": 34250
+ },
+ {
+  "label": "CTA button",
+  "phrase": "Subscribe free",
+  "after": 34250,
+  "expect": 37850,
+  "blockFrom": 34250
+ },
+ {
+  "label": "CTA tail",
+  "phrase": "Signal over",
+  "after": 34250,
+  "expect": 39050,
+  "blockFrom": 34250
+ }
+]

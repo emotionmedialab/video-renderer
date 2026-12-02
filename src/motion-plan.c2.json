@@ -1,0 +1,48 @@
+{
+ "composition": "ShionogiF2GReel",
+ "compFile": "src/ShionogiF2GReel.tsx",
+ "chunk": 2,
+ "kit": ["src/kit/shio2.tsx"],
+ "scenes": [
+  {
+   "n": 4, "title": "$150M unlocks, $600M rides", "peakFrame": 765, "world": "ink",
+   "hero": "the deal tower (callback): grey $800M base, red $150M slab, U.S. SALES jack, locked $600M slab", "supports": ["$150M padlock (leaves)", "$600M padlock"],
+   "move": "locked-tranche-callback",
+   "note": "the S1 tower returns on its seats with its white section cut into two locked slabs; on 'unlocks' the $150M padlock springs open and falls away, the slab turns red; on 'rides' a U.S. SALES jack rises between the slabs and lifts the still-locked $600M slab (camera cranes up)",
+   "camera": [{ "cue": "rides", "after": 19150 }],
+   "movers": [
+    { "what": "tower rises in", "ms": 19160, "durMs": 450 },
+    { "what": "$150M lands", "cue": "$150", "after": 19150, "durMs": 400 },
+    { "what": "padlock pops + falls; slab turns red", "cue": "unlocks", "after": 19150, "durMs": 700 },
+    { "what": "ON FDA APPROVAL prints", "cue": "FDA", "after": 19150, "durMs": 380 },
+    { "what": "UP TO $600M lands", "cue": "$600", "after": 19150, "durMs": 400 },
+    { "what": "jack lifts $600M slab (crane)", "ms": 24190, "durMs": 700 }
+   ]
+  },
+  {
+   "n": 5, "title": "not approved tag", "peakFrame": 820, "world": "red",
+   "hero": "the OLOROFIM capsule (red half now ink)", "supports": ["NOT APPROVED / ANYWHERE, YET tag on its string"],
+   "move": "tag-swings-in",
+   "note": "the capsule comes back from depth through the liquid wipe; the white tag swings in on a string from the chrome band, overshoots once and stops; the camera pushes in with the swing",
+   "camera": [{ "ms": 26250 }],
+   "movers": [
+    { "what": "capsule arrives", "ms": 26050, "durMs": 300 },
+    { "what": "tag swings in (push-in)", "ms": 26250, "durMs": 800 }
+   ]
+  },
+  {
+   "n": 6, "title": "20 years under the capsule", "peakFrame": 1010, "world": "ink",
+   "hero": "the capsule on a column of 20 year discs", "supports": ["kicker: SHIONOGI SAYS · IF APPROVED / FIRST NEW MECHANISM / FOR ASPERGILLOSIS IN 20+ YEARS"],
+   "move": "NEW: years-telescope-up",
+   "note": "microscope footage at 0.2 behind; the capsule drops onto the floor; SHIONOGI SAYS · IF APPROVED lands; on 'first new-mechanism' FIRST NEW MECHANISM lands and the capsule's half turns red; on 'in more' 20 grey year discs telescope up under it and lift it (camera cranes up); MORE THAN 20 YEARS prints",
+   "camera": [{ "ms": 32300 }],
+   "movers": [
+    { "what": "capsule drops", "ms": 28400, "durMs": 600 },
+    { "what": "SHIONOGI SAYS lands", "cue": "says", "after": 28350, "durMs": 400 },
+    { "what": "FIRST NEW MECHANISM lands", "cue": "first new-mechanism", "after": 28350, "durMs": 400 },
+    { "what": "discs telescope up (crane)", "ms": 32300, "durMs": 800 },
+    { "what": "FOR ASPERGILLOSIS IN 20+ YEARS prints", "ms": 32800, "durMs": 380 }
+   ]
+  }
+ ]
+}

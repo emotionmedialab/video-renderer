@@ -1,0 +1,712 @@
+{
+  "durationMs": 40160,
+  "fps": 30,
+  "meta": {
+    "title": "Shionogi × F2G — $800M upfront for olorofim",
+    "intro": "",
+    "cta": "More signals like this in this week's Catalyst Brief."
+  },
+  "sections": [
+    {
+      "index": 0,
+      "title": "The deal",
+      "startMs": 100
+    },
+    {
+      "index": 1,
+      "title": "The drug",
+      "startMs": 13752
+    }
+  ],
+  "beats": [
+    {
+      "index": 0,
+      "sectionIndex": 0,
+      "section": "The deal",
+      "text": "$800 million upfront… $1.55 billion in total.",
+      "cue": null,
+      "startMs": 100,
+      "endMs": 5733
+    },
+    {
+      "index": 1,
+      "sectionIndex": 0,
+      "section": "The deal",
+      "text": "Shionogi just agreed to buy UK biotech F2G, for full control of a late-stage antifungal called olorofim.",
+      "cue": null,
+      "startMs": 5733,
+      "endMs": 13752
+    },
+    {
+      "index": 2,
+      "sectionIndex": 1,
+      "section": "The drug",
+      "text": "Its global Phase 3 OASIS trial hit its primary endpoint in invasive aspergillosis.",
+      "cue": null,
+      "startMs": 13752,
+      "endMs": 19505
+    },
+    {
+      "index": 3,
+      "sectionIndex": 1,
+      "section": "The drug",
+      "text": "$150 million unlocks on FDA approval. Up to $600 million rides on U.S. sales.",
+      "cue": null,
+      "startMs": 19505,
+      "endMs": 26060
+    },
+    {
+      "index": 4,
+      "sectionIndex": 1,
+      "section": "The drug",
+      "text": "It is not approved anywhere yet.",
+      "cue": null,
+      "startMs": 26060,
+      "endMs": 28370
+    },
+    {
+      "index": 5,
+      "sectionIndex": 1,
+      "section": "The drug",
+      "text": "If it is, Shionogi says it would be the first new-mechanism drug for this infection in more than 20 years.",
+      "cue": null,
+      "startMs": 28370,
+      "endMs": 34663
+    },
+    {
+      "index": 6,
+      "sectionIndex": 1,
+      "section": "The drug",
+      "text": "More signals like this in this week's Catalyst Brief. Subscribe free — signal over noise.",
+      "cue": null,
+      "startMs": 34663,
+      "endMs": 40160
+    }
+  ],
+  "words": [
+    {
+      "raw": "$800",
+      "beat": 0,
+      "startMs": 100,
+      "endMs": 990
+    },
+    {
+      "raw": "million",
+      "beat": 0,
+      "startMs": 990,
+      "endMs": 1680
+    },
+    {
+      "raw": "upfront…",
+      "beat": 0,
+      "startMs": 1680,
+      "endMs": 2580
+    },
+    {
+      "raw": "$1.55",
+      "beat": 0,
+      "startMs": 2862,
+      "endMs": 3880
+    },
+    {
+      "raw": "billion",
+      "beat": 0,
+      "startMs": 3880,
+      "endMs": 4550
+    },
+    {
+      "raw": "in",
+      "beat": 0,
+      "startMs": 4550,
+      "endMs": 4740
+    },
+    {
+      "raw": "total.",
+      "beat": 0,
+      "startMs": 4740,
+      "endMs": 5720
+    },
+    {
+      "raw": "Shionogi",
+      "beat": 1,
+      "startMs": 5733,
+      "endMs": 6160
+    },
+    {
+      "raw": "just",
+      "beat": 1,
+      "startMs": 6160,
+      "endMs": 6440
+    },
+    {
+      "raw": "agreed",
+      "beat": 1,
+      "startMs": 6440,
+      "endMs": 6870
+    },
+    {
+      "raw": "to",
+      "beat": 1,
+      "startMs": 6870,
+      "endMs": 7040
+    },
+    {
+      "raw": "buy",
+      "beat": 1,
+      "startMs": 7040,
+      "endMs": 7280
+    },
+    {
+      "raw": "UK",
+      "beat": 1,
+      "startMs": 7280,
+      "endMs": 7540
+    },
+    {
+      "raw": "biotech",
+      "beat": 1,
+      "startMs": 7540,
+      "endMs": 8530
+    },
+    {
+      "raw": "F2G,",
+      "beat": 1,
+      "startMs": 8530,
+      "endMs": 9440
+    },
+    {
+      "raw": "for",
+      "beat": 1,
+      "startMs": 9578,
+      "endMs": 9670
+    },
+    {
+      "raw": "full",
+      "beat": 1,
+      "startMs": 9670,
+      "endMs": 9970
+    },
+    {
+      "raw": "control",
+      "beat": 1,
+      "startMs": 9970,
+      "endMs": 10500
+    },
+    {
+      "raw": "of",
+      "beat": 1,
+      "startMs": 10500,
+      "endMs": 10650
+    },
+    {
+      "raw": "a",
+      "beat": 1,
+      "startMs": 10650,
+      "endMs": 10720
+    },
+    {
+      "raw": "late-stage",
+      "beat": 1,
+      "startMs": 10720,
+      "endMs": 11470
+    },
+    {
+      "raw": "antifungal",
+      "beat": 1,
+      "startMs": 11470,
+      "endMs": 12260
+    },
+    {
+      "raw": "called",
+      "beat": 1,
+      "startMs": 12260,
+      "endMs": 12690
+    },
+    {
+      "raw": "olorofim.",
+      "beat": 1,
+      "startMs": 12690,
+      "endMs": 13750
+    },
+    {
+      "raw": "Its",
+      "beat": 2,
+      "startMs": 13752,
+      "endMs": 13850
+    },
+    {
+      "raw": "global",
+      "beat": 2,
+      "startMs": 13850,
+      "endMs": 14310
+    },
+    {
+      "raw": "Phase",
+      "beat": 2,
+      "startMs": 14310,
+      "endMs": 14780
+    },
+    {
+      "raw": "3",
+      "beat": 2,
+      "startMs": 14780,
+      "endMs": 14940
+    },
+    {
+      "raw": "OASIS",
+      "beat": 2,
+      "startMs": 14940,
+      "endMs": 15360
+    },
+    {
+      "raw": "trial",
+      "beat": 2,
+      "startMs": 15360,
+      "endMs": 15740
+    },
+    {
+      "raw": "hit",
+      "beat": 2,
+      "startMs": 15740,
+      "endMs": 15970
+    },
+    {
+      "raw": "its",
+      "beat": 2,
+      "startMs": 15970,
+      "endMs": 16300
+    },
+    {
+      "raw": "primary",
+      "beat": 2,
+      "startMs": 16300,
+      "endMs": 16730
+    },
+    {
+      "raw": "endpoint",
+      "beat": 2,
+      "startMs": 16730,
+      "endMs": 17370
+    },
+    {
+      "raw": "in",
+      "beat": 2,
+      "startMs": 17370,
+      "endMs": 17490
+    },
+    {
+      "raw": "invasive",
+      "beat": 2,
+      "startMs": 17490,
+      "endMs": 18100
+    },
+    {
+      "raw": "aspergillosis.",
+      "beat": 2,
+      "startMs": 18100,
+      "endMs": 19450
+    },
+    {
+      "raw": "$150",
+      "beat": 3,
+      "startMs": 19505,
+      "endMs": 20330
+    },
+    {
+      "raw": "million",
+      "beat": 3,
+      "startMs": 20330,
+      "endMs": 20880
+    },
+    {
+      "raw": "unlocks",
+      "beat": 3,
+      "startMs": 20880,
+      "endMs": 21520
+    },
+    {
+      "raw": "on",
+      "beat": 3,
+      "startMs": 21520,
+      "endMs": 21780
+    },
+    {
+      "raw": "FDA",
+      "beat": 3,
+      "startMs": 21780,
+      "endMs": 22000
+    },
+    {
+      "raw": "approval.",
+      "beat": 3,
+      "startMs": 22000,
+      "endMs": 22800
+    },
+    {
+      "raw": "Up",
+      "beat": 3,
+      "startMs": 22900,
+      "endMs": 22950
+    },
+    {
+      "raw": "to",
+      "beat": 3,
+      "startMs": 23020,
+      "endMs": 23100
+    },
+    {
+      "raw": "$600",
+      "beat": 3,
+      "startMs": 23100,
+      "endMs": 23770
+    },
+    {
+      "raw": "million",
+      "beat": 3,
+      "startMs": 23770,
+      "endMs": 24290
+    },
+    {
+      "raw": "rides",
+      "beat": 3,
+      "startMs": 24290,
+      "endMs": 24670
+    },
+    {
+      "raw": "on",
+      "beat": 3,
+      "startMs": 24670,
+      "endMs": 24810
+    },
+    {
+      "raw": "U.S.",
+      "beat": 3,
+      "startMs": 24810,
+      "endMs": 25390
+    },
+    {
+      "raw": "sales.",
+      "beat": 3,
+      "startMs": 25390,
+      "endMs": 26060
+    },
+    {
+      "raw": "It",
+      "beat": 4,
+      "startMs": 26060,
+      "endMs": 26130
+    },
+    {
+      "raw": "is",
+      "beat": 4,
+      "startMs": 26130,
+      "endMs": 26280
+    },
+    {
+      "raw": "not",
+      "beat": 4,
+      "startMs": 26280,
+      "endMs": 26500
+    },
+    {
+      "raw": "approved",
+      "beat": 4,
+      "startMs": 26500,
+      "endMs": 27230
+    },
+    {
+      "raw": "anywhere",
+      "beat": 4,
+      "startMs": 27238,
+      "endMs": 27700
+    },
+    {
+      "raw": "yet.",
+      "beat": 4,
+      "startMs": 27700,
+      "endMs": 28240
+    },
+    {
+      "raw": "If",
+      "beat": 5,
+      "startMs": 28370,
+      "endMs": 28380
+    },
+    {
+      "raw": "it",
+      "beat": 5,
+      "startMs": 28450,
+      "endMs": 28520
+    },
+    {
+      "raw": "is,",
+      "beat": 5,
+      "startMs": 28520,
+      "endMs": 28790
+    },
+    {
+      "raw": "Shionogi",
+      "beat": 5,
+      "startMs": 28790,
+      "endMs": 29330
+    },
+    {
+      "raw": "says",
+      "beat": 5,
+      "startMs": 29330,
+      "endMs": 29600
+    },
+    {
+      "raw": "it",
+      "beat": 5,
+      "startMs": 29600,
+      "endMs": 29740
+    },
+    {
+      "raw": "would",
+      "beat": 5,
+      "startMs": 29740,
+      "endMs": 30080
+    },
+    {
+      "raw": "be",
+      "beat": 5,
+      "startMs": 30080,
+      "endMs": 30220
+    },
+    {
+      "raw": "the",
+      "beat": 5,
+      "startMs": 30220,
+      "endMs": 30420
+    },
+    {
+      "raw": "first",
+      "beat": 5,
+      "startMs": 30420,
+      "endMs": 30770
+    },
+    {
+      "raw": "new-mechanism",
+      "beat": 5,
+      "startMs": 30770,
+      "endMs": 31600
+    },
+    {
+      "raw": "drug",
+      "beat": 5,
+      "startMs": 31600,
+      "endMs": 31840
+    },
+    {
+      "raw": "for",
+      "beat": 5,
+      "startMs": 31840,
+      "endMs": 32030
+    },
+    {
+      "raw": "this",
+      "beat": 5,
+      "startMs": 32030,
+      "endMs": 32240
+    },
+    {
+      "raw": "infection",
+      "beat": 5,
+      "startMs": 32240,
+      "endMs": 32720
+    },
+    {
+      "raw": "in",
+      "beat": 5,
+      "startMs": 32720,
+      "endMs": 32840
+    },
+    {
+      "raw": "more",
+      "beat": 5,
+      "startMs": 32840,
+      "endMs": 33040
+    },
+    {
+      "raw": "than",
+      "beat": 5,
+      "startMs": 33040,
+      "endMs": 33320
+    },
+    {
+      "raw": "20",
+      "beat": 5,
+      "startMs": 33320,
+      "endMs": 33740
+    },
+    {
+      "raw": "years.",
+      "beat": 5,
+      "startMs": 33740,
+      "endMs": 34580
+    },
+    {
+      "raw": "More",
+      "beat": 6,
+      "startMs": 34663,
+      "endMs": 34663
+    },
+    {
+      "raw": "signals",
+      "beat": 6,
+      "startMs": 34880,
+      "endMs": 35070
+    },
+    {
+      "raw": "like",
+      "beat": 6,
+      "startMs": 35070,
+      "endMs": 35350
+    },
+    {
+      "raw": "this",
+      "beat": 6,
+      "startMs": 35350,
+      "endMs": 35630
+    },
+    {
+      "raw": "in",
+      "beat": 6,
+      "startMs": 35630,
+      "endMs": 35770
+    },
+    {
+      "raw": "this",
+      "beat": 6,
+      "startMs": 35770,
+      "endMs": 36050
+    },
+    {
+      "raw": "week's",
+      "beat": 6,
+      "startMs": 36050,
+      "endMs": 36480
+    },
+    {
+      "raw": "Catalyst",
+      "beat": 6,
+      "startMs": 36480,
+      "endMs": 37120
+    },
+    {
+      "raw": "Brief.",
+      "beat": 6,
+      "startMs": 37120,
+      "endMs": 37850
+    },
+    {
+      "raw": "Subscribe",
+      "beat": 6,
+      "startMs": 37850,
+      "endMs": 38430
+    },
+    {
+      "raw": "free",
+      "beat": 6,
+      "startMs": 38430,
+      "endMs": 39050
+    },
+    {
+      "raw": "—",
+      "beat": 6,
+      "startMs": 39050,
+      "endMs": 39050
+    },
+    {
+      "raw": "signal",
+      "beat": 6,
+      "startMs": 39050,
+      "endMs": 39440
+    },
+    {
+      "raw": "over",
+      "beat": 6,
+      "startMs": 39440,
+      "endMs": 39670
+    },
+    {
+      "raw": "noise.",
+      "beat": 6,
+      "startMs": 39670,
+      "endMs": 40160
+    }
+  ],
+  "captions": [
+    {
+      "text": "$800 million upfront… $1.55 billion in total.",
+      "startMs": 100,
+      "endMs": 5733
+    },
+    {
+      "text": "Shionogi just agreed to buy UK biotech F2G,",
+      "startMs": 5733,
+      "endMs": 9578
+    },
+    {
+      "text": "for full control of a late-stage antifungal",
+      "startMs": 9578,
+      "endMs": 12260
+    },
+    {
+      "text": "called olorofim.",
+      "startMs": 12260,
+      "endMs": 13752
+    },
+    {
+      "text": "Its global Phase 3 OASIS trial hit its primary",
+      "startMs": 13752,
+      "endMs": 16730
+    },
+    {
+      "text": "endpoint in invasive aspergillosis.",
+      "startMs": 16730,
+      "endMs": 19505
+    },
+    {
+      "text": "$150 million unlocks on FDA approval.",
+      "startMs": 19505,
+      "endMs": 22900
+    },
+    {
+      "text": "Up to $600 million rides on U.S. sales.",
+      "startMs": 22900,
+      "endMs": 26060
+    },
+    {
+      "text": "It is not approved anywhere yet.",
+      "startMs": 26060,
+      "endMs": 28370
+    },
+    {
+      "text": "If it is, Shionogi says it would be the first",
+      "startMs": 28370,
+      "endMs": 30770
+    },
+    {
+      "text": "new-mechanism drug for this infection in more",
+      "startMs": 30770,
+      "endMs": 33040
+    },
+    {
+      "text": "than 20 years.",
+      "startMs": 33040,
+      "endMs": 34663
+    },
+    {
+      "text": "More signals like this in this week's Catalyst Brief.",
+      "startMs": 34663,
+      "endMs": 37850
+    },
+    {
+      "text": "Subscribe free — signal over noise.",
+      "startMs": 37850,
+      "endMs": 40560
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+ "composition": "ShionogiF2GReel",
+ "compFile": "src/ShionogiF2GReel.tsx",
+ "chunk": 1,
+ "kit": ["src/kit/shio1.tsx"],
+ "scenes": [
+  {
+   "n": 1, "title": "deal tower grows", "peakFrame": 147, "world": "red",
+   "hero": "the deal tower (ink $800M UPFRONT block + white section)", "supports": ["UP TO $1.55B", "IN TOTAL"],
+   "move": "fall-and-squash",
+   "note": "the ink $800M block falls and squashes on '$800'; UPFRONT prints; on '$1.55' a white section grows out of its top as the camera pulls back; UP TO $1.55B lands above, IN TOTAL on 'billion'",
+   "camera": [{ "ms": 2662 }],
+   "movers": [
+    { "what": "block falls + squash", "ms": 100, "durMs": 500 },
+    { "what": "UPFRONT prints", "cue": "upfront,", "after": 0, "durMs": 380 },
+    { "what": "white section grows (pull-back)", "cue": "$1.55", "after": 0, "durMs": 600 },
+    { "what": "UP TO $1.55B lands", "ms": 3242, "durMs": 400 },
+    { "what": "IN TOTAL prints", "cue": "billion", "after": 0, "durMs": 380 }
+   ]
+  },
+  {
+   "n": 2, "title": "F2G seats under Shionogi", "peakFrame": 387, "world": "ink",
+   "hero": "OLOROFIM pill bottle hanging under the pod", "supports": ["SHIONOGI holder with the F2G pod seated"],
+   "move": "NEW: pod-pulled-up-capsule-out",
+   "note": "SHIONOGI slab drops in; the F2G pod rises on its UK plinth; on 'control' the pod is pulled up and seats flush under the slab (camera cranes); on 'antifungal' the capsule slides out toward the camera and OLOROFIM prints (camera pushes in)",
+   "camera": [{ "cue": "control", "after": 5650 }, { "cue": "antifungal called", "after": 5650 }],
+   "movers": [
+    { "what": "slab drops", "ms": 5650, "durMs": 500 },
+    { "what": "pod + plinth rise", "cue": "UK biotech", "after": 5650, "durMs": 600 },
+    { "what": "F2G lands", "cue": "F2G", "after": 5650, "durMs": 400 },
+    { "what": "pod pulled up + seats (crane)", "ms": 9520, "durMs": 600 },
+    { "what": "capsule slides out (push)", "cue": "antifungal called", "after": 5650, "durMs": 600 },
+    { "what": "OLOROFIM prints", "ms": 11900, "durMs": 380 }
+   ]
+  },
+  {
+   "n": 3, "title": "dart hits the endpoint", "peakFrame": 564, "world": "paper",
+   "hero": "target board with the dart in the bull", "supports": ["PRIMARY ENDPOINT", "PHASE 3 · OASIS / INVASIVE ASPERGILLOSIS plate"],
+   "move": "NEW: dart-into-bull",
+   "note": "the target rises on its stand on 'Its global'; PHASE 3 · OASIS prints; on 'hit' a dart flies from the camera into the red bull, the camera follows it in, short wobble that stops; PRIMARY ENDPOINT prints; INVASIVE ASPERGILLOSIS on 'invasive'",
+   "camera": [{ "cue": "hit", "after": 13300 }],
+   "movers": [
+    { "what": "target rises", "cue": "Its global", "after": 13300, "durMs": 600 },
+    { "what": "PHASE 3 prints", "cue": "Phase", "after": 13300, "durMs": 380 },
+    { "what": "dart flies in (camera follows)", "ms": 15320, "durMs": 420 },
+    { "what": "PRIMARY ENDPOINT prints", "cue": "primary", "after": 13300, "durMs": 380 },
+    { "what": "INVASIVE ASPERGILLOSIS prints", "cue": "invasive aspergillosis", "after": 13300, "durMs": 380 }
+   ]
+  }
+ ]
+}
