@@ -1,0 +1,2958 @@
+{
+  "durationMs": 167620,
+  "fps": 30,
+  "meta": {
+    "title": "Shionogi Buys F2G: An $800 Million Bet on a Rejected Antifungal",
+    "intro": "Rejected in 2023. Bought for $800 million in 2026.",
+    "cta": "Subscribe free at thecatalystbrief.com"
+  },
+  "sections": [
+    {
+      "index": 0,
+      "title": "Second try",
+      "startMs": 50
+    },
+    {
+      "index": 1,
+      "title": "The infection",
+      "startMs": 15626
+    },
+    {
+      "index": 2,
+      "title": "Rejected once",
+      "startMs": 52787
+    },
+    {
+      "index": 3,
+      "title": "What changed",
+      "startMs": 66280
+    },
+    {
+      "index": 4,
+      "title": "The deal",
+      "startMs": 95458
+    },
+    {
+      "index": 5,
+      "title": "The read",
+      "startMs": 120650
+    },
+    {
+      "index": 6,
+      "title": "What to watch",
+      "startMs": 146850
+    }
+  ],
+  "beats": [
+    {
+      "index": 0,
+      "sectionIndex": 0,
+      "section": "Second try",
+      "text": "In 2023, the FDA turned this drug down. This week, Shionogi agreed to pay $800 million upfront for the company that makes it.",
+      "cue": null,
+      "startMs": 50,
+      "endMs": 10540
+    },
+    {
+      "index": 1,
+      "sectionIndex": 0,
+      "section": "Second try",
+      "text": "The drug is olorofim. What changed in between is one trial.",
+      "cue": null,
+      "startMs": 10540,
+      "endMs": 15626
+    },
+    {
+      "index": 2,
+      "sectionIndex": 1,
+      "section": "The infection",
+      "text": "Olorofim treats invasive aspergillosis, a mould infection that spreads from the lungs. It mostly strikes people whose immune systems are already down: blood cancer patients, transplant patients, people in intensive care.",
+      "cue": null,
+      "startMs": 15626,
+      "endMs": 29400
+    },
+    {
+      "index": 3,
+      "sectionIndex": 1,
+      "section": "The infection",
+      "text": "One 2024 estimate puts it at more than two million cases a year. Most of those patients die.",
+      "cue": null,
+      "startMs": 29400,
+      "endMs": 36480
+    },
+    {
+      "index": 4,
+      "sectionIndex": 1,
+      "section": "The infection",
+      "text": "The first choice of treatment is an azole pill. But some patients can't take one. The mould may be resistant, the drug may clash with their other medicines, or they can't tolerate it. For them, the main option is AmBisome, given by drip, with a known risk to the kidneys.",
+      "cue": null,
+      "startMs": 36480,
+      "endMs": 52787
+    },
+    {
+      "index": 5,
+      "sectionIndex": 2,
+      "section": "Rejected once",
+      "text": "F2G, a small British biotech, filed olorofim with the FDA on early data from about 100 patients. In June 2023, the agency sent it back and asked for more data and analyses.",
+      "cue": null,
+      "startMs": 52787,
+      "endMs": 66280
+    },
+    {
+      "index": 6,
+      "sectionIndex": 3,
+      "section": "What changed",
+      "text": "The new data came from a Phase 3 trial called OASIS. It tested olorofim, a pill, against AmBisome in exactly those patients who couldn't take an azole.",
+      "cue": null,
+      "startMs": 66280,
+      "endMs": 76650
+    },
+    {
+      "index": 7,
+      "sectionIndex": 3,
+      "section": "What changed",
+      "text": "At day 42, 23.8% of patients on olorofim had died, against 24.3% on AmBisome. The trial was built to show olorofim is no worse, and it met that goal.",
+      "cue": null,
+      "startMs": 76650,
+      "endMs": 89907
+    },
+    {
+      "index": 8,
+      "sectionIndex": 3,
+      "section": "What changed",
+      "text": "F2G said in October it plans to refile with the FDA by the end of this year.",
+      "cue": null,
+      "startMs": 89907,
+      "endMs": 95458
+    },
+    {
+      "index": 9,
+      "sectionIndex": 4,
+      "section": "The deal",
+      "text": "Shionogi already knew the drug. Since 2022 it has held the rights in Europe and Asia. Now it is buying the whole company: $800 million upfront, plus up to $750 million more. Of the extra, $150 million comes on FDA approval, and up to $600 million depends on US sales.",
+      "cue": null,
+      "startMs": 95458,
+      "endMs": 117680
+    },
+    {
+      "index": 10,
+      "sectionIndex": 4,
+      "section": "The deal",
+      "text": "The deal is expected to close in January.",
+      "cue": null,
+      "startMs": 117680,
+      "endMs": 120650
+    },
+    {
+      "index": 11,
+      "sectionIndex": 5,
+      "section": "The read",
+      "text": "Here is how we see it. Shionogi is paying most of the price before the FDA has said yes, for a drug the agency has already refused once.",
+      "cue": null,
+      "startMs": 120650,
+      "endMs": 130200
+    },
+    {
+      "index": 12,
+      "sectionIndex": 5,
+      "section": "The read",
+      "text": "The bet is that OASIS answers the question the 2023 letter asked. If it does, Shionogi says olorofim would be the first new mechanism against this infection in more than twenty years. The last new class, the echinocandins, arrived in 2001.",
+      "cue": null,
+      "startMs": 130200,
+      "endMs": 146850
+    },
+    {
+      "index": 13,
+      "sectionIndex": 6,
+      "section": "What to watch",
+      "text": "First, whether the refiling happens by year end, as F2G said.",
+      "cue": null,
+      "startMs": 146850,
+      "endMs": 151600
+    },
+    {
+      "index": 14,
+      "sectionIndex": 6,
+      "section": "What to watch",
+      "text": "Then the FDA's answer. The $150 million approval payment is the first sign of whether this bet pays off.",
+      "cue": null,
+      "startMs": 151600,
+      "endMs": 159378
+    },
+    {
+      "index": 15,
+      "sectionIndex": 6,
+      "section": "What to watch",
+      "text": "The Catalyst Brief follows deals like this one every week. It's free, at thecatalystbrief.com. Signal over noise.",
+      "cue": null,
+      "startMs": 159378,
+      "endMs": 167620
+    }
+  ],
+  "words": [
+    {
+      "raw": "In",
+      "beat": 0,
+      "startMs": 50,
+      "endMs": 190
+    },
+    {
+      "raw": "2023,",
+      "beat": 0,
+      "startMs": 190,
+      "endMs": 1560
+    },
+    {
+      "raw": "the",
+      "beat": 0,
+      "startMs": 1560,
+      "endMs": 1850
+    },
+    {
+      "raw": "FDA",
+      "beat": 0,
+      "startMs": 1850,
+      "endMs": 2170
+    },
+    {
+      "raw": "turned",
+      "beat": 0,
+      "startMs": 2170,
+      "endMs": 2730
+    },
+    {
+      "raw": "this",
+      "beat": 0,
+      "startMs": 2730,
+      "endMs": 3140
+    },
+    {
+      "raw": "drug",
+      "beat": 0,
+      "startMs": 3140,
+      "endMs": 3480
+    },
+    {
+      "raw": "down.",
+      "beat": 0,
+      "startMs": 3480,
+      "endMs": 4050
+    },
+    {
+      "raw": "This",
+      "beat": 0,
+      "startMs": 4050,
+      "endMs": 4560
+    },
+    {
+      "raw": "week,",
+      "beat": 0,
+      "startMs": 4560,
+      "endMs": 5010
+    },
+    {
+      "raw": "Shionogi",
+      "beat": 0,
+      "startMs": 5010,
+      "endMs": 5620
+    },
+    {
+      "raw": "agreed",
+      "beat": 0,
+      "startMs": 5620,
+      "endMs": 6090
+    },
+    {
+      "raw": "to",
+      "beat": 0,
+      "startMs": 6090,
+      "endMs": 6240
+    },
+    {
+      "raw": "pay",
+      "beat": 0,
+      "startMs": 6240,
+      "endMs": 6470
+    },
+    {
+      "raw": "$800",
+      "beat": 0,
+      "startMs": 6470,
+      "endMs": 7240
+    },
+    {
+      "raw": "million",
+      "beat": 0,
+      "startMs": 7240,
+      "endMs": 7790
+    },
+    {
+      "raw": "upfront",
+      "beat": 0,
+      "startMs": 7790,
+      "endMs": 8330
+    },
+    {
+      "raw": "for",
+      "beat": 0,
+      "startMs": 8330,
+      "endMs": 8550
+    },
+    {
+      "raw": "the",
+      "beat": 0,
+      "startMs": 8550,
+      "endMs": 8790
+    },
+    {
+      "raw": "company",
+      "beat": 0,
+      "startMs": 8790,
+      "endMs": 9340
+    },
+    {
+      "raw": "that",
+      "beat": 0,
+      "startMs": 9340,
+      "endMs": 9650
+    },
+    {
+      "raw": "makes",
+      "beat": 0,
+      "startMs": 9650,
+      "endMs": 9846
+    },
+    {
+      "raw": "it.",
+      "beat": 0,
+      "startMs": 9846,
+      "endMs": 10540
+    },
+    {
+      "raw": "The",
+      "beat": 1,
+      "startMs": 10540,
+      "endMs": 10920
+    },
+    {
+      "raw": "drug",
+      "beat": 1,
+      "startMs": 10920,
+      "endMs": 11420
+    },
+    {
+      "raw": "is",
+      "beat": 1,
+      "startMs": 11420,
+      "endMs": 11660
+    },
+    {
+      "raw": "olorofim.",
+      "beat": 1,
+      "startMs": 11660,
+      "endMs": 12500
+    },
+    {
+      "raw": "What",
+      "beat": 1,
+      "startMs": 12500,
+      "endMs": 13050
+    },
+    {
+      "raw": "changed",
+      "beat": 1,
+      "startMs": 13050,
+      "endMs": 13660
+    },
+    {
+      "raw": "in",
+      "beat": 1,
+      "startMs": 13660,
+      "endMs": 13830
+    },
+    {
+      "raw": "between",
+      "beat": 1,
+      "startMs": 13830,
+      "endMs": 14440
+    },
+    {
+      "raw": "is",
+      "beat": 1,
+      "startMs": 14440,
+      "endMs": 14610
+    },
+    {
+      "raw": "one",
+      "beat": 1,
+      "startMs": 14610,
+      "endMs": 14870
+    },
+    {
+      "raw": "trial.",
+      "beat": 1,
+      "startMs": 14870,
+      "endMs": 15600
+    },
+    {
+      "raw": "Olorofim",
+      "beat": 2,
+      "startMs": 15626,
+      "endMs": 16170
+    },
+    {
+      "raw": "treats",
+      "beat": 2,
+      "startMs": 16170,
+      "endMs": 16620
+    },
+    {
+      "raw": "invasive",
+      "beat": 2,
+      "startMs": 16620,
+      "endMs": 17220
+    },
+    {
+      "raw": "aspergillosis,",
+      "beat": 2,
+      "startMs": 17220,
+      "endMs": 18310
+    },
+    {
+      "raw": "a",
+      "beat": 2,
+      "startMs": 18310,
+      "endMs": 18610
+    },
+    {
+      "raw": "mould",
+      "beat": 2,
+      "startMs": 18610,
+      "endMs": 18680
+    },
+    {
+      "raw": "infection",
+      "beat": 2,
+      "startMs": 18680,
+      "endMs": 19310
+    },
+    {
+      "raw": "that",
+      "beat": 2,
+      "startMs": 19310,
+      "endMs": 19650
+    },
+    {
+      "raw": "spreads",
+      "beat": 2,
+      "startMs": 19650,
+      "endMs": 20180
+    },
+    {
+      "raw": "from",
+      "beat": 2,
+      "startMs": 20180,
+      "endMs": 20470
+    },
+    {
+      "raw": "the",
+      "beat": 2,
+      "startMs": 20470,
+      "endMs": 20670
+    },
+    {
+      "raw": "lungs.",
+      "beat": 2,
+      "startMs": 20670,
+      "endMs": 21250
+    },
+    {
+      "raw": "It",
+      "beat": 2,
+      "startMs": 21250,
+      "endMs": 21510
+    },
+    {
+      "raw": "mostly",
+      "beat": 2,
+      "startMs": 21510,
+      "endMs": 21910
+    },
+    {
+      "raw": "strikes",
+      "beat": 2,
+      "startMs": 21910,
+      "endMs": 22390
+    },
+    {
+      "raw": "people",
+      "beat": 2,
+      "startMs": 22390,
+      "endMs": 22780
+    },
+    {
+      "raw": "whose",
+      "beat": 2,
+      "startMs": 22780,
+      "endMs": 23120
+    },
+    {
+      "raw": "immune",
+      "beat": 2,
+      "startMs": 23120,
+      "endMs": 23520
+    },
+    {
+      "raw": "systems",
+      "beat": 2,
+      "startMs": 23520,
+      "endMs": 23990
+    },
+    {
+      "raw": "are",
+      "beat": 2,
+      "startMs": 23990,
+      "endMs": 24180
+    },
+    {
+      "raw": "already",
+      "beat": 2,
+      "startMs": 24180,
+      "endMs": 24573
+    },
+    {
+      "raw": "down:",
+      "beat": 2,
+      "startMs": 24573,
+      "endMs": 25000
+    },
+    {
+      "raw": "blood",
+      "beat": 2,
+      "startMs": 25000,
+      "endMs": 25530
+    },
+    {
+      "raw": "cancer",
+      "beat": 2,
+      "startMs": 25530,
+      "endMs": 25930
+    },
+    {
+      "raw": "patients,",
+      "beat": 2,
+      "startMs": 25930,
+      "endMs": 26630
+    },
+    {
+      "raw": "transplant",
+      "beat": 2,
+      "startMs": 26630,
+      "endMs": 27270
+    },
+    {
+      "raw": "patients,",
+      "beat": 2,
+      "startMs": 27270,
+      "endMs": 27600
+    },
+    {
+      "raw": "people",
+      "beat": 2,
+      "startMs": 27600,
+      "endMs": 28330
+    },
+    {
+      "raw": "in",
+      "beat": 2,
+      "startMs": 28330,
+      "endMs": 28530
+    },
+    {
+      "raw": "intensive",
+      "beat": 2,
+      "startMs": 28530,
+      "endMs": 28859
+    },
+    {
+      "raw": "care.",
+      "beat": 2,
+      "startMs": 28859,
+      "endMs": 29400
+    },
+    {
+      "raw": "One",
+      "beat": 3,
+      "startMs": 29400,
+      "endMs": 29830
+    },
+    {
+      "raw": "2024",
+      "beat": 3,
+      "startMs": 29830,
+      "endMs": 30810
+    },
+    {
+      "raw": "estimate",
+      "beat": 3,
+      "startMs": 30810,
+      "endMs": 31410
+    },
+    {
+      "raw": "puts",
+      "beat": 3,
+      "startMs": 31410,
+      "endMs": 31720
+    },
+    {
+      "raw": "it",
+      "beat": 3,
+      "startMs": 31720,
+      "endMs": 31860
+    },
+    {
+      "raw": "at",
+      "beat": 3,
+      "startMs": 31860,
+      "endMs": 32040
+    },
+    {
+      "raw": "more",
+      "beat": 3,
+      "startMs": 32040,
+      "endMs": 32330
+    },
+    {
+      "raw": "than",
+      "beat": 3,
+      "startMs": 32330,
+      "endMs": 32640
+    },
+    {
+      "raw": "two",
+      "beat": 3,
+      "startMs": 32640,
+      "endMs": 32880
+    },
+    {
+      "raw": "million",
+      "beat": 3,
+      "startMs": 32880,
+      "endMs": 33300
+    },
+    {
+      "raw": "cases",
+      "beat": 3,
+      "startMs": 33300,
+      "endMs": 33440
+    },
+    {
+      "raw": "a",
+      "beat": 3,
+      "startMs": 33440,
+      "endMs": 33500
+    },
+    {
+      "raw": "year.",
+      "beat": 3,
+      "startMs": 33500,
+      "endMs": 34300
+    },
+    {
+      "raw": "Most",
+      "beat": 3,
+      "startMs": 34300,
+      "endMs": 34950
+    },
+    {
+      "raw": "of",
+      "beat": 3,
+      "startMs": 34950,
+      "endMs": 35000
+    },
+    {
+      "raw": "those",
+      "beat": 3,
+      "startMs": 35000,
+      "endMs": 35420
+    },
+    {
+      "raw": "patients",
+      "beat": 3,
+      "startMs": 35420,
+      "endMs": 35760
+    },
+    {
+      "raw": "die.",
+      "beat": 3,
+      "startMs": 35760,
+      "endMs": 36480
+    },
+    {
+      "raw": "The",
+      "beat": 4,
+      "startMs": 36480,
+      "endMs": 36680
+    },
+    {
+      "raw": "first",
+      "beat": 4,
+      "startMs": 36680,
+      "endMs": 37020
+    },
+    {
+      "raw": "choice",
+      "beat": 4,
+      "startMs": 37020,
+      "endMs": 37430
+    },
+    {
+      "raw": "of",
+      "beat": 4,
+      "startMs": 37430,
+      "endMs": 37560
+    },
+    {
+      "raw": "treatment",
+      "beat": 4,
+      "startMs": 37560,
+      "endMs": 38180
+    },
+    {
+      "raw": "is",
+      "beat": 4,
+      "startMs": 38180,
+      "endMs": 38310
+    },
+    {
+      "raw": "an",
+      "beat": 4,
+      "startMs": 38310,
+      "endMs": 38480
+    },
+    {
+      "raw": "azole",
+      "beat": 4,
+      "startMs": 38480,
+      "endMs": 38750
+    },
+    {
+      "raw": "pill.",
+      "beat": 4,
+      "startMs": 38750,
+      "endMs": 39240
+    },
+    {
+      "raw": "But",
+      "beat": 4,
+      "startMs": 39240,
+      "endMs": 39430
+    },
+    {
+      "raw": "some",
+      "beat": 4,
+      "startMs": 39430,
+      "endMs": 39690
+    },
+    {
+      "raw": "patients",
+      "beat": 4,
+      "startMs": 39690,
+      "endMs": 40200
+    },
+    {
+      "raw": "can't",
+      "beat": 4,
+      "startMs": 40200,
+      "endMs": 40530
+    },
+    {
+      "raw": "take",
+      "beat": 4,
+      "startMs": 40530,
+      "endMs": 40772
+    },
+    {
+      "raw": "one.",
+      "beat": 4,
+      "startMs": 40772,
+      "endMs": 41200
+    },
+    {
+      "raw": "The",
+      "beat": 4,
+      "startMs": 41200,
+      "endMs": 41380
+    },
+    {
+      "raw": "mould",
+      "beat": 4,
+      "startMs": 41380,
+      "endMs": 41630
+    },
+    {
+      "raw": "may",
+      "beat": 4,
+      "startMs": 41630,
+      "endMs": 41810
+    },
+    {
+      "raw": "be",
+      "beat": 4,
+      "startMs": 41810,
+      "endMs": 41930
+    },
+    {
+      "raw": "resistant,",
+      "beat": 4,
+      "startMs": 41930,
+      "endMs": 42750
+    },
+    {
+      "raw": "the",
+      "beat": 4,
+      "startMs": 42750,
+      "endMs": 42790
+    },
+    {
+      "raw": "drug",
+      "beat": 4,
+      "startMs": 42900,
+      "endMs": 43040
+    },
+    {
+      "raw": "may",
+      "beat": 4,
+      "startMs": 43040,
+      "endMs": 43220
+    },
+    {
+      "raw": "clash",
+      "beat": 4,
+      "startMs": 43220,
+      "endMs": 43530
+    },
+    {
+      "raw": "with",
+      "beat": 4,
+      "startMs": 43530,
+      "endMs": 43780
+    },
+    {
+      "raw": "their",
+      "beat": 4,
+      "startMs": 43780,
+      "endMs": 44090
+    },
+    {
+      "raw": "other",
+      "beat": 4,
+      "startMs": 44090,
+      "endMs": 44400
+    },
+    {
+      "raw": "medicines,",
+      "beat": 4,
+      "startMs": 44400,
+      "endMs": 45000
+    },
+    {
+      "raw": "or",
+      "beat": 4,
+      "startMs": 45000,
+      "endMs": 45250
+    },
+    {
+      "raw": "they",
+      "beat": 4,
+      "startMs": 45250,
+      "endMs": 45470
+    },
+    {
+      "raw": "can't",
+      "beat": 4,
+      "startMs": 45470,
+      "endMs": 45660
+    },
+    {
+      "raw": "tolerate",
+      "beat": 4,
+      "startMs": 45660,
+      "endMs": 46306
+    },
+    {
+      "raw": "it.",
+      "beat": 4,
+      "startMs": 46306,
+      "endMs": 46820
+    },
+    {
+      "raw": "For",
+      "beat": 4,
+      "startMs": 46820,
+      "endMs": 47040
+    },
+    {
+      "raw": "them,",
+      "beat": 4,
+      "startMs": 47040,
+      "endMs": 47490
+    },
+    {
+      "raw": "the",
+      "beat": 4,
+      "startMs": 47490,
+      "endMs": 47710
+    },
+    {
+      "raw": "main",
+      "beat": 4,
+      "startMs": 47710,
+      "endMs": 48030
+    },
+    {
+      "raw": "option",
+      "beat": 4,
+      "startMs": 48030,
+      "endMs": 48540
+    },
+    {
+      "raw": "is",
+      "beat": 4,
+      "startMs": 48540,
+      "endMs": 48610
+    },
+    {
+      "raw": "AmBisome,",
+      "beat": 4,
+      "startMs": 48610,
+      "endMs": 49450
+    },
+    {
+      "raw": "given",
+      "beat": 4,
+      "startMs": 49450,
+      "endMs": 49720
+    },
+    {
+      "raw": "by",
+      "beat": 4,
+      "startMs": 49720,
+      "endMs": 49910
+    },
+    {
+      "raw": "drip,",
+      "beat": 4,
+      "startMs": 49910,
+      "endMs": 50210
+    },
+    {
+      "raw": "with",
+      "beat": 4,
+      "startMs": 50210,
+      "endMs": 50470
+    },
+    {
+      "raw": "a",
+      "beat": 4,
+      "startMs": 50470,
+      "endMs": 50540
+    },
+    {
+      "raw": "known",
+      "beat": 4,
+      "startMs": 50540,
+      "endMs": 50910
+    },
+    {
+      "raw": "risk",
+      "beat": 4,
+      "startMs": 50910,
+      "endMs": 51210
+    },
+    {
+      "raw": "to",
+      "beat": 4,
+      "startMs": 51210,
+      "endMs": 51370
+    },
+    {
+      "raw": "the",
+      "beat": 4,
+      "startMs": 51370,
+      "endMs": 51580
+    },
+    {
+      "raw": "kidneys.",
+      "beat": 4,
+      "startMs": 51580,
+      "endMs": 52400
+    },
+    {
+      "raw": "F2G,",
+      "beat": 5,
+      "startMs": 52787,
+      "endMs": 53020
+    },
+    {
+      "raw": "a",
+      "beat": 5,
+      "startMs": 53020,
+      "endMs": 53060
+    },
+    {
+      "raw": "small",
+      "beat": 5,
+      "startMs": 53060,
+      "endMs": 53480
+    },
+    {
+      "raw": "British",
+      "beat": 5,
+      "startMs": 53480,
+      "endMs": 54070
+    },
+    {
+      "raw": "biotech,",
+      "beat": 5,
+      "startMs": 54070,
+      "endMs": 54830
+    },
+    {
+      "raw": "filed",
+      "beat": 5,
+      "startMs": 54830,
+      "endMs": 55210
+    },
+    {
+      "raw": "olorofim",
+      "beat": 5,
+      "startMs": 55210,
+      "endMs": 55920
+    },
+    {
+      "raw": "with",
+      "beat": 5,
+      "startMs": 55920,
+      "endMs": 56300
+    },
+    {
+      "raw": "the",
+      "beat": 5,
+      "startMs": 56300,
+      "endMs": 56510
+    },
+    {
+      "raw": "FDA",
+      "beat": 5,
+      "startMs": 56510,
+      "endMs": 56760
+    },
+    {
+      "raw": "on",
+      "beat": 5,
+      "startMs": 56760,
+      "endMs": 56960
+    },
+    {
+      "raw": "early",
+      "beat": 5,
+      "startMs": 56960,
+      "endMs": 57360
+    },
+    {
+      "raw": "data",
+      "beat": 5,
+      "startMs": 57360,
+      "endMs": 57690
+    },
+    {
+      "raw": "from",
+      "beat": 5,
+      "startMs": 57690,
+      "endMs": 58030
+    },
+    {
+      "raw": "about",
+      "beat": 5,
+      "startMs": 58030,
+      "endMs": 58450
+    },
+    {
+      "raw": "100",
+      "beat": 5,
+      "startMs": 58450,
+      "endMs": 59320
+    },
+    {
+      "raw": "patients.",
+      "beat": 5,
+      "startMs": 59320,
+      "endMs": 60300
+    },
+    {
+      "raw": "In",
+      "beat": 5,
+      "startMs": 60300,
+      "endMs": 60580
+    },
+    {
+      "raw": "June",
+      "beat": 5,
+      "startMs": 60580,
+      "endMs": 60900
+    },
+    {
+      "raw": "2023,",
+      "beat": 5,
+      "startMs": 60900,
+      "endMs": 62020
+    },
+    {
+      "raw": "the",
+      "beat": 5,
+      "startMs": 62020,
+      "endMs": 62260
+    },
+    {
+      "raw": "agency",
+      "beat": 5,
+      "startMs": 62260,
+      "endMs": 62740
+    },
+    {
+      "raw": "sent",
+      "beat": 5,
+      "startMs": 62740,
+      "endMs": 63060
+    },
+    {
+      "raw": "it",
+      "beat": 5,
+      "startMs": 63060,
+      "endMs": 63220
+    },
+    {
+      "raw": "back",
+      "beat": 5,
+      "startMs": 63220,
+      "endMs": 63540
+    },
+    {
+      "raw": "and",
+      "beat": 5,
+      "startMs": 63540,
+      "endMs": 63780
+    },
+    {
+      "raw": "asked",
+      "beat": 5,
+      "startMs": 63780,
+      "endMs": 64180
+    },
+    {
+      "raw": "for",
+      "beat": 5,
+      "startMs": 64180,
+      "endMs": 64460
+    },
+    {
+      "raw": "more",
+      "beat": 5,
+      "startMs": 64460,
+      "endMs": 64740
+    },
+    {
+      "raw": "data",
+      "beat": 5,
+      "startMs": 64740,
+      "endMs": 65060
+    },
+    {
+      "raw": "and",
+      "beat": 5,
+      "startMs": 65060,
+      "endMs": 65290
+    },
+    {
+      "raw": "analyses.",
+      "beat": 5,
+      "startMs": 65290,
+      "endMs": 66280
+    },
+    {
+      "raw": "The",
+      "beat": 6,
+      "startMs": 66280,
+      "endMs": 66580
+    },
+    {
+      "raw": "new",
+      "beat": 6,
+      "startMs": 66580,
+      "endMs": 66780
+    },
+    {
+      "raw": "data",
+      "beat": 6,
+      "startMs": 66780,
+      "endMs": 67110
+    },
+    {
+      "raw": "came",
+      "beat": 6,
+      "startMs": 67110,
+      "endMs": 67540
+    },
+    {
+      "raw": "from",
+      "beat": 6,
+      "startMs": 67540,
+      "endMs": 67770
+    },
+    {
+      "raw": "a",
+      "beat": 6,
+      "startMs": 67770,
+      "endMs": 67920
+    },
+    {
+      "raw": "Phase",
+      "beat": 6,
+      "startMs": 67920,
+      "endMs": 68270
+    },
+    {
+      "raw": "3",
+      "beat": 6,
+      "startMs": 68270,
+      "endMs": 68520
+    },
+    {
+      "raw": "trial",
+      "beat": 6,
+      "startMs": 68520,
+      "endMs": 69000
+    },
+    {
+      "raw": "called",
+      "beat": 6,
+      "startMs": 69000,
+      "endMs": 69440
+    },
+    {
+      "raw": "OASIS.",
+      "beat": 6,
+      "startMs": 69440,
+      "endMs": 70050
+    },
+    {
+      "raw": "It",
+      "beat": 6,
+      "startMs": 70050,
+      "endMs": 70300
+    },
+    {
+      "raw": "tested",
+      "beat": 6,
+      "startMs": 70300,
+      "endMs": 70740
+    },
+    {
+      "raw": "olorofim,",
+      "beat": 6,
+      "startMs": 70740,
+      "endMs": 71520
+    },
+    {
+      "raw": "a",
+      "beat": 6,
+      "startMs": 71520,
+      "endMs": 71540
+    },
+    {
+      "raw": "pill,",
+      "beat": 6,
+      "startMs": 71540,
+      "endMs": 71950
+    },
+    {
+      "raw": "against",
+      "beat": 6,
+      "startMs": 71950,
+      "endMs": 72300
+    },
+    {
+      "raw": "AmBisome",
+      "beat": 6,
+      "startMs": 72300,
+      "endMs": 73040
+    },
+    {
+      "raw": "in",
+      "beat": 6,
+      "startMs": 73040,
+      "endMs": 73180
+    },
+    {
+      "raw": "exactly",
+      "beat": 6,
+      "startMs": 73180,
+      "endMs": 73690
+    },
+    {
+      "raw": "those",
+      "beat": 6,
+      "startMs": 73690,
+      "endMs": 74050
+    },
+    {
+      "raw": "patients",
+      "beat": 6,
+      "startMs": 74050,
+      "endMs": 74640
+    },
+    {
+      "raw": "who",
+      "beat": 6,
+      "startMs": 74640,
+      "endMs": 74870
+    },
+    {
+      "raw": "couldn't",
+      "beat": 6,
+      "startMs": 75000,
+      "endMs": 75350
+    },
+    {
+      "raw": "take",
+      "beat": 6,
+      "startMs": 75350,
+      "endMs": 75560
+    },
+    {
+      "raw": "an",
+      "beat": 6,
+      "startMs": 75600,
+      "endMs": 75700
+    },
+    {
+      "raw": "azole.",
+      "beat": 6,
+      "startMs": 75700,
+      "endMs": 76650
+    },
+    {
+      "raw": "At",
+      "beat": 7,
+      "startMs": 76650,
+      "endMs": 76950
+    },
+    {
+      "raw": "day",
+      "beat": 7,
+      "startMs": 76950,
+      "endMs": 77230
+    },
+    {
+      "raw": "42,",
+      "beat": 7,
+      "startMs": 77230,
+      "endMs": 78070
+    },
+    {
+      "raw": "23.8%",
+      "beat": 7,
+      "startMs": 78070,
+      "endMs": 79280
+    },
+    {
+      "raw": "of",
+      "beat": 7,
+      "startMs": 79280,
+      "endMs": 79390
+    },
+    {
+      "raw": "patients",
+      "beat": 7,
+      "startMs": 79390,
+      "endMs": 80170
+    },
+    {
+      "raw": "on",
+      "beat": 7,
+      "startMs": 80170,
+      "endMs": 80330
+    },
+    {
+      "raw": "olorofim",
+      "beat": 7,
+      "startMs": 80330,
+      "endMs": 81060
+    },
+    {
+      "raw": "had",
+      "beat": 7,
+      "startMs": 81060,
+      "endMs": 81340
+    },
+    {
+      "raw": "died,",
+      "beat": 7,
+      "startMs": 81340,
+      "endMs": 81910
+    },
+    {
+      "raw": "against",
+      "beat": 7,
+      "startMs": 81913,
+      "endMs": 82650
+    },
+    {
+      "raw": "24.3%",
+      "beat": 7,
+      "startMs": 82650,
+      "endMs": 83780
+    },
+    {
+      "raw": "on",
+      "beat": 7,
+      "startMs": 83780,
+      "endMs": 83970
+    },
+    {
+      "raw": "AmBisome.",
+      "beat": 7,
+      "startMs": 83970,
+      "endMs": 85120
+    },
+    {
+      "raw": "The",
+      "beat": 7,
+      "startMs": 85120,
+      "endMs": 85350
+    },
+    {
+      "raw": "trial",
+      "beat": 7,
+      "startMs": 85350,
+      "endMs": 85790
+    },
+    {
+      "raw": "was",
+      "beat": 7,
+      "startMs": 85790,
+      "endMs": 85960
+    },
+    {
+      "raw": "built",
+      "beat": 7,
+      "startMs": 85960,
+      "endMs": 86340
+    },
+    {
+      "raw": "to",
+      "beat": 7,
+      "startMs": 86340,
+      "endMs": 86490
+    },
+    {
+      "raw": "show",
+      "beat": 7,
+      "startMs": 86490,
+      "endMs": 86790
+    },
+    {
+      "raw": "olorofim",
+      "beat": 7,
+      "startMs": 86790,
+      "endMs": 87390
+    },
+    {
+      "raw": "is",
+      "beat": 7,
+      "startMs": 87390,
+      "endMs": 87540
+    },
+    {
+      "raw": "no",
+      "beat": 7,
+      "startMs": 87540,
+      "endMs": 87690
+    },
+    {
+      "raw": "worse,",
+      "beat": 7,
+      "startMs": 87690,
+      "endMs": 88410
+    },
+    {
+      "raw": "and",
+      "beat": 7,
+      "startMs": 88410,
+      "endMs": 88450
+    },
+    {
+      "raw": "it",
+      "beat": 7,
+      "startMs": 88450,
+      "endMs": 88600
+    },
+    {
+      "raw": "met",
+      "beat": 7,
+      "startMs": 88600,
+      "endMs": 88870
+    },
+    {
+      "raw": "that",
+      "beat": 7,
+      "startMs": 88870,
+      "endMs": 89130
+    },
+    {
+      "raw": "goal.",
+      "beat": 7,
+      "startMs": 89130,
+      "endMs": 89760
+    },
+    {
+      "raw": "F2G",
+      "beat": 8,
+      "startMs": 89907,
+      "endMs": 90170
+    },
+    {
+      "raw": "said",
+      "beat": 8,
+      "startMs": 90170,
+      "endMs": 90510
+    },
+    {
+      "raw": "in",
+      "beat": 8,
+      "startMs": 90510,
+      "endMs": 90680
+    },
+    {
+      "raw": "October",
+      "beat": 8,
+      "startMs": 90680,
+      "endMs": 91280
+    },
+    {
+      "raw": "it",
+      "beat": 8,
+      "startMs": 91280,
+      "endMs": 91450
+    },
+    {
+      "raw": "plans",
+      "beat": 8,
+      "startMs": 91450,
+      "endMs": 91880
+    },
+    {
+      "raw": "to",
+      "beat": 8,
+      "startMs": 91880,
+      "endMs": 92050
+    },
+    {
+      "raw": "refile",
+      "beat": 8,
+      "startMs": 92050,
+      "endMs": 92640
+    },
+    {
+      "raw": "with",
+      "beat": 8,
+      "startMs": 92640,
+      "endMs": 93030
+    },
+    {
+      "raw": "the",
+      "beat": 8,
+      "startMs": 93030,
+      "endMs": 93340
+    },
+    {
+      "raw": "FDA",
+      "beat": 8,
+      "startMs": 93340,
+      "endMs": 93500
+    },
+    {
+      "raw": "by",
+      "beat": 8,
+      "startMs": 93500,
+      "endMs": 93670
+    },
+    {
+      "raw": "the",
+      "beat": 8,
+      "startMs": 93670,
+      "endMs": 93930
+    },
+    {
+      "raw": "end",
+      "beat": 8,
+      "startMs": 93930,
+      "endMs": 94190
+    },
+    {
+      "raw": "of",
+      "beat": 8,
+      "startMs": 94190,
+      "endMs": 94360
+    },
+    {
+      "raw": "this",
+      "beat": 8,
+      "startMs": 94360,
+      "endMs": 94700
+    },
+    {
+      "raw": "year.",
+      "beat": 8,
+      "startMs": 94700,
+      "endMs": 95400
+    },
+    {
+      "raw": "Shionogi",
+      "beat": 9,
+      "startMs": 95458,
+      "endMs": 96190
+    },
+    {
+      "raw": "already",
+      "beat": 9,
+      "startMs": 96190,
+      "endMs": 96700
+    },
+    {
+      "raw": "knew",
+      "beat": 9,
+      "startMs": 96700,
+      "endMs": 97050
+    },
+    {
+      "raw": "the",
+      "beat": 9,
+      "startMs": 97050,
+      "endMs": 97270
+    },
+    {
+      "raw": "drug.",
+      "beat": 9,
+      "startMs": 97270,
+      "endMs": 97700
+    },
+    {
+      "raw": "Since",
+      "beat": 9,
+      "startMs": 97700,
+      "endMs": 98310
+    },
+    {
+      "raw": "2022",
+      "beat": 9,
+      "startMs": 98310,
+      "endMs": 99230
+    },
+    {
+      "raw": "it",
+      "beat": 9,
+      "startMs": 99230,
+      "endMs": 99390
+    },
+    {
+      "raw": "has",
+      "beat": 9,
+      "startMs": 99390,
+      "endMs": 99590
+    },
+    {
+      "raw": "held",
+      "beat": 9,
+      "startMs": 99590,
+      "endMs": 99830
+    },
+    {
+      "raw": "the",
+      "beat": 9,
+      "startMs": 99830,
+      "endMs": 100050
+    },
+    {
+      "raw": "rights",
+      "beat": 9,
+      "startMs": 100050,
+      "endMs": 100430
+    },
+    {
+      "raw": "in",
+      "beat": 9,
+      "startMs": 100430,
+      "endMs": 100640
+    },
+    {
+      "raw": "Europe",
+      "beat": 9,
+      "startMs": 100640,
+      "endMs": 100960
+    },
+    {
+      "raw": "and",
+      "beat": 9,
+      "startMs": 100960,
+      "endMs": 101160
+    },
+    {
+      "raw": "Asia.",
+      "beat": 9,
+      "startMs": 101160,
+      "endMs": 101680
+    },
+    {
+      "raw": "Now",
+      "beat": 9,
+      "startMs": 101680,
+      "endMs": 101950
+    },
+    {
+      "raw": "it",
+      "beat": 9,
+      "startMs": 101950,
+      "endMs": 102200
+    },
+    {
+      "raw": "is",
+      "beat": 9,
+      "startMs": 102200,
+      "endMs": 102310
+    },
+    {
+      "raw": "buying",
+      "beat": 9,
+      "startMs": 102310,
+      "endMs": 102860
+    },
+    {
+      "raw": "the",
+      "beat": 9,
+      "startMs": 102860,
+      "endMs": 103130
+    },
+    {
+      "raw": "whole",
+      "beat": 9,
+      "startMs": 103130,
+      "endMs": 103580
+    },
+    {
+      "raw": "company:",
+      "beat": 9,
+      "startMs": 103580,
+      "endMs": 104250
+    },
+    {
+      "raw": "$800",
+      "beat": 9,
+      "startMs": 104250,
+      "endMs": 105330
+    },
+    {
+      "raw": "million",
+      "beat": 9,
+      "startMs": 105330,
+      "endMs": 105970
+    },
+    {
+      "raw": "upfront,",
+      "beat": 9,
+      "startMs": 105970,
+      "endMs": 106610
+    },
+    {
+      "raw": "plus",
+      "beat": 9,
+      "startMs": 106610,
+      "endMs": 106980
+    },
+    {
+      "raw": "up",
+      "beat": 9,
+      "startMs": 106980,
+      "endMs": 107160
+    },
+    {
+      "raw": "to",
+      "beat": 9,
+      "startMs": 107160,
+      "endMs": 107340
+    },
+    {
+      "raw": "$750",
+      "beat": 9,
+      "startMs": 107340,
+      "endMs": 108260
+    },
+    {
+      "raw": "million",
+      "beat": 9,
+      "startMs": 108260,
+      "endMs": 108900
+    },
+    {
+      "raw": "more.",
+      "beat": 9,
+      "startMs": 108900,
+      "endMs": 109500
+    },
+    {
+      "raw": "Of",
+      "beat": 9,
+      "startMs": 109500,
+      "endMs": 109800
+    },
+    {
+      "raw": "the",
+      "beat": 9,
+      "startMs": 109800,
+      "endMs": 110050
+    },
+    {
+      "raw": "extra,",
+      "beat": 9,
+      "startMs": 110050,
+      "endMs": 110610
+    },
+    {
+      "raw": "$150",
+      "beat": 9,
+      "startMs": 110610,
+      "endMs": 111420
+    },
+    {
+      "raw": "million",
+      "beat": 9,
+      "startMs": 111420,
+      "endMs": 111990
+    },
+    {
+      "raw": "comes",
+      "beat": 9,
+      "startMs": 111990,
+      "endMs": 112400
+    },
+    {
+      "raw": "on",
+      "beat": 9,
+      "startMs": 112400,
+      "endMs": 112560
+    },
+    {
+      "raw": "FDA",
+      "beat": 9,
+      "startMs": 112560,
+      "endMs": 112840
+    },
+    {
+      "raw": "approval,",
+      "beat": 9,
+      "startMs": 112840,
+      "endMs": 113600
+    },
+    {
+      "raw": "and",
+      "beat": 9,
+      "startMs": 113850,
+      "endMs": 113900
+    },
+    {
+      "raw": "up",
+      "beat": 9,
+      "startMs": 113990,
+      "endMs": 114010
+    },
+    {
+      "raw": "to",
+      "beat": 9,
+      "startMs": 114080,
+      "endMs": 114170
+    },
+    {
+      "raw": "$600",
+      "beat": 9,
+      "startMs": 114170,
+      "endMs": 114980
+    },
+    {
+      "raw": "million",
+      "beat": 9,
+      "startMs": 114980,
+      "endMs": 115550
+    },
+    {
+      "raw": "depends",
+      "beat": 9,
+      "startMs": 115550,
+      "endMs": 116120
+    },
+    {
+      "raw": "on",
+      "beat": 9,
+      "startMs": 116120,
+      "endMs": 116310
+    },
+    {
+      "raw": "US",
+      "beat": 9,
+      "startMs": 116310,
+      "endMs": 116920
+    },
+    {
+      "raw": "sales.",
+      "beat": 9,
+      "startMs": 116920,
+      "endMs": 117680
+    },
+    {
+      "raw": "The",
+      "beat": 10,
+      "startMs": 117680,
+      "endMs": 117930
+    },
+    {
+      "raw": "deal",
+      "beat": 10,
+      "startMs": 117930,
+      "endMs": 118270
+    },
+    {
+      "raw": "is",
+      "beat": 10,
+      "startMs": 118270,
+      "endMs": 118440
+    },
+    {
+      "raw": "expected",
+      "beat": 10,
+      "startMs": 118440,
+      "endMs": 119120
+    },
+    {
+      "raw": "to",
+      "beat": 10,
+      "startMs": 119120,
+      "endMs": 119290
+    },
+    {
+      "raw": "close",
+      "beat": 10,
+      "startMs": 119290,
+      "endMs": 119700
+    },
+    {
+      "raw": "in",
+      "beat": 10,
+      "startMs": 119700,
+      "endMs": 119870
+    },
+    {
+      "raw": "January.",
+      "beat": 10,
+      "startMs": 119870,
+      "endMs": 120650
+    },
+    {
+      "raw": "Here",
+      "beat": 11,
+      "startMs": 120650,
+      "endMs": 121060
+    },
+    {
+      "raw": "is",
+      "beat": 11,
+      "startMs": 121060,
+      "endMs": 121210
+    },
+    {
+      "raw": "how",
+      "beat": 11,
+      "startMs": 121210,
+      "endMs": 121420
+    },
+    {
+      "raw": "we",
+      "beat": 11,
+      "startMs": 121420,
+      "endMs": 121570
+    },
+    {
+      "raw": "see",
+      "beat": 11,
+      "startMs": 121570,
+      "endMs": 121718
+    },
+    {
+      "raw": "it.",
+      "beat": 11,
+      "startMs": 121718,
+      "endMs": 122200
+    },
+    {
+      "raw": "Shionogi",
+      "beat": 11,
+      "startMs": 122200,
+      "endMs": 122840
+    },
+    {
+      "raw": "is",
+      "beat": 11,
+      "startMs": 122840,
+      "endMs": 123000
+    },
+    {
+      "raw": "paying",
+      "beat": 11,
+      "startMs": 123000,
+      "endMs": 123490
+    },
+    {
+      "raw": "most",
+      "beat": 11,
+      "startMs": 123490,
+      "endMs": 123810
+    },
+    {
+      "raw": "of",
+      "beat": 11,
+      "startMs": 123810,
+      "endMs": 123970
+    },
+    {
+      "raw": "the",
+      "beat": 11,
+      "startMs": 123970,
+      "endMs": 124320
+    },
+    {
+      "raw": "price",
+      "beat": 11,
+      "startMs": 124320,
+      "endMs": 124620
+    },
+    {
+      "raw": "before",
+      "beat": 11,
+      "startMs": 124620,
+      "endMs": 125190
+    },
+    {
+      "raw": "the",
+      "beat": 11,
+      "startMs": 125190,
+      "endMs": 125350
+    },
+    {
+      "raw": "FDA",
+      "beat": 11,
+      "startMs": 125350,
+      "endMs": 125590
+    },
+    {
+      "raw": "has",
+      "beat": 11,
+      "startMs": 125590,
+      "endMs": 125830
+    },
+    {
+      "raw": "said",
+      "beat": 11,
+      "startMs": 125830,
+      "endMs": 126150
+    },
+    {
+      "raw": "yes,",
+      "beat": 11,
+      "startMs": 126150,
+      "endMs": 126390
+    },
+    {
+      "raw": "for",
+      "beat": 11,
+      "startMs": 126390,
+      "endMs": 126710
+    },
+    {
+      "raw": "a",
+      "beat": 11,
+      "startMs": 126710,
+      "endMs": 126750
+    },
+    {
+      "raw": "drug",
+      "beat": 11,
+      "startMs": 126750,
+      "endMs": 127030
+    },
+    {
+      "raw": "the",
+      "beat": 11,
+      "startMs": 127030,
+      "endMs": 127270
+    },
+    {
+      "raw": "agency",
+      "beat": 11,
+      "startMs": 127270,
+      "endMs": 127880
+    },
+    {
+      "raw": "has",
+      "beat": 11,
+      "startMs": 127880,
+      "endMs": 128210
+    },
+    {
+      "raw": "already",
+      "beat": 11,
+      "startMs": 128210,
+      "endMs": 128890
+    },
+    {
+      "raw": "refused",
+      "beat": 11,
+      "startMs": 128890,
+      "endMs": 129600
+    },
+    {
+      "raw": "once.",
+      "beat": 11,
+      "startMs": 129600,
+      "endMs": 130200
+    },
+    {
+      "raw": "The",
+      "beat": 12,
+      "startMs": 130200,
+      "endMs": 130540
+    },
+    {
+      "raw": "bet",
+      "beat": 12,
+      "startMs": 130540,
+      "endMs": 130810
+    },
+    {
+      "raw": "is",
+      "beat": 12,
+      "startMs": 130810,
+      "endMs": 130900
+    },
+    {
+      "raw": "that",
+      "beat": 12,
+      "startMs": 130900,
+      "endMs": 131190
+    },
+    {
+      "raw": "OASIS",
+      "beat": 12,
+      "startMs": 131190,
+      "endMs": 131540
+    },
+    {
+      "raw": "answers",
+      "beat": 12,
+      "startMs": 131540,
+      "endMs": 132060
+    },
+    {
+      "raw": "the",
+      "beat": 12,
+      "startMs": 132060,
+      "endMs": 132290
+    },
+    {
+      "raw": "question",
+      "beat": 12,
+      "startMs": 132290,
+      "endMs": 132870
+    },
+    {
+      "raw": "the",
+      "beat": 12,
+      "startMs": 132870,
+      "endMs": 133090
+    },
+    {
+      "raw": "2023",
+      "beat": 12,
+      "startMs": 133090,
+      "endMs": 133970
+    },
+    {
+      "raw": "letter",
+      "beat": 12,
+      "startMs": 133970,
+      "endMs": 134430
+    },
+    {
+      "raw": "asked.",
+      "beat": 12,
+      "startMs": 134430,
+      "endMs": 134950
+    },
+    {
+      "raw": "If",
+      "beat": 12,
+      "startMs": 134950,
+      "endMs": 135270
+    },
+    {
+      "raw": "it",
+      "beat": 12,
+      "startMs": 135270,
+      "endMs": 135340
+    },
+    {
+      "raw": "does,",
+      "beat": 12,
+      "startMs": 135340,
+      "endMs": 135870
+    },
+    {
+      "raw": "Shionogi",
+      "beat": 12,
+      "startMs": 135896,
+      "endMs": 136270
+    },
+    {
+      "raw": "says",
+      "beat": 12,
+      "startMs": 136270,
+      "endMs": 136560
+    },
+    {
+      "raw": "olorofim",
+      "beat": 12,
+      "startMs": 136560,
+      "endMs": 137060
+    },
+    {
+      "raw": "would",
+      "beat": 12,
+      "startMs": 137060,
+      "endMs": 137400
+    },
+    {
+      "raw": "be",
+      "beat": 12,
+      "startMs": 137400,
+      "endMs": 137530
+    },
+    {
+      "raw": "the",
+      "beat": 12,
+      "startMs": 137530,
+      "endMs": 137720
+    },
+    {
+      "raw": "first",
+      "beat": 12,
+      "startMs": 137720,
+      "endMs": 138070
+    },
+    {
+      "raw": "new",
+      "beat": 12,
+      "startMs": 138070,
+      "endMs": 138310
+    },
+    {
+      "raw": "mechanism",
+      "beat": 12,
+      "startMs": 138310,
+      "endMs": 138880
+    },
+    {
+      "raw": "against",
+      "beat": 12,
+      "startMs": 138880,
+      "endMs": 139350
+    },
+    {
+      "raw": "this",
+      "beat": 12,
+      "startMs": 139350,
+      "endMs": 139620
+    },
+    {
+      "raw": "infection",
+      "beat": 12,
+      "startMs": 139620,
+      "endMs": 140340
+    },
+    {
+      "raw": "in",
+      "beat": 12,
+      "startMs": 140340,
+      "endMs": 140480
+    },
+    {
+      "raw": "more",
+      "beat": 12,
+      "startMs": 140480,
+      "endMs": 140770
+    },
+    {
+      "raw": "than",
+      "beat": 12,
+      "startMs": 140770,
+      "endMs": 141060
+    },
+    {
+      "raw": "twenty",
+      "beat": 12,
+      "startMs": 141060,
+      "endMs": 141490
+    },
+    {
+      "raw": "years.",
+      "beat": 12,
+      "startMs": 141490,
+      "endMs": 142080
+    },
+    {
+      "raw": "The",
+      "beat": 12,
+      "startMs": 142080,
+      "endMs": 142320
+    },
+    {
+      "raw": "last",
+      "beat": 12,
+      "startMs": 142320,
+      "endMs": 142750
+    },
+    {
+      "raw": "new",
+      "beat": 12,
+      "startMs": 142750,
+      "endMs": 142880
+    },
+    {
+      "raw": "class,",
+      "beat": 12,
+      "startMs": 142880,
+      "endMs": 143480
+    },
+    {
+      "raw": "the",
+      "beat": 12,
+      "startMs": 143480,
+      "endMs": 143700
+    },
+    {
+      "raw": "echinocandins,",
+      "beat": 12,
+      "startMs": 143700,
+      "endMs": 144910
+    },
+    {
+      "raw": "arrived",
+      "beat": 12,
+      "startMs": 144910,
+      "endMs": 145470
+    },
+    {
+      "raw": "in",
+      "beat": 12,
+      "startMs": 145470,
+      "endMs": 145670
+    },
+    {
+      "raw": "2001.",
+      "beat": 12,
+      "startMs": 145670,
+      "endMs": 146850
+    },
+    {
+      "raw": "First,",
+      "beat": 13,
+      "startMs": 146850,
+      "endMs": 147710
+    },
+    {
+      "raw": "whether",
+      "beat": 13,
+      "startMs": 147710,
+      "endMs": 148140
+    },
+    {
+      "raw": "the",
+      "beat": 13,
+      "startMs": 148140,
+      "endMs": 148390
+    },
+    {
+      "raw": "refiling",
+      "beat": 13,
+      "startMs": 148390,
+      "endMs": 149150
+    },
+    {
+      "raw": "happens",
+      "beat": 13,
+      "startMs": 149150,
+      "endMs": 149650
+    },
+    {
+      "raw": "by",
+      "beat": 13,
+      "startMs": 149650,
+      "endMs": 149810
+    },
+    {
+      "raw": "year",
+      "beat": 13,
+      "startMs": 149810,
+      "endMs": 150100
+    },
+    {
+      "raw": "end,",
+      "beat": 13,
+      "startMs": 150100,
+      "endMs": 150660
+    },
+    {
+      "raw": "as",
+      "beat": 13,
+      "startMs": 150660,
+      "endMs": 150830
+    },
+    {
+      "raw": "F2G",
+      "beat": 13,
+      "startMs": 150830,
+      "endMs": 151214
+    },
+    {
+      "raw": "said.",
+      "beat": 13,
+      "startMs": 151214,
+      "endMs": 151600
+    },
+    {
+      "raw": "Then",
+      "beat": 14,
+      "startMs": 151600,
+      "endMs": 152250
+    },
+    {
+      "raw": "the",
+      "beat": 14,
+      "startMs": 152250,
+      "endMs": 152500
+    },
+    {
+      "raw": "FDA's",
+      "beat": 14,
+      "startMs": 152500,
+      "endMs": 152900
+    },
+    {
+      "raw": "answer.",
+      "beat": 14,
+      "startMs": 152900,
+      "endMs": 153680
+    },
+    {
+      "raw": "The",
+      "beat": 14,
+      "startMs": 153680,
+      "endMs": 153910
+    },
+    {
+      "raw": "$150",
+      "beat": 14,
+      "startMs": 153910,
+      "endMs": 154660
+    },
+    {
+      "raw": "million",
+      "beat": 14,
+      "startMs": 154660,
+      "endMs": 155190
+    },
+    {
+      "raw": "approval",
+      "beat": 14,
+      "startMs": 155190,
+      "endMs": 155850
+    },
+    {
+      "raw": "payment",
+      "beat": 14,
+      "startMs": 155850,
+      "endMs": 156330
+    },
+    {
+      "raw": "is",
+      "beat": 14,
+      "startMs": 156330,
+      "endMs": 156480
+    },
+    {
+      "raw": "the",
+      "beat": 14,
+      "startMs": 156480,
+      "endMs": 156730
+    },
+    {
+      "raw": "first",
+      "beat": 14,
+      "startMs": 156730,
+      "endMs": 157090
+    },
+    {
+      "raw": "sign",
+      "beat": 14,
+      "startMs": 157090,
+      "endMs": 157390
+    },
+    {
+      "raw": "of",
+      "beat": 14,
+      "startMs": 157390,
+      "endMs": 157540
+    },
+    {
+      "raw": "whether",
+      "beat": 14,
+      "startMs": 157540,
+      "endMs": 158070
+    },
+    {
+      "raw": "this",
+      "beat": 14,
+      "startMs": 158070,
+      "endMs": 158370
+    },
+    {
+      "raw": "bet",
+      "beat": 14,
+      "startMs": 158370,
+      "endMs": 158600
+    },
+    {
+      "raw": "pays",
+      "beat": 14,
+      "startMs": 158600,
+      "endMs": 158720
+    },
+    {
+      "raw": "off.",
+      "beat": 14,
+      "startMs": 158720,
+      "endMs": 158900
+    },
+    {
+      "raw": "The",
+      "beat": 15,
+      "startMs": 159378,
+      "endMs": 159390
+    },
+    {
+      "raw": "Catalyst",
+      "beat": 15,
+      "startMs": 159500,
+      "endMs": 159680
+    },
+    {
+      "raw": "Brief",
+      "beat": 15,
+      "startMs": 159680,
+      "endMs": 160020
+    },
+    {
+      "raw": "follows",
+      "beat": 15,
+      "startMs": 160020,
+      "endMs": 160520
+    },
+    {
+      "raw": "deals",
+      "beat": 15,
+      "startMs": 160520,
+      "endMs": 160900
+    },
+    {
+      "raw": "like",
+      "beat": 15,
+      "startMs": 160900,
+      "endMs": 161100
+    },
+    {
+      "raw": "this",
+      "beat": 15,
+      "startMs": 161100,
+      "endMs": 161400
+    },
+    {
+      "raw": "one",
+      "beat": 15,
+      "startMs": 161400,
+      "endMs": 161690
+    },
+    {
+      "raw": "every",
+      "beat": 15,
+      "startMs": 161690,
+      "endMs": 162060
+    },
+    {
+      "raw": "week.",
+      "beat": 15,
+      "startMs": 162060,
+      "endMs": 162670
+    },
+    {
+      "raw": "It's",
+      "beat": 15,
+      "startMs": 162675,
+      "endMs": 162960
+    },
+    {
+      "raw": "free,",
+      "beat": 15,
+      "startMs": 162960,
+      "endMs": 163400
+    },
+    {
+      "raw": "at",
+      "beat": 15,
+      "startMs": 163400,
+      "endMs": 163440
+    },
+    {
+      "raw": "thecatalystbrief.com.",
+      "beat": 15,
+      "startMs": 163550,
+      "endMs": 164940
+    },
+    {
+      "raw": "Signal",
+      "beat": 15,
+      "startMs": 165650,
+      "endMs": 165950
+    },
+    {
+      "raw": "over",
+      "beat": 15,
+      "startMs": 165950,
+      "endMs": 166200
+    },
+    {
+      "raw": "noise.",
+      "beat": 15,
+      "startMs": 166200,
+      "endMs": 167620
+    }
+  ],
+  "captions": [
+    {
+      "text": "In 2023, the FDA turned this drug down.",
+      "startMs": 50,
+      "endMs": 4050
+    },
+    {
+      "text": "This week, Shionogi agreed to pay $800 million",
+      "startMs": 4050,
+      "endMs": 7790
+    },
+    {
+      "text": "upfront for the company that makes it.",
+      "startMs": 7790,
+      "endMs": 10540
+    },
+    {
+      "text": "The drug is olorofim.",
+      "startMs": 10540,
+      "endMs": 12500
+    },
+    {
+      "text": "What changed in between is one trial.",
+      "startMs": 12500,
+      "endMs": 15626
+    },
+    {
+      "text": "Olorofim treats invasive aspergillosis, a",
+      "startMs": 15626,
+      "endMs": 18610
+    },
+    {
+      "text": "mould infection that spreads from the lungs.",
+      "startMs": 18610,
+      "endMs": 21250
+    },
+    {
+      "text": "It mostly strikes people whose immune systems",
+      "startMs": 21250,
+      "endMs": 23990
+    },
+    {
+      "text": "are already down: blood cancer patients, transplant",
+      "startMs": 23990,
+      "endMs": 27270
+    },
+    {
+      "text": "patients, people in intensive care.",
+      "startMs": 27270,
+      "endMs": 29400
+    },
+    {
+      "text": "One 2024 estimate puts it at more than two",
+      "startMs": 29400,
+      "endMs": 32880
+    },
+    {
+      "text": "million cases a year.",
+      "startMs": 32880,
+      "endMs": 34300
+    },
+    {
+      "text": "Most of those patients die.",
+      "startMs": 34300,
+      "endMs": 36480
+    },
+    {
+      "text": "The first choice of treatment is an azole pill.",
+      "startMs": 36480,
+      "endMs": 39240
+    },
+    {
+      "text": "But some patients can't take one.",
+      "startMs": 39240,
+      "endMs": 41200
+    },
+    {
+      "text": "The mould may be resistant, the drug may clash",
+      "startMs": 41200,
+      "endMs": 43530
+    },
+    {
+      "text": "with their other medicines, or they can't tolerate it.",
+      "startMs": 43530,
+      "endMs": 46820
+    },
+    {
+      "text": "For them, the main option is AmBisome, given",
+      "startMs": 46820,
+      "endMs": 49720
+    },
+    {
+      "text": "by drip, with a known risk to the kidneys.",
+      "startMs": 49720,
+      "endMs": 52787
+    },
+    {
+      "text": "F2G, a small British biotech, filed olorofim",
+      "startMs": 52787,
+      "endMs": 55920
+    },
+    {
+      "text": "with the FDA on early data from about 100 patients.",
+      "startMs": 55920,
+      "endMs": 60300
+    },
+    {
+      "text": "In June 2023, the agency sent it back and",
+      "startMs": 60300,
+      "endMs": 63780
+    },
+    {
+      "text": "asked for more data and analyses.",
+      "startMs": 63780,
+      "endMs": 66280
+    },
+    {
+      "text": "The new data came from a Phase 3 trial called OASIS.",
+      "startMs": 66280,
+      "endMs": 70050
+    },
+    {
+      "text": "It tested olorofim, a pill, against AmBisome",
+      "startMs": 70050,
+      "endMs": 73040
+    },
+    {
+      "text": "in exactly those patients who couldn't take an azole.",
+      "startMs": 73040,
+      "endMs": 76650
+    },
+    {
+      "text": "At day 42, 23.8% of patients on olorofim had",
+      "startMs": 76650,
+      "endMs": 81340
+    },
+    {
+      "text": "died, against 24.3% on AmBisome.",
+      "startMs": 81340,
+      "endMs": 85120
+    },
+    {
+      "text": "The trial was built to show olorofim is no",
+      "startMs": 85120,
+      "endMs": 87690
+    },
+    {
+      "text": "worse, and it met that goal.",
+      "startMs": 87690,
+      "endMs": 89907
+    },
+    {
+      "text": "F2G said in October it plans to refile with",
+      "startMs": 89907,
+      "endMs": 93030
+    },
+    {
+      "text": "the FDA by the end of this year.",
+      "startMs": 93030,
+      "endMs": 95458
+    },
+    {
+      "text": "Shionogi already knew the drug.",
+      "startMs": 95458,
+      "endMs": 97700
+    },
+    {
+      "text": "Since 2022 it has held the rights in Europe and Asia.",
+      "startMs": 97700,
+      "endMs": 101680
+    },
+    {
+      "text": "Now it is buying the whole company: $800 million",
+      "startMs": 101680,
+      "endMs": 105970
+    },
+    {
+      "text": "upfront, plus up to $750 million more.",
+      "startMs": 105970,
+      "endMs": 109500
+    },
+    {
+      "text": "Of the extra, $150 million comes on FDA approval,",
+      "startMs": 109500,
+      "endMs": 113850
+    },
+    {
+      "text": "and up to $600 million depends on US sales.",
+      "startMs": 113850,
+      "endMs": 117680
+    },
+    {
+      "text": "The deal is expected to close in January.",
+      "startMs": 117680,
+      "endMs": 120650
+    },
+    {
+      "text": "Here is how we see it.",
+      "startMs": 120650,
+      "endMs": 122200
+    },
+    {
+      "text": "Shionogi is paying most of the price before",
+      "startMs": 122200,
+      "endMs": 125190
+    },
+    {
+      "text": "the FDA has said yes, for a drug the agency",
+      "startMs": 125190,
+      "endMs": 127880
+    },
+    {
+      "text": "has already refused once.",
+      "startMs": 127880,
+      "endMs": 130200
+    },
+    {
+      "text": "The bet is that OASIS answers the question",
+      "startMs": 130200,
+      "endMs": 132870
+    },
+    {
+      "text": "the 2023 letter asked.",
+      "startMs": 132870,
+      "endMs": 134950
+    },
+    {
+      "text": "If it does, Shionogi says olorofim would be",
+      "startMs": 134950,
+      "endMs": 137530
+    },
+    {
+      "text": "the first new mechanism against this infection",
+      "startMs": 137530,
+      "endMs": 140340
+    },
+    {
+      "text": "in more than twenty years.",
+      "startMs": 140340,
+      "endMs": 142080
+    },
+    {
+      "text": "The last new class, the echinocandins, arrived in 2001.",
+      "startMs": 142080,
+      "endMs": 146850
+    },
+    {
+      "text": "First, whether the refiling happens by year",
+      "startMs": 146850,
+      "endMs": 150100
+    },
+    {
+      "text": "end, as F2G said.",
+      "startMs": 150100,
+      "endMs": 151600
+    },
+    {
+      "text": "Then the FDA's answer.",
+      "startMs": 151600,
+      "endMs": 153680
+    },
+    {
+      "text": "The $150 million approval payment is the first",
+      "startMs": 153680,
+      "endMs": 157090
+    },
+    {
+      "text": "sign of whether this bet pays off.",
+      "startMs": 157090,
+      "endMs": 159378
+    },
+    {
+      "text": "The Catalyst Brief follows deals like this",
+      "startMs": 159378,
+      "endMs": 161400
+    },
+    {
+      "text": "one every week.",
+      "startMs": 161400,
+      "endMs": 162675
+    },
+    {
+      "text": "It's free, at thecatalystbrief.com.",
+      "startMs": 162675,
+      "endMs": 165650
+    },
+    {
+      "text": "Signal over noise.",
+      "startMs": 165650,
+      "endMs": 168020
+    }
+  ]
+}

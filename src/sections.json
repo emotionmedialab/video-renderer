@@ -1,0 +1,37 @@
+[
+  {
+    "index": 0,
+    "title": "Second try",
+    "firstBeat": 0
+  },
+  {
+    "index": 1,
+    "title": "The infection",
+    "firstBeat": 2
+  },
+  {
+    "index": 2,
+    "title": "Rejected once",
+    "firstBeat": 5
+  },
+  {
+    "index": 3,
+    "title": "What changed",
+    "firstBeat": 6
+  },
+  {
+    "index": 4,
+    "title": "The deal",
+    "firstBeat": 9
+  },
+  {
+    "index": 5,
+    "title": "The read",
+    "firstBeat": 11
+  },
+  {
+    "index": 6,
+    "title": "What to watch",
+    "firstBeat": 13
+  }
+]

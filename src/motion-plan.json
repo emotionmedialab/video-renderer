@@ -1,0 +1,14 @@
+{"composition": "ShionogiF2G", "chunk": 7, "kit": ["src/kit/sg7.tsx"], "scenes": [
+ {"n": 21, "title": "the bet: OASIS vs the 2023 question", "peakFrame": 4038, "world": "ink", "hero": "the 2023 letter with its ? socket", "supports": ["OASIS piece hovering"], "move": "cheque-hovers-handover",
+  "note": "the FDA · JUNE 2023 / MORE DATA AND ANALYSES letter (S11 callback) lands with a round ? socket in its face; on 'OASIS answers' the OASIS piece arcs over and HOVERS above the socket with one small bob (our read: it never seats); camera pushes in on 'the 2023 letter'",
+  "camera": [{"ms": 133090}], "movers": [{"what": "letter", "ms": 130200, "durMs": 500}, {"what": "OASIS piece arcs and hovers", "ms": 131190, "durMs": 900}]},
+ {"n": 22, "title": "20+ years since 2001", "peakFrame": 4395, "world": "paper", "hero": "the ruler of years 2001-2026", "supports": ["olorofim flag (IF APPROVED, Shionogi's claim)", "ECHINOCANDINS · LAST NEW CLASS · 2001 flag"], "move": "fly-through-track",
+  "note": "camera starts close on the 2026 end; the ruler rises; on 'olorofim would' its flag plants (IF APPROVED); Shionogi's claim lands on it; on 'twenty years' the camera pulls back along the empty years; on 'echinocandins' the 2001 flag plants",
+  "camera": [{"ms": 141060}], "movers": [{"what": "ruler", "ms": 135030, "durMs": 500}, {"what": "olorofim flag", "ms": 136180, "durMs": 500}, {"what": "claim lands", "ms": 137720, "durMs": 130}, {"what": "echinocandins flag", "ms": 143320, "durMs": 500}]},
+ {"n": 23, "title": "watch 1: refiling", "peakFrame": 4539, "world": "ink", "hero": "watch lamp 1", "supports": ["lamp 2 (unlit)"], "move": "NEW: lamp-swivels-on",
+  "note": "section opener; a rail with two dark lamps rises; REFILING · BY YEAR END · F2G lands on lamp 1's plate; on 'year end' lamp 1's head swivels round to face the camera, lit; camera cranes and pushes in",
+  "camera": [{"ms": 149810}], "movers": [{"what": "rail + lamps", "ms": 146930, "durMs": 500}, {"what": "plate 1", "ms": 148390, "durMs": 130}, {"what": "lamp 1 swivels on", "ms": 149810, "durMs": 500}]},
+ {"n": 24, "title": "watch 2: FDA answer, the $150M", "peakFrame": 4770, "world": "red", "hero": "the $150M block (S18 callback)", "supports": ["lamp 2 FDA ANSWER", "THE FIRST SIGN chip"], "move": "NEW: tranche-returns",
+  "note": "same lamp seats; on 'FDA's answer' lamp 2 swivels on and FDA ANSWER lands on its plate; on '$150' the S18 $150M ON FDA APPROVAL block with its padlock lowers on cables above lamp 2; on 'first sign' THE FIRST SIGN lands; camera trucks then pushes in",
+  "camera": [{"ms": 153910}, {"ms": 156730}], "movers": [{"what": "lamp 2 swivels + plate", "ms": 152500, "durMs": 500}, {"what": "$150M block lowers", "ms": 153610, "durMs": 800}, {"what": "THE FIRST SIGN", "ms": 156730, "durMs": 130}]}
+]}
