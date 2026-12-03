@@ -1,0 +1,3150 @@
+{
+  "durationMs": 176240,
+  "fps": 30,
+  "meta": {
+    "title": "Argenx Empasiprubart Beats IVIg in MMN Phase 3",
+    "intro": "It only had to tie. It won.",
+    "cta": "Subscribe free at thecatalystbrief.com"
+  },
+  "sections": [
+    {
+      "index": 0,
+      "title": "Only had to tie",
+      "startMs": 80
+    },
+    {
+      "index": 1,
+      "title": "The disease",
+      "startMs": 14432
+    },
+    {
+      "index": 2,
+      "title": "One option",
+      "startMs": 33011
+    },
+    {
+      "index": 3,
+      "title": "The trial",
+      "startMs": 55696
+    },
+    {
+      "index": 4,
+      "title": "The result",
+      "startMs": 78916
+    },
+    {
+      "index": 5,
+      "title": "How it works",
+      "startMs": 111471
+    },
+    {
+      "index": 6,
+      "title": "Our view",
+      "startMs": 124100
+    },
+    {
+      "index": 7,
+      "title": "Still missing",
+      "startMs": 151942
+    }
+  ],
+  "beats": [
+    {
+      "index": 0,
+      "sectionIndex": 0,
+      "section": "Only had to tie",
+      "text": "The trial asked a modest question. Is argenx's new drug as good as the treatment patients already get?",
+      "cue": null,
+      "startMs": 80,
+      "endMs": 7200
+    },
+    {
+      "index": 1,
+      "sectionIndex": 0,
+      "section": "Only had to tie",
+      "text": "The answer came back on December 2nd. It wasn't just as good. On every key measure, it was better.",
+      "cue": null,
+      "startMs": 7200,
+      "endMs": 14432
+    },
+    {
+      "index": 2,
+      "sectionIndex": 1,
+      "section": "The disease",
+      "text": "The disease is multifocal motor neuropathy, or MMN. The immune system attacks the nerves that move the muscles, and strength slowly fades. That is why this trial measured grip.",
+      "cue": null,
+      "startMs": 14432,
+      "endMs": 26766
+    },
+    {
+      "index": 3,
+      "sectionIndex": 1,
+      "section": "The disease",
+      "text": "It is rare. Argenx estimates one or two diagnosed people in every hundred thousand.",
+      "cue": null,
+      "startMs": 26766,
+      "endMs": 33011
+    },
+    {
+      "index": 4,
+      "sectionIndex": 2,
+      "section": "One option",
+      "text": "Worldwide, MMN has one approved treatment: IVIg, an antibody infusion made from donated blood plasma. It helps many patients. But some keep getting worse anyway, and argenx points to strength that dips between doses.",
+      "cue": null,
+      "startMs": 33011,
+      "endMs": 49176
+    },
+    {
+      "index": 5,
+      "sectionIndex": 2,
+      "section": "One option",
+      "text": "One of the trial's investigators said this community has not seen a new treatment in more than two decades.",
+      "cue": null,
+      "startMs": 49176,
+      "endMs": 55696
+    },
+    {
+      "index": 6,
+      "sectionIndex": 3,
+      "section": "The trial",
+      "text": "The trial is called EMPASSION. It enrolled 154 adults. Two in three got empasiprubart, the rest got IVIg. Every patient received both an active drug and a dummy, so no one could tell which arm they were in.",
+      "cue": null,
+      "startMs": 55696,
+      "endMs": 71630
+    },
+    {
+      "index": 7,
+      "sectionIndex": 3,
+      "section": "The trial",
+      "text": "The main goal was narrow: show that grip strength after 24 weeks was no worse than on IVIg.",
+      "cue": null,
+      "startMs": 71630,
+      "endMs": 78916
+    },
+    {
+      "index": 8,
+      "sectionIndex": 4,
+      "section": "The result",
+      "text": "It cleared that bar easily. Grip strength improved by 18.82 kilopascals more than on IVIg.",
+      "cue": null,
+      "startMs": 78916,
+      "endMs": 87000
+    },
+    {
+      "index": 9,
+      "sectionIndex": 4,
+      "section": "The result",
+      "text": "Then came the tests that asked whether it was better. It was better on grip, measured a second way. It was better by 10.56 points on a disability scale that patients fill in themselves. Argenx says the gains showed up within a week and held for all 24 weeks.",
+      "cue": null,
+      "startMs": 87000,
+      "endMs": 104300
+    },
+    {
+      "index": 10,
+      "sectionIndex": 4,
+      "section": "The result",
+      "text": "Only three of the 154 patients stopped treatment. Most side effects were mild to moderate.",
+      "cue": null,
+      "startMs": 104300,
+      "endMs": 111471
+    },
+    {
+      "index": 11,
+      "sectionIndex": 5,
+      "section": "How it works",
+      "text": "Empasiprubart blocks C2, a protein in the complement system, the part of the immune response that marks nerves for damage. After the first doses, it is given as a short drip every four weeks.",
+      "cue": null,
+      "startMs": 111471,
+      "endMs": 124100
+    },
+    {
+      "index": 12,
+      "sectionIndex": 6,
+      "section": "Our view",
+      "text": "For argenx, the bigger story isn't MMN alone. The company has one approved medicine, Vyvgart. Argenx says this result opens the door to a second.",
+      "cue": null,
+      "startMs": 124100,
+      "endMs": 134780
+    },
+    {
+      "index": 13,
+      "sectionIndex": 6,
+      "section": "Our view",
+      "text": "And the same drug is already in trials for two more nerve diseases, CIDP and Guillain-Barré syndrome, and in myasthenia gravis alongside Vyvgart's active ingredient. A drug that beats the standard of care in one nerve disease earns a closer look in the others.",
+      "cue": null,
+      "startMs": 134780,
+      "endMs": 151942
+    },
+    {
+      "index": 14,
+      "sectionIndex": 7,
+      "section": "Still missing",
+      "text": "Two things argenx hasn't shared. The full data, which it says will come at a medical meeting. And a filing date. For now, the company says only that it will engage with regulators.",
+      "cue": null,
+      "startMs": 151942,
+      "endMs": 163360
+    },
+    {
+      "index": 15,
+      "sectionIndex": 7,
+      "section": "Still missing",
+      "text": "When that date arrives, this stops being a trial result and starts becoming a second product.",
+      "cue": null,
+      "startMs": 163360,
+      "endMs": 169323
+    },
+    {
+      "index": 16,
+      "sectionIndex": 7,
+      "section": "Still missing",
+      "text": "We write up one story like this every Sunday, free, at thecatalystbrief.com. Signal over noise.",
+      "cue": null,
+      "startMs": 169323,
+      "endMs": 176240
+    }
+  ],
+  "words": [
+    {
+      "raw": "The",
+      "beat": 0,
+      "startMs": 80,
+      "endMs": 230
+    },
+    {
+      "raw": "trial",
+      "beat": 0,
+      "startMs": 230,
+      "endMs": 510
+    },
+    {
+      "raw": "asked",
+      "beat": 0,
+      "startMs": 510,
+      "endMs": 820
+    },
+    {
+      "raw": "a",
+      "beat": 0,
+      "startMs": 820,
+      "endMs": 960
+    },
+    {
+      "raw": "modest",
+      "beat": 0,
+      "startMs": 960,
+      "endMs": 1270
+    },
+    {
+      "raw": "question.",
+      "beat": 0,
+      "startMs": 1270,
+      "endMs": 2000
+    },
+    {
+      "raw": "Is",
+      "beat": 0,
+      "startMs": 2600,
+      "endMs": 2600
+    },
+    {
+      "raw": "argenx's",
+      "beat": 0,
+      "startMs": 2760,
+      "endMs": 3290
+    },
+    {
+      "raw": "new",
+      "beat": 0,
+      "startMs": 3290,
+      "endMs": 3650
+    },
+    {
+      "raw": "drug",
+      "beat": 0,
+      "startMs": 3650,
+      "endMs": 4180
+    },
+    {
+      "raw": "as",
+      "beat": 0,
+      "startMs": 4180,
+      "endMs": 4490
+    },
+    {
+      "raw": "good",
+      "beat": 0,
+      "startMs": 4490,
+      "endMs": 4640
+    },
+    {
+      "raw": "as",
+      "beat": 0,
+      "startMs": 4640,
+      "endMs": 4780
+    },
+    {
+      "raw": "the",
+      "beat": 0,
+      "startMs": 4780,
+      "endMs": 4880
+    },
+    {
+      "raw": "treatment",
+      "beat": 0,
+      "startMs": 4880,
+      "endMs": 5390
+    },
+    {
+      "raw": "patients",
+      "beat": 0,
+      "startMs": 5390,
+      "endMs": 5840
+    },
+    {
+      "raw": "already",
+      "beat": 0,
+      "startMs": 5840,
+      "endMs": 6505
+    },
+    {
+      "raw": "get?",
+      "beat": 0,
+      "startMs": 6505,
+      "endMs": 7200
+    },
+    {
+      "raw": "The",
+      "beat": 1,
+      "startMs": 7200,
+      "endMs": 7390
+    },
+    {
+      "raw": "answer",
+      "beat": 1,
+      "startMs": 7390,
+      "endMs": 7780
+    },
+    {
+      "raw": "came",
+      "beat": 1,
+      "startMs": 7780,
+      "endMs": 8090
+    },
+    {
+      "raw": "back",
+      "beat": 1,
+      "startMs": 8090,
+      "endMs": 8300
+    },
+    {
+      "raw": "on",
+      "beat": 1,
+      "startMs": 8300,
+      "endMs": 8430
+    },
+    {
+      "raw": "December",
+      "beat": 1,
+      "startMs": 8430,
+      "endMs": 8940
+    },
+    {
+      "raw": "2nd.",
+      "beat": 1,
+      "startMs": 8940,
+      "endMs": 9600
+    },
+    {
+      "raw": "It",
+      "beat": 1,
+      "startMs": 9604,
+      "endMs": 9720
+    },
+    {
+      "raw": "wasn't",
+      "beat": 1,
+      "startMs": 9720,
+      "endMs": 10210
+    },
+    {
+      "raw": "just",
+      "beat": 1,
+      "startMs": 10210,
+      "endMs": 10560
+    },
+    {
+      "raw": "as",
+      "beat": 1,
+      "startMs": 10560,
+      "endMs": 10740
+    },
+    {
+      "raw": "good.",
+      "beat": 1,
+      "startMs": 10740,
+      "endMs": 11410
+    },
+    {
+      "raw": "On",
+      "beat": 1,
+      "startMs": 11414,
+      "endMs": 11690
+    },
+    {
+      "raw": "every",
+      "beat": 1,
+      "startMs": 11690,
+      "endMs": 12000
+    },
+    {
+      "raw": "key",
+      "beat": 1,
+      "startMs": 12000,
+      "endMs": 12320
+    },
+    {
+      "raw": "measure,",
+      "beat": 1,
+      "startMs": 12320,
+      "endMs": 12960
+    },
+    {
+      "raw": "it",
+      "beat": 1,
+      "startMs": 13028,
+      "endMs": 13160
+    },
+    {
+      "raw": "was",
+      "beat": 1,
+      "startMs": 13160,
+      "endMs": 13470
+    },
+    {
+      "raw": "better.",
+      "beat": 1,
+      "startMs": 13470,
+      "endMs": 14430
+    },
+    {
+      "raw": "The",
+      "beat": 2,
+      "startMs": 14432,
+      "endMs": 14620
+    },
+    {
+      "raw": "disease",
+      "beat": 2,
+      "startMs": 14620,
+      "endMs": 15140
+    },
+    {
+      "raw": "is",
+      "beat": 2,
+      "startMs": 15140,
+      "endMs": 15290
+    },
+    {
+      "raw": "multifocal",
+      "beat": 2,
+      "startMs": 15290,
+      "endMs": 16040
+    },
+    {
+      "raw": "motor",
+      "beat": 2,
+      "startMs": 16040,
+      "endMs": 16410
+    },
+    {
+      "raw": "neuropathy,",
+      "beat": 2,
+      "startMs": 16410,
+      "endMs": 17360
+    },
+    {
+      "raw": "or",
+      "beat": 2,
+      "startMs": 17360,
+      "endMs": 17630
+    },
+    {
+      "raw": "MMN.",
+      "beat": 2,
+      "startMs": 17630,
+      "endMs": 18160
+    },
+    {
+      "raw": "The",
+      "beat": 2,
+      "startMs": 18160,
+      "endMs": 18880
+    },
+    {
+      "raw": "immune",
+      "beat": 2,
+      "startMs": 18880,
+      "endMs": 19280
+    },
+    {
+      "raw": "system",
+      "beat": 2,
+      "startMs": 19280,
+      "endMs": 19760
+    },
+    {
+      "raw": "attacks",
+      "beat": 2,
+      "startMs": 19760,
+      "endMs": 20160
+    },
+    {
+      "raw": "the",
+      "beat": 2,
+      "startMs": 20160,
+      "endMs": 20370
+    },
+    {
+      "raw": "nerves",
+      "beat": 2,
+      "startMs": 20370,
+      "endMs": 20820
+    },
+    {
+      "raw": "that",
+      "beat": 2,
+      "startMs": 20820,
+      "endMs": 21080
+    },
+    {
+      "raw": "move",
+      "beat": 2,
+      "startMs": 21080,
+      "endMs": 21360
+    },
+    {
+      "raw": "the",
+      "beat": 2,
+      "startMs": 21360,
+      "endMs": 21570
+    },
+    {
+      "raw": "muscles,",
+      "beat": 2,
+      "startMs": 21570,
+      "endMs": 22070
+    },
+    {
+      "raw": "and",
+      "beat": 2,
+      "startMs": 22070,
+      "endMs": 22280
+    },
+    {
+      "raw": "strength",
+      "beat": 2,
+      "startMs": 22280,
+      "endMs": 22850
+    },
+    {
+      "raw": "slowly",
+      "beat": 2,
+      "startMs": 22850,
+      "endMs": 23280
+    },
+    {
+      "raw": "fades.",
+      "beat": 2,
+      "startMs": 23280,
+      "endMs": 24110
+    },
+    {
+      "raw": "That",
+      "beat": 2,
+      "startMs": 24120,
+      "endMs": 24120
+    },
+    {
+      "raw": "is",
+      "beat": 2,
+      "startMs": 24190,
+      "endMs": 24260
+    },
+    {
+      "raw": "why",
+      "beat": 2,
+      "startMs": 24260,
+      "endMs": 24470
+    },
+    {
+      "raw": "this",
+      "beat": 2,
+      "startMs": 24470,
+      "endMs": 24750
+    },
+    {
+      "raw": "trial",
+      "beat": 2,
+      "startMs": 24750,
+      "endMs": 25100
+    },
+    {
+      "raw": "measured",
+      "beat": 2,
+      "startMs": 25100,
+      "endMs": 25760
+    },
+    {
+      "raw": "grip.",
+      "beat": 2,
+      "startMs": 25890,
+      "endMs": 26520
+    },
+    {
+      "raw": "It",
+      "beat": 3,
+      "startMs": 26766,
+      "endMs": 26766
+    },
+    {
+      "raw": "is",
+      "beat": 3,
+      "startMs": 26900,
+      "endMs": 26900
+    },
+    {
+      "raw": "rare.",
+      "beat": 3,
+      "startMs": 27050,
+      "endMs": 27280
+    },
+    {
+      "raw": "Argenx",
+      "beat": 3,
+      "startMs": 27280,
+      "endMs": 27990
+    },
+    {
+      "raw": "estimates",
+      "beat": 3,
+      "startMs": 27997,
+      "endMs": 28650
+    },
+    {
+      "raw": "one",
+      "beat": 3,
+      "startMs": 28650,
+      "endMs": 28910
+    },
+    {
+      "raw": "or",
+      "beat": 3,
+      "startMs": 28910,
+      "endMs": 29080
+    },
+    {
+      "raw": "two",
+      "beat": 3,
+      "startMs": 29080,
+      "endMs": 29340
+    },
+    {
+      "raw": "diagnosed",
+      "beat": 3,
+      "startMs": 29340,
+      "endMs": 30120
+    },
+    {
+      "raw": "people",
+      "beat": 3,
+      "startMs": 30120,
+      "endMs": 30640
+    },
+    {
+      "raw": "in",
+      "beat": 3,
+      "startMs": 30640,
+      "endMs": 30810
+    },
+    {
+      "raw": "every",
+      "beat": 3,
+      "startMs": 30810,
+      "endMs": 31240
+    },
+    {
+      "raw": "hundred",
+      "beat": 3,
+      "startMs": 31240,
+      "endMs": 31910
+    },
+    {
+      "raw": "thousand.",
+      "beat": 3,
+      "startMs": 31910,
+      "endMs": 32880
+    },
+    {
+      "raw": "Worldwide,",
+      "beat": 4,
+      "startMs": 33011,
+      "endMs": 34040
+    },
+    {
+      "raw": "MMN",
+      "beat": 4,
+      "startMs": 34040,
+      "endMs": 34350
+    },
+    {
+      "raw": "has",
+      "beat": 4,
+      "startMs": 34350,
+      "endMs": 34670
+    },
+    {
+      "raw": "one",
+      "beat": 4,
+      "startMs": 34670,
+      "endMs": 34990
+    },
+    {
+      "raw": "approved",
+      "beat": 4,
+      "startMs": 34990,
+      "endMs": 35840
+    },
+    {
+      "raw": "treatment:",
+      "beat": 4,
+      "startMs": 35840,
+      "endMs": 37000
+    },
+    {
+      "raw": "IVIg,",
+      "beat": 4,
+      "startMs": 37000,
+      "endMs": 37810
+    },
+    {
+      "raw": "an",
+      "beat": 4,
+      "startMs": 37838,
+      "endMs": 37838
+    },
+    {
+      "raw": "antibody",
+      "beat": 4,
+      "startMs": 37950,
+      "endMs": 38350
+    },
+    {
+      "raw": "infusion",
+      "beat": 4,
+      "startMs": 38350,
+      "endMs": 38890
+    },
+    {
+      "raw": "made",
+      "beat": 4,
+      "startMs": 38890,
+      "endMs": 39160
+    },
+    {
+      "raw": "from",
+      "beat": 4,
+      "startMs": 39160,
+      "endMs": 39440
+    },
+    {
+      "raw": "donated",
+      "beat": 4,
+      "startMs": 39440,
+      "endMs": 39920
+    },
+    {
+      "raw": "blood",
+      "beat": 4,
+      "startMs": 39920,
+      "endMs": 40330
+    },
+    {
+      "raw": "plasma.",
+      "beat": 4,
+      "startMs": 40330,
+      "endMs": 40960
+    },
+    {
+      "raw": "It",
+      "beat": 4,
+      "startMs": 41309,
+      "endMs": 41310
+    },
+    {
+      "raw": "helps",
+      "beat": 4,
+      "startMs": 41450,
+      "endMs": 41550
+    },
+    {
+      "raw": "many",
+      "beat": 4,
+      "startMs": 41550,
+      "endMs": 41860
+    },
+    {
+      "raw": "patients.",
+      "beat": 4,
+      "startMs": 41860,
+      "endMs": 42950
+    },
+    {
+      "raw": "But",
+      "beat": 4,
+      "startMs": 43148,
+      "endMs": 43148
+    },
+    {
+      "raw": "some",
+      "beat": 4,
+      "startMs": 43250,
+      "endMs": 43300
+    },
+    {
+      "raw": "keep",
+      "beat": 4,
+      "startMs": 43300,
+      "endMs": 43570
+    },
+    {
+      "raw": "getting",
+      "beat": 4,
+      "startMs": 43570,
+      "endMs": 44120
+    },
+    {
+      "raw": "worse",
+      "beat": 4,
+      "startMs": 44120,
+      "endMs": 44510
+    },
+    {
+      "raw": "anyway,",
+      "beat": 4,
+      "startMs": 44510,
+      "endMs": 45430
+    },
+    {
+      "raw": "and",
+      "beat": 4,
+      "startMs": 45431,
+      "endMs": 45460
+    },
+    {
+      "raw": "argenx",
+      "beat": 4,
+      "startMs": 45460,
+      "endMs": 46080
+    },
+    {
+      "raw": "points",
+      "beat": 4,
+      "startMs": 46080,
+      "endMs": 46320
+    },
+    {
+      "raw": "to",
+      "beat": 4,
+      "startMs": 46320,
+      "endMs": 46470
+    },
+    {
+      "raw": "strength",
+      "beat": 4,
+      "startMs": 46470,
+      "endMs": 47150
+    },
+    {
+      "raw": "that",
+      "beat": 4,
+      "startMs": 47150,
+      "endMs": 47340
+    },
+    {
+      "raw": "dips",
+      "beat": 4,
+      "startMs": 47340,
+      "endMs": 47630
+    },
+    {
+      "raw": "between",
+      "beat": 4,
+      "startMs": 47630,
+      "endMs": 48140
+    },
+    {
+      "raw": "doses.",
+      "beat": 4,
+      "startMs": 48140,
+      "endMs": 48940
+    },
+    {
+      "raw": "One",
+      "beat": 5,
+      "startMs": 49176,
+      "endMs": 49176
+    },
+    {
+      "raw": "of",
+      "beat": 5,
+      "startMs": 49230,
+      "endMs": 49230
+    },
+    {
+      "raw": "the",
+      "beat": 5,
+      "startMs": 49265,
+      "endMs": 49300
+    },
+    {
+      "raw": "trial's",
+      "beat": 5,
+      "startMs": 49300,
+      "endMs": 49800
+    },
+    {
+      "raw": "investigators",
+      "beat": 5,
+      "startMs": 49800,
+      "endMs": 50740
+    },
+    {
+      "raw": "said",
+      "beat": 5,
+      "startMs": 50740,
+      "endMs": 51210
+    },
+    {
+      "raw": "this",
+      "beat": 5,
+      "startMs": 51211,
+      "endMs": 51360
+    },
+    {
+      "raw": "community",
+      "beat": 5,
+      "startMs": 51360,
+      "endMs": 51910
+    },
+    {
+      "raw": "has",
+      "beat": 5,
+      "startMs": 51910,
+      "endMs": 52160
+    },
+    {
+      "raw": "not",
+      "beat": 5,
+      "startMs": 52160,
+      "endMs": 52390
+    },
+    {
+      "raw": "seen",
+      "beat": 5,
+      "startMs": 52390,
+      "endMs": 52700
+    },
+    {
+      "raw": "a",
+      "beat": 5,
+      "startMs": 52700,
+      "endMs": 52770
+    },
+    {
+      "raw": "new",
+      "beat": 5,
+      "startMs": 52770,
+      "endMs": 53000
+    },
+    {
+      "raw": "treatment",
+      "beat": 5,
+      "startMs": 53000,
+      "endMs": 53700
+    },
+    {
+      "raw": "in",
+      "beat": 5,
+      "startMs": 53700,
+      "endMs": 53850
+    },
+    {
+      "raw": "more",
+      "beat": 5,
+      "startMs": 53850,
+      "endMs": 54160
+    },
+    {
+      "raw": "than",
+      "beat": 5,
+      "startMs": 54160,
+      "endMs": 54500
+    },
+    {
+      "raw": "two",
+      "beat": 5,
+      "startMs": 54500,
+      "endMs": 54720
+    },
+    {
+      "raw": "decades.",
+      "beat": 5,
+      "startMs": 54720,
+      "endMs": 55690
+    },
+    {
+      "raw": "The",
+      "beat": 6,
+      "startMs": 55696,
+      "endMs": 55820
+    },
+    {
+      "raw": "trial",
+      "beat": 6,
+      "startMs": 55820,
+      "endMs": 56180
+    },
+    {
+      "raw": "is",
+      "beat": 6,
+      "startMs": 56180,
+      "endMs": 56320
+    },
+    {
+      "raw": "called",
+      "beat": 6,
+      "startMs": 56320,
+      "endMs": 56820
+    },
+    {
+      "raw": "EMPASSION.",
+      "beat": 6,
+      "startMs": 56820,
+      "endMs": 58050
+    },
+    {
+      "raw": "It",
+      "beat": 6,
+      "startMs": 58050,
+      "endMs": 58080
+    },
+    {
+      "raw": "enrolled",
+      "beat": 6,
+      "startMs": 58080,
+      "endMs": 58470
+    },
+    {
+      "raw": "154",
+      "beat": 6,
+      "startMs": 58470,
+      "endMs": 59680
+    },
+    {
+      "raw": "adults.",
+      "beat": 6,
+      "startMs": 59680,
+      "endMs": 60740
+    },
+    {
+      "raw": "Two",
+      "beat": 6,
+      "startMs": 60839,
+      "endMs": 60840
+    },
+    {
+      "raw": "in",
+      "beat": 6,
+      "startMs": 60840,
+      "endMs": 60940
+    },
+    {
+      "raw": "three",
+      "beat": 6,
+      "startMs": 60940,
+      "endMs": 61390
+    },
+    {
+      "raw": "got",
+      "beat": 6,
+      "startMs": 61390,
+      "endMs": 61720
+    },
+    {
+      "raw": "empasiprubart,",
+      "beat": 6,
+      "startMs": 61720,
+      "endMs": 63340
+    },
+    {
+      "raw": "the",
+      "beat": 6,
+      "startMs": 63342,
+      "endMs": 63460
+    },
+    {
+      "raw": "rest",
+      "beat": 6,
+      "startMs": 63460,
+      "endMs": 63910
+    },
+    {
+      "raw": "got",
+      "beat": 6,
+      "startMs": 63910,
+      "endMs": 64140
+    },
+    {
+      "raw": "IVIg.",
+      "beat": 6,
+      "startMs": 64140,
+      "endMs": 64690
+    },
+    {
+      "raw": "Every",
+      "beat": 6,
+      "startMs": 64690,
+      "endMs": 65580
+    },
+    {
+      "raw": "patient",
+      "beat": 6,
+      "startMs": 65588,
+      "endMs": 65810
+    },
+    {
+      "raw": "received",
+      "beat": 6,
+      "startMs": 65810,
+      "endMs": 66640
+    },
+    {
+      "raw": "both",
+      "beat": 6,
+      "startMs": 66640,
+      "endMs": 66880
+    },
+    {
+      "raw": "an",
+      "beat": 6,
+      "startMs": 66880,
+      "endMs": 67040
+    },
+    {
+      "raw": "active",
+      "beat": 6,
+      "startMs": 67040,
+      "endMs": 67440
+    },
+    {
+      "raw": "drug",
+      "beat": 6,
+      "startMs": 67440,
+      "endMs": 67760
+    },
+    {
+      "raw": "and",
+      "beat": 6,
+      "startMs": 67760,
+      "endMs": 68020
+    },
+    {
+      "raw": "a",
+      "beat": 6,
+      "startMs": 68020,
+      "endMs": 68080
+    },
+    {
+      "raw": "dummy,",
+      "beat": 6,
+      "startMs": 68080,
+      "endMs": 68630
+    },
+    {
+      "raw": "so",
+      "beat": 6,
+      "startMs": 68630,
+      "endMs": 68960
+    },
+    {
+      "raw": "no",
+      "beat": 6,
+      "startMs": 69030,
+      "endMs": 69060
+    },
+    {
+      "raw": "one",
+      "beat": 6,
+      "startMs": 69060,
+      "endMs": 69200
+    },
+    {
+      "raw": "could",
+      "beat": 6,
+      "startMs": 69200,
+      "endMs": 69600
+    },
+    {
+      "raw": "tell",
+      "beat": 6,
+      "startMs": 69600,
+      "endMs": 69920
+    },
+    {
+      "raw": "which",
+      "beat": 6,
+      "startMs": 69920,
+      "endMs": 70330
+    },
+    {
+      "raw": "arm",
+      "beat": 6,
+      "startMs": 70330,
+      "endMs": 70560
+    },
+    {
+      "raw": "they",
+      "beat": 6,
+      "startMs": 70560,
+      "endMs": 70870
+    },
+    {
+      "raw": "were",
+      "beat": 6,
+      "startMs": 70870,
+      "endMs": 71043
+    },
+    {
+      "raw": "in.",
+      "beat": 6,
+      "startMs": 71043,
+      "endMs": 71630
+    },
+    {
+      "raw": "The",
+      "beat": 7,
+      "startMs": 71630,
+      "endMs": 71840
+    },
+    {
+      "raw": "main",
+      "beat": 7,
+      "startMs": 71840,
+      "endMs": 72160
+    },
+    {
+      "raw": "goal",
+      "beat": 7,
+      "startMs": 72160,
+      "endMs": 72480
+    },
+    {
+      "raw": "was",
+      "beat": 7,
+      "startMs": 72480,
+      "endMs": 72720
+    },
+    {
+      "raw": "narrow:",
+      "beat": 7,
+      "startMs": 72720,
+      "endMs": 73610
+    },
+    {
+      "raw": "show",
+      "beat": 7,
+      "startMs": 73610,
+      "endMs": 73760
+    },
+    {
+      "raw": "that",
+      "beat": 7,
+      "startMs": 73760,
+      "endMs": 74000
+    },
+    {
+      "raw": "grip",
+      "beat": 7,
+      "startMs": 74000,
+      "endMs": 74370
+    },
+    {
+      "raw": "strength",
+      "beat": 7,
+      "startMs": 74370,
+      "endMs": 75150
+    },
+    {
+      "raw": "after",
+      "beat": 7,
+      "startMs": 75150,
+      "endMs": 75540
+    },
+    {
+      "raw": "24",
+      "beat": 7,
+      "startMs": 75540,
+      "endMs": 76190
+    },
+    {
+      "raw": "weeks",
+      "beat": 7,
+      "startMs": 76190,
+      "endMs": 76530
+    },
+    {
+      "raw": "was",
+      "beat": 7,
+      "startMs": 76530,
+      "endMs": 76800
+    },
+    {
+      "raw": "no",
+      "beat": 7,
+      "startMs": 76800,
+      "endMs": 77000
+    },
+    {
+      "raw": "worse",
+      "beat": 7,
+      "startMs": 77000,
+      "endMs": 77450
+    },
+    {
+      "raw": "than",
+      "beat": 7,
+      "startMs": 77450,
+      "endMs": 77790
+    },
+    {
+      "raw": "on",
+      "beat": 7,
+      "startMs": 77790,
+      "endMs": 77970
+    },
+    {
+      "raw": "IVIg.",
+      "beat": 7,
+      "startMs": 77970,
+      "endMs": 78420
+    },
+    {
+      "raw": "It",
+      "beat": 8,
+      "startMs": 78916,
+      "endMs": 78916
+    },
+    {
+      "raw": "cleared",
+      "beat": 8,
+      "startMs": 79050,
+      "endMs": 79450
+    },
+    {
+      "raw": "that",
+      "beat": 8,
+      "startMs": 79450,
+      "endMs": 79780
+    },
+    {
+      "raw": "bar",
+      "beat": 8,
+      "startMs": 79780,
+      "endMs": 80110
+    },
+    {
+      "raw": "easily.",
+      "beat": 8,
+      "startMs": 80110,
+      "endMs": 81110
+    },
+    {
+      "raw": "Grip",
+      "beat": 8,
+      "startMs": 81115,
+      "endMs": 81220
+    },
+    {
+      "raw": "strength",
+      "beat": 8,
+      "startMs": 81220,
+      "endMs": 81760
+    },
+    {
+      "raw": "improved",
+      "beat": 8,
+      "startMs": 81780,
+      "endMs": 82420
+    },
+    {
+      "raw": "by",
+      "beat": 8,
+      "startMs": 82420,
+      "endMs": 82580
+    },
+    {
+      "raw": "18.82",
+      "beat": 8,
+      "startMs": 82580,
+      "endMs": 83830
+    },
+    {
+      "raw": "kilopascals",
+      "beat": 8,
+      "startMs": 83830,
+      "endMs": 84810
+    },
+    {
+      "raw": "more",
+      "beat": 8,
+      "startMs": 84810,
+      "endMs": 85070
+    },
+    {
+      "raw": "than",
+      "beat": 8,
+      "startMs": 85070,
+      "endMs": 85400
+    },
+    {
+      "raw": "on",
+      "beat": 8,
+      "startMs": 85400,
+      "endMs": 85560
+    },
+    {
+      "raw": "IVIg.",
+      "beat": 8,
+      "startMs": 85560,
+      "endMs": 86120
+    },
+    {
+      "raw": "Then",
+      "beat": 9,
+      "startMs": 87000,
+      "endMs": 87000
+    },
+    {
+      "raw": "came",
+      "beat": 9,
+      "startMs": 87200,
+      "endMs": 87200
+    },
+    {
+      "raw": "the",
+      "beat": 9,
+      "startMs": 87320,
+      "endMs": 87320
+    },
+    {
+      "raw": "tests",
+      "beat": 9,
+      "startMs": 87420,
+      "endMs": 87450
+    },
+    {
+      "raw": "that",
+      "beat": 9,
+      "startMs": 87600,
+      "endMs": 87780
+    },
+    {
+      "raw": "asked",
+      "beat": 9,
+      "startMs": 87780,
+      "endMs": 88210
+    },
+    {
+      "raw": "whether",
+      "beat": 9,
+      "startMs": 88210,
+      "endMs": 88880
+    },
+    {
+      "raw": "it",
+      "beat": 9,
+      "startMs": 88880,
+      "endMs": 89080
+    },
+    {
+      "raw": "was",
+      "beat": 9,
+      "startMs": 89080,
+      "endMs": 89280
+    },
+    {
+      "raw": "better.",
+      "beat": 9,
+      "startMs": 89280,
+      "endMs": 89780
+    },
+    {
+      "raw": "It",
+      "beat": 9,
+      "startMs": 90291,
+      "endMs": 90291
+    },
+    {
+      "raw": "was",
+      "beat": 9,
+      "startMs": 90360,
+      "endMs": 90440
+    },
+    {
+      "raw": "better",
+      "beat": 9,
+      "startMs": 90440,
+      "endMs": 90890
+    },
+    {
+      "raw": "on",
+      "beat": 9,
+      "startMs": 90890,
+      "endMs": 91040
+    },
+    {
+      "raw": "grip,",
+      "beat": 9,
+      "startMs": 91040,
+      "endMs": 91520
+    },
+    {
+      "raw": "measured",
+      "beat": 9,
+      "startMs": 91520,
+      "endMs": 92160
+    },
+    {
+      "raw": "a",
+      "beat": 9,
+      "startMs": 92160,
+      "endMs": 92230
+    },
+    {
+      "raw": "second",
+      "beat": 9,
+      "startMs": 92230,
+      "endMs": 92710
+    },
+    {
+      "raw": "way.",
+      "beat": 9,
+      "startMs": 92710,
+      "endMs": 93010
+    },
+    {
+      "raw": "It",
+      "beat": 9,
+      "startMs": 93514,
+      "endMs": 93514
+    },
+    {
+      "raw": "was",
+      "beat": 9,
+      "startMs": 93580,
+      "endMs": 93630
+    },
+    {
+      "raw": "better",
+      "beat": 9,
+      "startMs": 93630,
+      "endMs": 94080
+    },
+    {
+      "raw": "by",
+      "beat": 9,
+      "startMs": 94080,
+      "endMs": 94240
+    },
+    {
+      "raw": "10.56",
+      "beat": 9,
+      "startMs": 94240,
+      "endMs": 95440
+    },
+    {
+      "raw": "points",
+      "beat": 9,
+      "startMs": 95440,
+      "endMs": 96000
+    },
+    {
+      "raw": "on",
+      "beat": 9,
+      "startMs": 96000,
+      "endMs": 96080
+    },
+    {
+      "raw": "a",
+      "beat": 9,
+      "startMs": 96080,
+      "endMs": 96240
+    },
+    {
+      "raw": "disability",
+      "beat": 9,
+      "startMs": 96240,
+      "endMs": 96880
+    },
+    {
+      "raw": "scale",
+      "beat": 9,
+      "startMs": 96880,
+      "endMs": 97230
+    },
+    {
+      "raw": "that",
+      "beat": 9,
+      "startMs": 97230,
+      "endMs": 97520
+    },
+    {
+      "raw": "patients",
+      "beat": 9,
+      "startMs": 97520,
+      "endMs": 98080
+    },
+    {
+      "raw": "fill",
+      "beat": 9,
+      "startMs": 98080,
+      "endMs": 98360
+    },
+    {
+      "raw": "in",
+      "beat": 9,
+      "startMs": 98360,
+      "endMs": 98500
+    },
+    {
+      "raw": "themselves.",
+      "beat": 9,
+      "startMs": 98500,
+      "endMs": 99530
+    },
+    {
+      "raw": "Argenx",
+      "beat": 9,
+      "startMs": 99537,
+      "endMs": 99910
+    },
+    {
+      "raw": "says",
+      "beat": 9,
+      "startMs": 99910,
+      "endMs": 100190
+    },
+    {
+      "raw": "the",
+      "beat": 9,
+      "startMs": 100190,
+      "endMs": 100410
+    },
+    {
+      "raw": "gains",
+      "beat": 9,
+      "startMs": 100410,
+      "endMs": 100750
+    },
+    {
+      "raw": "showed",
+      "beat": 9,
+      "startMs": 100750,
+      "endMs": 101170
+    },
+    {
+      "raw": "up",
+      "beat": 9,
+      "startMs": 101170,
+      "endMs": 101380
+    },
+    {
+      "raw": "within",
+      "beat": 9,
+      "startMs": 101380,
+      "endMs": 101730
+    },
+    {
+      "raw": "a",
+      "beat": 9,
+      "startMs": 101730,
+      "endMs": 101800
+    },
+    {
+      "raw": "week",
+      "beat": 9,
+      "startMs": 101800,
+      "endMs": 102300
+    },
+    {
+      "raw": "and",
+      "beat": 9,
+      "startMs": 102308,
+      "endMs": 102400
+    },
+    {
+      "raw": "held",
+      "beat": 9,
+      "startMs": 102400,
+      "endMs": 102720
+    },
+    {
+      "raw": "for",
+      "beat": 9,
+      "startMs": 102720,
+      "endMs": 102960
+    },
+    {
+      "raw": "all",
+      "beat": 9,
+      "startMs": 102960,
+      "endMs": 103200
+    },
+    {
+      "raw": "24",
+      "beat": 9,
+      "startMs": 103200,
+      "endMs": 103670
+    },
+    {
+      "raw": "weeks.",
+      "beat": 9,
+      "startMs": 103670,
+      "endMs": 104300
+    },
+    {
+      "raw": "Only",
+      "beat": 10,
+      "startMs": 104300,
+      "endMs": 104950
+    },
+    {
+      "raw": "three",
+      "beat": 10,
+      "startMs": 104960,
+      "endMs": 105020
+    },
+    {
+      "raw": "of",
+      "beat": 10,
+      "startMs": 105020,
+      "endMs": 105180
+    },
+    {
+      "raw": "the",
+      "beat": 10,
+      "startMs": 105180,
+      "endMs": 105420
+    },
+    {
+      "raw": "154",
+      "beat": 10,
+      "startMs": 105420,
+      "endMs": 106130
+    },
+    {
+      "raw": "patients",
+      "beat": 10,
+      "startMs": 106130,
+      "endMs": 106760
+    },
+    {
+      "raw": "stopped",
+      "beat": 10,
+      "startMs": 106760,
+      "endMs": 107310
+    },
+    {
+      "raw": "treatment.",
+      "beat": 10,
+      "startMs": 107310,
+      "endMs": 108250
+    },
+    {
+      "raw": "Most",
+      "beat": 10,
+      "startMs": 108800,
+      "endMs": 108820
+    },
+    {
+      "raw": "side",
+      "beat": 10,
+      "startMs": 109050,
+      "endMs": 109050
+    },
+    {
+      "raw": "effects",
+      "beat": 10,
+      "startMs": 109250,
+      "endMs": 109480
+    },
+    {
+      "raw": "were",
+      "beat": 10,
+      "startMs": 109480,
+      "endMs": 109840
+    },
+    {
+      "raw": "mild",
+      "beat": 10,
+      "startMs": 109840,
+      "endMs": 110240
+    },
+    {
+      "raw": "to",
+      "beat": 10,
+      "startMs": 110240,
+      "endMs": 110400
+    },
+    {
+      "raw": "moderate.",
+      "beat": 10,
+      "startMs": 110400,
+      "endMs": 111420
+    },
+    {
+      "raw": "Empasiprubart",
+      "beat": 11,
+      "startMs": 111471,
+      "endMs": 112340
+    },
+    {
+      "raw": "blocks",
+      "beat": 11,
+      "startMs": 112340,
+      "endMs": 112850
+    },
+    {
+      "raw": "C2,",
+      "beat": 11,
+      "startMs": 112850,
+      "endMs": 113280
+    },
+    {
+      "raw": "a",
+      "beat": 11,
+      "startMs": 113280,
+      "endMs": 113380
+    },
+    {
+      "raw": "protein",
+      "beat": 11,
+      "startMs": 113380,
+      "endMs": 113980
+    },
+    {
+      "raw": "in",
+      "beat": 11,
+      "startMs": 113988,
+      "endMs": 114150
+    },
+    {
+      "raw": "the",
+      "beat": 11,
+      "startMs": 114150,
+      "endMs": 114310
+    },
+    {
+      "raw": "complement",
+      "beat": 11,
+      "startMs": 114310,
+      "endMs": 115090
+    },
+    {
+      "raw": "system,",
+      "beat": 11,
+      "startMs": 115090,
+      "endMs": 116010
+    },
+    {
+      "raw": "the",
+      "beat": 11,
+      "startMs": 116027,
+      "endMs": 116050
+    },
+    {
+      "raw": "part",
+      "beat": 11,
+      "startMs": 116050,
+      "endMs": 116240
+    },
+    {
+      "raw": "of",
+      "beat": 11,
+      "startMs": 116240,
+      "endMs": 116300
+    },
+    {
+      "raw": "the",
+      "beat": 11,
+      "startMs": 116300,
+      "endMs": 116460
+    },
+    {
+      "raw": "immune",
+      "beat": 11,
+      "startMs": 116460,
+      "endMs": 116800
+    },
+    {
+      "raw": "response",
+      "beat": 11,
+      "startMs": 116800,
+      "endMs": 117400
+    },
+    {
+      "raw": "that",
+      "beat": 11,
+      "startMs": 117400,
+      "endMs": 117630
+    },
+    {
+      "raw": "marks",
+      "beat": 11,
+      "startMs": 117630,
+      "endMs": 117970
+    },
+    {
+      "raw": "nerves",
+      "beat": 11,
+      "startMs": 117970,
+      "endMs": 118380
+    },
+    {
+      "raw": "for",
+      "beat": 11,
+      "startMs": 118380,
+      "endMs": 118590
+    },
+    {
+      "raw": "damage.",
+      "beat": 11,
+      "startMs": 118590,
+      "endMs": 119480
+    },
+    {
+      "raw": "After",
+      "beat": 11,
+      "startMs": 119480,
+      "endMs": 119540
+    },
+    {
+      "raw": "the",
+      "beat": 11,
+      "startMs": 119540,
+      "endMs": 119740
+    },
+    {
+      "raw": "first",
+      "beat": 11,
+      "startMs": 119740,
+      "endMs": 120090
+    },
+    {
+      "raw": "doses,",
+      "beat": 11,
+      "startMs": 120090,
+      "endMs": 120550
+    },
+    {
+      "raw": "it",
+      "beat": 11,
+      "startMs": 120550,
+      "endMs": 120840
+    },
+    {
+      "raw": "is",
+      "beat": 11,
+      "startMs": 120840,
+      "endMs": 120840
+    },
+    {
+      "raw": "given",
+      "beat": 11,
+      "startMs": 120950,
+      "endMs": 121180
+    },
+    {
+      "raw": "as",
+      "beat": 11,
+      "startMs": 121180,
+      "endMs": 121320
+    },
+    {
+      "raw": "a",
+      "beat": 11,
+      "startMs": 121320,
+      "endMs": 121390
+    },
+    {
+      "raw": "short",
+      "beat": 11,
+      "startMs": 121390,
+      "endMs": 121840
+    },
+    {
+      "raw": "drip",
+      "beat": 11,
+      "startMs": 121840,
+      "endMs": 122410
+    },
+    {
+      "raw": "every",
+      "beat": 11,
+      "startMs": 122410,
+      "endMs": 122640
+    },
+    {
+      "raw": "four",
+      "beat": 11,
+      "startMs": 122640,
+      "endMs": 122970
+    },
+    {
+      "raw": "weeks.",
+      "beat": 11,
+      "startMs": 122970,
+      "endMs": 123460
+    },
+    {
+      "raw": "For",
+      "beat": 12,
+      "startMs": 124100,
+      "endMs": 124100
+    },
+    {
+      "raw": "argenx,",
+      "beat": 12,
+      "startMs": 124250,
+      "endMs": 124580
+    },
+    {
+      "raw": "the",
+      "beat": 12,
+      "startMs": 124580,
+      "endMs": 124820
+    },
+    {
+      "raw": "bigger",
+      "beat": 12,
+      "startMs": 124820,
+      "endMs": 125330
+    },
+    {
+      "raw": "story",
+      "beat": 12,
+      "startMs": 125330,
+      "endMs": 125720
+    },
+    {
+      "raw": "isn't",
+      "beat": 12,
+      "startMs": 125720,
+      "endMs": 126120
+    },
+    {
+      "raw": "MMN",
+      "beat": 12,
+      "startMs": 126120,
+      "endMs": 126360
+    },
+    {
+      "raw": "alone.",
+      "beat": 12,
+      "startMs": 126360,
+      "endMs": 127010
+    },
+    {
+      "raw": "The",
+      "beat": 12,
+      "startMs": 127700,
+      "endMs": 127700
+    },
+    {
+      "raw": "company",
+      "beat": 12,
+      "startMs": 127850,
+      "endMs": 127850
+    },
+    {
+      "raw": "has",
+      "beat": 12,
+      "startMs": 127990,
+      "endMs": 128070
+    },
+    {
+      "raw": "one",
+      "beat": 12,
+      "startMs": 128140,
+      "endMs": 128310
+    },
+    {
+      "raw": "approved",
+      "beat": 12,
+      "startMs": 128330,
+      "endMs": 129120
+    },
+    {
+      "raw": "medicine,",
+      "beat": 12,
+      "startMs": 129120,
+      "endMs": 129702
+    },
+    {
+      "raw": "Vyvgart.",
+      "beat": 12,
+      "startMs": 129702,
+      "endMs": 131080
+    },
+    {
+      "raw": "Argenx",
+      "beat": 12,
+      "startMs": 131193,
+      "endMs": 131490
+    },
+    {
+      "raw": "says",
+      "beat": 12,
+      "startMs": 131490,
+      "endMs": 131820
+    },
+    {
+      "raw": "this",
+      "beat": 12,
+      "startMs": 131820,
+      "endMs": 132150
+    },
+    {
+      "raw": "result",
+      "beat": 12,
+      "startMs": 132150,
+      "endMs": 132650
+    },
+    {
+      "raw": "opens",
+      "beat": 12,
+      "startMs": 132650,
+      "endMs": 133100
+    },
+    {
+      "raw": "the",
+      "beat": 12,
+      "startMs": 133100,
+      "endMs": 133330
+    },
+    {
+      "raw": "door",
+      "beat": 12,
+      "startMs": 133330,
+      "endMs": 133650
+    },
+    {
+      "raw": "to",
+      "beat": 12,
+      "startMs": 133650,
+      "endMs": 133810
+    },
+    {
+      "raw": "a",
+      "beat": 12,
+      "startMs": 133810,
+      "endMs": 133890
+    },
+    {
+      "raw": "second.",
+      "beat": 12,
+      "startMs": 133890,
+      "endMs": 134780
+    },
+    {
+      "raw": "And",
+      "beat": 13,
+      "startMs": 134780,
+      "endMs": 134840
+    },
+    {
+      "raw": "the",
+      "beat": 13,
+      "startMs": 134840,
+      "endMs": 135040
+    },
+    {
+      "raw": "same",
+      "beat": 13,
+      "startMs": 135040,
+      "endMs": 135310
+    },
+    {
+      "raw": "drug",
+      "beat": 13,
+      "startMs": 135310,
+      "endMs": 135600
+    },
+    {
+      "raw": "is",
+      "beat": 13,
+      "startMs": 135600,
+      "endMs": 135760
+    },
+    {
+      "raw": "already",
+      "beat": 13,
+      "startMs": 135760,
+      "endMs": 136240
+    },
+    {
+      "raw": "in",
+      "beat": 13,
+      "startMs": 136240,
+      "endMs": 136410
+    },
+    {
+      "raw": "trials",
+      "beat": 13,
+      "startMs": 136410,
+      "endMs": 136930
+    },
+    {
+      "raw": "for",
+      "beat": 13,
+      "startMs": 136930,
+      "endMs": 137210
+    },
+    {
+      "raw": "two",
+      "beat": 13,
+      "startMs": 137210,
+      "endMs": 137450
+    },
+    {
+      "raw": "more",
+      "beat": 13,
+      "startMs": 137450,
+      "endMs": 137800
+    },
+    {
+      "raw": "nerve",
+      "beat": 13,
+      "startMs": 137800,
+      "endMs": 138220
+    },
+    {
+      "raw": "diseases,",
+      "beat": 13,
+      "startMs": 138220,
+      "endMs": 139090
+    },
+    {
+      "raw": "CIDP",
+      "beat": 13,
+      "startMs": 139090,
+      "endMs": 139410
+    },
+    {
+      "raw": "and",
+      "beat": 13,
+      "startMs": 139410,
+      "endMs": 139680
+    },
+    {
+      "raw": "Guillain-Barré",
+      "beat": 13,
+      "startMs": 139680,
+      "endMs": 140870
+    },
+    {
+      "raw": "syndrome,",
+      "beat": 13,
+      "startMs": 140870,
+      "endMs": 142000
+    },
+    {
+      "raw": "and",
+      "beat": 13,
+      "startMs": 142002,
+      "endMs": 142110
+    },
+    {
+      "raw": "in",
+      "beat": 13,
+      "startMs": 142110,
+      "endMs": 142290
+    },
+    {
+      "raw": "myasthenia",
+      "beat": 13,
+      "startMs": 142290,
+      "endMs": 143200
+    },
+    {
+      "raw": "gravis",
+      "beat": 13,
+      "startMs": 143200,
+      "endMs": 143760
+    },
+    {
+      "raw": "alongside",
+      "beat": 13,
+      "startMs": 143760,
+      "endMs": 144340
+    },
+    {
+      "raw": "Vyvgart's",
+      "beat": 13,
+      "startMs": 144340,
+      "endMs": 145120
+    },
+    {
+      "raw": "active",
+      "beat": 13,
+      "startMs": 145120,
+      "endMs": 145440
+    },
+    {
+      "raw": "ingredient.",
+      "beat": 13,
+      "startMs": 145440,
+      "endMs": 146340
+    },
+    {
+      "raw": "A",
+      "beat": 13,
+      "startMs": 146461,
+      "endMs": 146461
+    },
+    {
+      "raw": "drug",
+      "beat": 13,
+      "startMs": 146530,
+      "endMs": 146600
+    },
+    {
+      "raw": "that",
+      "beat": 13,
+      "startMs": 146600,
+      "endMs": 146860
+    },
+    {
+      "raw": "beats",
+      "beat": 13,
+      "startMs": 146860,
+      "endMs": 147180
+    },
+    {
+      "raw": "the",
+      "beat": 13,
+      "startMs": 147180,
+      "endMs": 147370
+    },
+    {
+      "raw": "standard",
+      "beat": 13,
+      "startMs": 147370,
+      "endMs": 147890
+    },
+    {
+      "raw": "of",
+      "beat": 13,
+      "startMs": 147890,
+      "endMs": 148140
+    },
+    {
+      "raw": "care",
+      "beat": 13,
+      "startMs": 148140,
+      "endMs": 148320
+    },
+    {
+      "raw": "in",
+      "beat": 13,
+      "startMs": 148320,
+      "endMs": 148480
+    },
+    {
+      "raw": "one",
+      "beat": 13,
+      "startMs": 148480,
+      "endMs": 148720
+    },
+    {
+      "raw": "nerve",
+      "beat": 13,
+      "startMs": 148720,
+      "endMs": 148960
+    },
+    {
+      "raw": "disease",
+      "beat": 13,
+      "startMs": 148960,
+      "endMs": 149500
+    },
+    {
+      "raw": "earns",
+      "beat": 13,
+      "startMs": 149500,
+      "endMs": 149880
+    },
+    {
+      "raw": "a",
+      "beat": 13,
+      "startMs": 149880,
+      "endMs": 149950
+    },
+    {
+      "raw": "closer",
+      "beat": 13,
+      "startMs": 149950,
+      "endMs": 150410
+    },
+    {
+      "raw": "look",
+      "beat": 13,
+      "startMs": 150410,
+      "endMs": 150720
+    },
+    {
+      "raw": "in",
+      "beat": 13,
+      "startMs": 150720,
+      "endMs": 150870
+    },
+    {
+      "raw": "the",
+      "beat": 13,
+      "startMs": 150870,
+      "endMs": 151090
+    },
+    {
+      "raw": "others.",
+      "beat": 13,
+      "startMs": 151090,
+      "endMs": 151940
+    },
+    {
+      "raw": "Two",
+      "beat": 14,
+      "startMs": 151942,
+      "endMs": 152020
+    },
+    {
+      "raw": "things",
+      "beat": 14,
+      "startMs": 152020,
+      "endMs": 152480
+    },
+    {
+      "raw": "argenx",
+      "beat": 14,
+      "startMs": 152480,
+      "endMs": 153010
+    },
+    {
+      "raw": "hasn't",
+      "beat": 14,
+      "startMs": 153010,
+      "endMs": 153460
+    },
+    {
+      "raw": "shared.",
+      "beat": 14,
+      "startMs": 153460,
+      "endMs": 154380
+    },
+    {
+      "raw": "The",
+      "beat": 14,
+      "startMs": 154386,
+      "endMs": 154440
+    },
+    {
+      "raw": "full",
+      "beat": 14,
+      "startMs": 154440,
+      "endMs": 154720
+    },
+    {
+      "raw": "data,",
+      "beat": 14,
+      "startMs": 154720,
+      "endMs": 155200
+    },
+    {
+      "raw": "which",
+      "beat": 14,
+      "startMs": 155375,
+      "endMs": 155560
+    },
+    {
+      "raw": "it",
+      "beat": 14,
+      "startMs": 155560,
+      "endMs": 155700
+    },
+    {
+      "raw": "says",
+      "beat": 14,
+      "startMs": 155700,
+      "endMs": 155990
+    },
+    {
+      "raw": "will",
+      "beat": 14,
+      "startMs": 155990,
+      "endMs": 156280
+    },
+    {
+      "raw": "come",
+      "beat": 14,
+      "startMs": 156280,
+      "endMs": 156570
+    },
+    {
+      "raw": "at",
+      "beat": 14,
+      "startMs": 156570,
+      "endMs": 156720
+    },
+    {
+      "raw": "a",
+      "beat": 14,
+      "startMs": 156720,
+      "endMs": 156780
+    },
+    {
+      "raw": "medical",
+      "beat": 14,
+      "startMs": 156780,
+      "endMs": 157580
+    },
+    {
+      "raw": "meeting.",
+      "beat": 14,
+      "startMs": 157580,
+      "endMs": 157920
+    },
+    {
+      "raw": "And",
+      "beat": 14,
+      "startMs": 157920,
+      "endMs": 158200
+    },
+    {
+      "raw": "a",
+      "beat": 14,
+      "startMs": 158200,
+      "endMs": 158200
+    },
+    {
+      "raw": "filing",
+      "beat": 14,
+      "startMs": 158300,
+      "endMs": 158630
+    },
+    {
+      "raw": "date.",
+      "beat": 14,
+      "startMs": 158630,
+      "endMs": 159380
+    },
+    {
+      "raw": "For",
+      "beat": 14,
+      "startMs": 159380,
+      "endMs": 159410
+    },
+    {
+      "raw": "now,",
+      "beat": 14,
+      "startMs": 159600,
+      "endMs": 159760
+    },
+    {
+      "raw": "the",
+      "beat": 14,
+      "startMs": 159760,
+      "endMs": 159990
+    },
+    {
+      "raw": "company",
+      "beat": 14,
+      "startMs": 159990,
+      "endMs": 160430
+    },
+    {
+      "raw": "says",
+      "beat": 14,
+      "startMs": 160430,
+      "endMs": 160790
+    },
+    {
+      "raw": "only",
+      "beat": 14,
+      "startMs": 160790,
+      "endMs": 161040
+    },
+    {
+      "raw": "that",
+      "beat": 14,
+      "startMs": 161040,
+      "endMs": 161200
+    },
+    {
+      "raw": "it",
+      "beat": 14,
+      "startMs": 161200,
+      "endMs": 161380
+    },
+    {
+      "raw": "will",
+      "beat": 14,
+      "startMs": 161380,
+      "endMs": 161620
+    },
+    {
+      "raw": "engage",
+      "beat": 14,
+      "startMs": 161620,
+      "endMs": 162040
+    },
+    {
+      "raw": "with",
+      "beat": 14,
+      "startMs": 162040,
+      "endMs": 162320
+    },
+    {
+      "raw": "regulators.",
+      "beat": 14,
+      "startMs": 162320,
+      "endMs": 163360
+    },
+    {
+      "raw": "When",
+      "beat": 15,
+      "startMs": 163360,
+      "endMs": 163510
+    },
+    {
+      "raw": "that",
+      "beat": 15,
+      "startMs": 163510,
+      "endMs": 163790
+    },
+    {
+      "raw": "date",
+      "beat": 15,
+      "startMs": 163790,
+      "endMs": 164070
+    },
+    {
+      "raw": "arrives,",
+      "beat": 15,
+      "startMs": 164070,
+      "endMs": 164700
+    },
+    {
+      "raw": "this",
+      "beat": 15,
+      "startMs": 164700,
+      "endMs": 165030
+    },
+    {
+      "raw": "stops",
+      "beat": 15,
+      "startMs": 165030,
+      "endMs": 165360
+    },
+    {
+      "raw": "being",
+      "beat": 15,
+      "startMs": 165360,
+      "endMs": 165680
+    },
+    {
+      "raw": "a",
+      "beat": 15,
+      "startMs": 165680,
+      "endMs": 165780
+    },
+    {
+      "raw": "trial",
+      "beat": 15,
+      "startMs": 165780,
+      "endMs": 166100
+    },
+    {
+      "raw": "result",
+      "beat": 15,
+      "startMs": 166100,
+      "endMs": 166670
+    },
+    {
+      "raw": "and",
+      "beat": 15,
+      "startMs": 166675,
+      "endMs": 166720
+    },
+    {
+      "raw": "starts",
+      "beat": 15,
+      "startMs": 166720,
+      "endMs": 167160
+    },
+    {
+      "raw": "becoming",
+      "beat": 15,
+      "startMs": 167160,
+      "endMs": 167770
+    },
+    {
+      "raw": "a",
+      "beat": 15,
+      "startMs": 167770,
+      "endMs": 167840
+    },
+    {
+      "raw": "second",
+      "beat": 15,
+      "startMs": 167840,
+      "endMs": 168320
+    },
+    {
+      "raw": "product.",
+      "beat": 15,
+      "startMs": 168320,
+      "endMs": 168810
+    },
+    {
+      "raw": "We",
+      "beat": 16,
+      "startMs": 169323,
+      "endMs": 169323
+    },
+    {
+      "raw": "write",
+      "beat": 16,
+      "startMs": 169450,
+      "endMs": 169550
+    },
+    {
+      "raw": "up",
+      "beat": 16,
+      "startMs": 169550,
+      "endMs": 169700
+    },
+    {
+      "raw": "one",
+      "beat": 16,
+      "startMs": 169700,
+      "endMs": 169920
+    },
+    {
+      "raw": "story",
+      "beat": 16,
+      "startMs": 169920,
+      "endMs": 170290
+    },
+    {
+      "raw": "like",
+      "beat": 16,
+      "startMs": 170290,
+      "endMs": 170590
+    },
+    {
+      "raw": "this",
+      "beat": 16,
+      "startMs": 170590,
+      "endMs": 171030
+    },
+    {
+      "raw": "every",
+      "beat": 16,
+      "startMs": 171030,
+      "endMs": 171280
+    },
+    {
+      "raw": "Sunday,",
+      "beat": 16,
+      "startMs": 171280,
+      "endMs": 172160
+    },
+    {
+      "raw": "free,",
+      "beat": 16,
+      "startMs": 172160,
+      "endMs": 172560
+    },
+    {
+      "raw": "at",
+      "beat": 16,
+      "startMs": 172738,
+      "endMs": 172738
+    },
+    {
+      "raw": "thecatalystbrief.com.",
+      "beat": 16,
+      "startMs": 172850,
+      "endMs": 174900
+    },
+    {
+      "raw": "Signal",
+      "beat": 16,
+      "startMs": 174900,
+      "endMs": 175380
+    },
+    {
+      "raw": "over",
+      "beat": 16,
+      "startMs": 175380,
+      "endMs": 175670
+    },
+    {
+      "raw": "noise.",
+      "beat": 16,
+      "startMs": 175670,
+      "endMs": 176240
+    }
+  ],
+  "captions": [
+    {
+      "text": "The trial asked a modest question.",
+      "startMs": 80,
+      "endMs": 2600
+    },
+    {
+      "text": "Is argenx's new drug as good as the treatment",
+      "startMs": 2600,
+      "endMs": 5390
+    },
+    {
+      "text": "patients already get?",
+      "startMs": 5390,
+      "endMs": 7200
+    },
+    {
+      "text": "The answer came back on December 2nd.",
+      "startMs": 7200,
+      "endMs": 9604
+    },
+    {
+      "text": "It wasn't just as good.",
+      "startMs": 9604,
+      "endMs": 11414
+    },
+    {
+      "text": "On every key measure, it was better.",
+      "startMs": 11414,
+      "endMs": 14432
+    },
+    {
+      "text": "The disease is multifocal motor neuropathy, or MMN.",
+      "startMs": 14432,
+      "endMs": 18160
+    },
+    {
+      "text": "The immune system attacks the nerves that",
+      "startMs": 18160,
+      "endMs": 21080
+    },
+    {
+      "text": "move the muscles, and strength slowly fades.",
+      "startMs": 21080,
+      "endMs": 24120
+    },
+    {
+      "text": "That is why this trial measured grip.",
+      "startMs": 24120,
+      "endMs": 26766
+    },
+    {
+      "text": "It is rare.",
+      "startMs": 26766,
+      "endMs": 27280
+    },
+    {
+      "text": "Argenx estimates one or two diagnosed people",
+      "startMs": 27280,
+      "endMs": 30640
+    },
+    {
+      "text": "in every hundred thousand.",
+      "startMs": 30640,
+      "endMs": 33011
+    },
+    {
+      "text": "Worldwide, MMN has one approved treatment:",
+      "startMs": 33011,
+      "endMs": 37000
+    },
+    {
+      "text": "IVIg, an antibody infusion made from donated",
+      "startMs": 37000,
+      "endMs": 39920
+    },
+    {
+      "text": "blood plasma.",
+      "startMs": 39920,
+      "endMs": 41309
+    },
+    {
+      "text": "It helps many patients.",
+      "startMs": 41309,
+      "endMs": 43148
+    },
+    {
+      "text": "But some keep getting worse anyway, and argenx",
+      "startMs": 43148,
+      "endMs": 46080
+    },
+    {
+      "text": "points to strength that dips between doses.",
+      "startMs": 46080,
+      "endMs": 49176
+    },
+    {
+      "text": "One of the trial's investigators said this",
+      "startMs": 49176,
+      "endMs": 51360
+    },
+    {
+      "text": "community has not seen a new treatment in",
+      "startMs": 51360,
+      "endMs": 53850
+    },
+    {
+      "text": "more than two decades.",
+      "startMs": 53850,
+      "endMs": 55696
+    },
+    {
+      "text": "The trial is called EMPASSION.",
+      "startMs": 55696,
+      "endMs": 58050
+    },
+    {
+      "text": "It enrolled 154 adults.",
+      "startMs": 58050,
+      "endMs": 60839
+    },
+    {
+      "text": "Two in three got empasiprubart, the rest got IVIg.",
+      "startMs": 60839,
+      "endMs": 64690
+    },
+    {
+      "text": "Every patient received both an active drug",
+      "startMs": 64690,
+      "endMs": 67760
+    },
+    {
+      "text": "and a dummy, so no one could tell which arm",
+      "startMs": 67760,
+      "endMs": 70560
+    },
+    {
+      "text": "they were in.",
+      "startMs": 70560,
+      "endMs": 71630
+    },
+    {
+      "text": "The main goal was narrow: show that grip strength",
+      "startMs": 71630,
+      "endMs": 75150
+    },
+    {
+      "text": "after 24 weeks was no worse than on IVIg.",
+      "startMs": 75150,
+      "endMs": 78916
+    },
+    {
+      "text": "It cleared that bar easily.",
+      "startMs": 78916,
+      "endMs": 81115
+    },
+    {
+      "text": "Grip strength improved by 18.82 kilopascals",
+      "startMs": 81115,
+      "endMs": 84810
+    },
+    {
+      "text": "more than on IVIg.",
+      "startMs": 84810,
+      "endMs": 87000
+    },
+    {
+      "text": "Then came the tests that asked whether it was better.",
+      "startMs": 87000,
+      "endMs": 90291
+    },
+    {
+      "text": "It was better on grip, measured a second way.",
+      "startMs": 90291,
+      "endMs": 93514
+    },
+    {
+      "text": "It was better by 10.56 points on a disability",
+      "startMs": 93514,
+      "endMs": 96880
+    },
+    {
+      "text": "scale that patients fill in themselves.",
+      "startMs": 96880,
+      "endMs": 99537
+    },
+    {
+      "text": "Argenx says the gains showed up within a week",
+      "startMs": 99537,
+      "endMs": 102308
+    },
+    {
+      "text": "and held for all 24 weeks.",
+      "startMs": 102308,
+      "endMs": 104300
+    },
+    {
+      "text": "Only three of the 154 patients stopped treatment.",
+      "startMs": 104300,
+      "endMs": 108800
+    },
+    {
+      "text": "Most side effects were mild to moderate.",
+      "startMs": 108800,
+      "endMs": 111471
+    },
+    {
+      "text": "Empasiprubart blocks C2, a protein in the",
+      "startMs": 111471,
+      "endMs": 114310
+    },
+    {
+      "text": "complement system, the part of the immune",
+      "startMs": 114310,
+      "endMs": 116800
+    },
+    {
+      "text": "response that marks nerves for damage.",
+      "startMs": 116800,
+      "endMs": 119480
+    },
+    {
+      "text": "After the first doses, it is given as a short",
+      "startMs": 119480,
+      "endMs": 121840
+    },
+    {
+      "text": "drip every four weeks.",
+      "startMs": 121840,
+      "endMs": 124100
+    },
+    {
+      "text": "For argenx, the bigger story isn't MMN alone.",
+      "startMs": 124100,
+      "endMs": 127700
+    },
+    {
+      "text": "The company has one approved medicine, Vyvgart.",
+      "startMs": 127700,
+      "endMs": 131193
+    },
+    {
+      "text": "Argenx says this result opens the door to a second.",
+      "startMs": 131193,
+      "endMs": 134780
+    },
+    {
+      "text": "And the same drug is already in trials for",
+      "startMs": 134780,
+      "endMs": 137210
+    },
+    {
+      "text": "two more nerve diseases, CIDP and Guillain-Barré",
+      "startMs": 137210,
+      "endMs": 140870
+    },
+    {
+      "text": "syndrome, and in myasthenia gravis alongside",
+      "startMs": 140870,
+      "endMs": 144340
+    },
+    {
+      "text": "Vyvgart's active ingredient.",
+      "startMs": 144340,
+      "endMs": 146461
+    },
+    {
+      "text": "A drug that beats the standard of care in",
+      "startMs": 146461,
+      "endMs": 148480
+    },
+    {
+      "text": "one nerve disease earns a closer look in the others.",
+      "startMs": 148480,
+      "endMs": 151942
+    },
+    {
+      "text": "Two things argenx hasn't shared.",
+      "startMs": 151942,
+      "endMs": 154386
+    },
+    {
+      "text": "The full data, which it says will come at",
+      "startMs": 154386,
+      "endMs": 156720
+    },
+    {
+      "text": "a medical meeting.",
+      "startMs": 156720,
+      "endMs": 157920
+    },
+    {
+      "text": "And a filing date.",
+      "startMs": 157920,
+      "endMs": 159380
+    },
+    {
+      "text": "For now, the company says only that it will",
+      "startMs": 159380,
+      "endMs": 161620
+    },
+    {
+      "text": "engage with regulators.",
+      "startMs": 161620,
+      "endMs": 163360
+    },
+    {
+      "text": "When that date arrives, this stops being a",
+      "startMs": 163360,
+      "endMs": 165780
+    },
+    {
+      "text": "trial result and starts becoming a second product.",
+      "startMs": 165780,
+      "endMs": 169323
+    },
+    {
+      "text": "We write up one story like this every Sunday,",
+      "startMs": 169323,
+      "endMs": 172160
+    },
+    {
+      "text": "free, at thecatalystbrief.com.",
+      "startMs": 172160,
+      "endMs": 174900
+    },
+    {
+      "text": "Signal over noise.",
+      "startMs": 174900,
+      "endMs": 176640
+    }
+  ]
+}

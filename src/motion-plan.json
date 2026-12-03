@@ -1,0 +1,207 @@
+{
+  "composition": "ArgenxMMN",
+  "chunk": 7,
+  "kit": [
+    "src/kit/ax7.tsx"
+  ],
+  "scenes": [
+    {
+      "n": 23,
+      "title": "lanes to three more diseases",
+      "peakFrame": 4374,
+      "world": "paper",
+      "hero": "the drug's vial with three lanes to three disease cards",
+      "supports": [
+        "already in trials",
+        "with Vyvgart's ingredient (printed on card 3)"
+      ],
+      "move": "NEW: lanes-branch-to-cards",
+      "note": "the vial (empasiprubart) lands; 'already in trials' prints on 'trials'; a lane draws from the vial to a card landing on each disease's name: CIDP, Guillain-Barré syndrome, myasthenia gravis; on 'alongside' a red second line prints on the third card; camera tracks down the cards",
+      "camera": [
+        {
+          "cue": "CIDP",
+          "after": 134700
+        },
+        {
+          "cue": "alongside",
+          "after": 134700
+        }
+      ],
+      "movers": [
+        {
+          "what": "vial lands",
+          "cue": "And the same",
+          "after": 134700,
+          "durMs": 600
+        },
+        {
+          "what": "label",
+          "cue": "trials",
+          "after": 134700,
+          "durMs": 130
+        },
+        {
+          "what": "lane + card 1",
+          "cue": "CIDP",
+          "after": 134700,
+          "durMs": 400
+        },
+        {
+          "what": "lane + card 2",
+          "cue": "Guillain-Barré",
+          "after": 134700,
+          "durMs": 400
+        },
+        {
+          "what": "lane + card 3",
+          "cue": "myasthenia",
+          "after": 134700,
+          "durMs": 400
+        },
+        {
+          "what": "card 3 second line",
+          "cue": "alongside",
+          "after": 134700,
+          "durMs": 130
+        }
+      ]
+    },
+    {
+      "n": 24,
+      "title": "a closer look at the others",
+      "peakFrame": 4545,
+      "world": "red",
+      "hero": "four disease discs on an arc: MMN ticked, three dimmed",
+      "supports": [
+        "better than IVIg on key secondaries"
+      ],
+      "move": "NEW: discs-roll-forward",
+      "note": "our view; four round disease discs drop on a wide arc; on 'beats' a tick badge springs onto MMN and 'better than IVIg on key secondaries' prints under it; on 'closer look' the three dimmed discs roll forward out of the arc one by one (one full turn each) and land lit",
+      "camera": [
+        {
+          "cue": "closer look",
+          "after": 146400
+        }
+      ],
+      "movers": [
+        {
+          "what": "discs drop",
+          "cue": "A drug that",
+          "after": 146400,
+          "durMs": 600
+        },
+        {
+          "what": "tick + label",
+          "cue": "beats",
+          "after": 146400,
+          "durMs": 300
+        },
+        {
+          "what": "CIDP disc rolls",
+          "cue": "closer look",
+          "after": 146400,
+          "durMs": 450
+        },
+        {
+          "what": "GBS disc rolls",
+          "cue": "closer look",
+          "after": 146400,
+          "offsetMs": 300,
+          "durMs": 450
+        },
+        {
+          "what": "gMG disc rolls",
+          "cue": "closer look",
+          "after": 146400,
+          "offsetMs": 600,
+          "durMs": 450
+        }
+      ],
+      "big": true
+    },
+    {
+      "n": 25,
+      "title": "two sealed envelopes",
+      "peakFrame": 4890,
+      "world": "ink",
+      "hero": "two sealed envelopes",
+      "supports": [
+        "full data · at a medical meeting",
+        "filing date · argenx: will engage with regulators"
+      ],
+      "move": "fall-and-squash",
+      "note": "section opener; two sealed envelopes (red seals intact) drop and squash on 'Two things'; 'full data' prints on envelope 1 on 'full data,', its sub-line on 'medical'; 'filing date' prints on envelope 2 on 'filing', its sub-line on 'engage'; seals stay shut",
+      "camera": [
+        {
+          "cue": "filing",
+          "after": 151900
+        }
+      ],
+      "movers": [
+        {
+          "what": "envelopes drop",
+          "cue": "Two things",
+          "after": 151900,
+          "durMs": 600
+        },
+        {
+          "what": "title 1",
+          "cue": "full data,",
+          "after": 151900,
+          "durMs": 130
+        },
+        {
+          "what": "sub 1",
+          "cue": "medical",
+          "after": 151900,
+          "durMs": 130
+        },
+        {
+          "what": "title 2",
+          "cue": "filing",
+          "after": 151900,
+          "durMs": 130
+        },
+        {
+          "what": "sub 2",
+          "cue": "engage",
+          "after": 151900,
+          "durMs": 130
+        }
+      ]
+    },
+    {
+      "n": 26,
+      "title": "not on the shelf yet",
+      "peakFrame": 5064,
+      "world": "red",
+      "hero": "the shelf (lip 'argenx: approved medicines', Vyvgart, open box-sized second slot) and the drug's box on an 'in trials' stand beside it",
+      "supports": [
+        "filing date: not set plate on the slot"
+      ],
+      "move": "NEW: plate-stamps-onto-slot",
+      "note": "callback to the S21-S22 shelf with its lip text; the second slot is an open recess the size of the Vyvgart box; the empasiprubart box waits on an ink 'in trials' stand; on 'stops' a 'filing date: not set' plate stamps onto the recess face from the camera side and squashes flat; on 'starts becoming' the recess edges glow; camera squares up",
+      "camera": [
+        {
+          "cue": "stops",
+          "after": 163300
+        }
+      ],
+      "movers": [
+        {
+          "what": "plate stamps in",
+          "cue": "stops",
+          "after": 163300,
+          "offsetMs": -280,
+          "durMs": 420
+        },
+        {
+          "what": "slot glows",
+          "cue": "starts becoming",
+          "after": 163300,
+          "durMs": 500
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,604 @@
+[
+ {
+  "label": "S1 Question",
+  "phrase": "question.",
+  "after": 0,
+  "expect": 1270,
+  "blockFrom": 0
+ },
+ {
+  "label": "S1 Question",
+  "phrase": "drug",
+  "after": 0,
+  "expect": 3650,
+  "blockFrom": 0
+ },
+ {
+  "label": "S1 Question",
+  "phrase": "good",
+  "after": 0,
+  "expect": 4490,
+  "blockFrom": 0
+ },
+ {
+  "label": "S1 Question",
+  "phrase": "treatment",
+  "after": 0,
+  "expect": 4880,
+  "blockFrom": 0
+ },
+ {
+  "label": "S2 Better",
+  "phrase": "came",
+  "after": 7200,
+  "expect": 7780,
+  "blockFrom": 7200
+ },
+ {
+  "label": "S2 Better",
+  "phrase": "wasn't",
+  "after": 7200,
+  "expect": 9720,
+  "blockFrom": 7200
+ },
+ {
+  "label": "S2 Better",
+  "phrase": "just",
+  "after": 7200,
+  "expect": 10210,
+  "blockFrom": 7200
+ },
+ {
+  "label": "S2 Better",
+  "phrase": "good.",
+  "after": 7200,
+  "expect": 10740,
+  "blockFrom": 7200
+ },
+ {
+  "label": "S2 Better",
+  "phrase": "On every",
+  "after": 7200,
+  "expect": 11414,
+  "blockFrom": 7200
+ },
+ {
+  "label": "S2 Better",
+  "phrase": "measure,",
+  "after": 7200,
+  "expect": 12320,
+  "blockFrom": 7200
+ },
+ {
+  "label": "S2 Better",
+  "phrase": "better.",
+  "after": 7200,
+  "expect": 13470,
+  "blockFrom": 7200
+ },
+ {
+  "label": "S3 NerveGrows",
+  "phrase": "disease",
+  "after": 14432,
+  "expect": 14620,
+  "blockFrom": 14432
+ },
+ {
+  "label": "S3 NerveGrows",
+  "phrase": "multifocal",
+  "after": 14432,
+  "expect": 15290,
+  "blockFrom": 14432
+ },
+ {
+  "label": "S3 NerveGrows",
+  "phrase": "motor",
+  "after": 14432,
+  "expect": 16040,
+  "blockFrom": 14432
+ },
+ {
+  "label": "S3 NerveGrows",
+  "phrase": "neuropathy,",
+  "after": 14432,
+  "expect": 16410,
+  "blockFrom": 14432
+ },
+ {
+  "label": "S4 Attack",
+  "phrase": "immune",
+  "after": 18160,
+  "expect": 18880,
+  "blockFrom": 18160
+ },
+ {
+  "label": "S4 Attack",
+  "phrase": "attacks",
+  "after": 18160,
+  "expect": 19760,
+  "blockFrom": 18160
+ },
+ {
+  "label": "S4 Attack",
+  "phrase": "nerves",
+  "after": 18160,
+  "expect": 20370,
+  "blockFrom": 18160
+ },
+ {
+  "label": "S4 Attack",
+  "phrase": "strength",
+  "after": 18160,
+  "expect": 22280,
+  "blockFrom": 18160
+ },
+ {
+  "label": "S4 Attack",
+  "phrase": "fades.",
+  "after": 18160,
+  "expect": 23280,
+  "blockFrom": 18160
+ },
+ {
+  "label": "S5 GripGauge",
+  "phrase": "why",
+  "after": 24120,
+  "expect": 24260,
+  "blockFrom": 24120
+ },
+ {
+  "label": "S5 GripGauge",
+  "phrase": "measured",
+  "after": 24120,
+  "expect": 25100,
+  "blockFrom": 24120
+ },
+ {
+  "label": "S6 Hundred",
+  "phrase": "rare.",
+  "after": 26766,
+  "expect": 27050,
+  "blockFrom": 26766
+ },
+ {
+  "label": "S6 Hundred",
+  "phrase": "one or two",
+  "after": 26766,
+  "expect": 28650,
+  "blockFrom": 26766
+ },
+ {
+  "label": "S6 Hundred",
+  "phrase": "diagnosed",
+  "after": 26766,
+  "expect": 29340,
+  "blockFrom": 26766
+ },
+ {
+  "label": "S6 Hundred",
+  "phrase": "hundred thousand.",
+  "after": 26766,
+  "expect": 31240,
+  "blockFrom": 26766
+ },
+ {
+  "label": "S7 OnePole",
+  "phrase": "Worldwide,",
+  "after": 33011,
+  "expect": 33011,
+  "blockFrom": 33011
+ },
+ {
+  "label": "S7 OnePole",
+  "phrase": "one approved",
+  "after": 33011,
+  "expect": 34670,
+  "blockFrom": 33011
+ },
+ {
+  "label": "S7 OnePole",
+  "phrase": "treatment:",
+  "after": 33011,
+  "expect": 35840,
+  "blockFrom": 33011
+ },
+ {
+  "label": "S7 OnePole",
+  "phrase": "IVIg,",
+  "after": 33011,
+  "expect": 37000,
+  "blockFrom": 33011
+ },
+ {
+  "label": "S7 OnePole",
+  "phrase": "infusion",
+  "after": 33011,
+  "expect": 38350,
+  "blockFrom": 33011
+ },
+ {
+  "label": "S8 Dips",
+  "phrase": "helps",
+  "after": 41309,
+  "expect": 41450,
+  "blockFrom": 41309
+ },
+ {
+  "label": "S8 Dips",
+  "phrase": "worse",
+  "after": 41309,
+  "expect": 44120,
+  "blockFrom": 41309
+ },
+ {
+  "label": "S8 Dips",
+  "phrase": "dips",
+  "after": 41309,
+  "expect": 47340,
+  "blockFrom": 41309
+ },
+ {
+  "label": "S9 Decades",
+  "phrase": "said",
+  "after": 49176,
+  "expect": 50740,
+  "blockFrom": 49176
+ },
+ {
+  "label": "S9 Decades",
+  "phrase": "community",
+  "after": 49176,
+  "expect": 51360,
+  "blockFrom": 49176
+ },
+ {
+  "label": "S9 Decades",
+  "phrase": "more than",
+  "after": 49176,
+  "expect": 53850,
+  "blockFrom": 49176
+ },
+ {
+  "label": "S9 Decades",
+  "phrase": "two decades.",
+  "after": 49176,
+  "expect": 54500,
+  "blockFrom": 49176
+ },
+ {
+  "label": "S10 Enrolled",
+  "phrase": "called",
+  "after": 55696,
+  "expect": 56320,
+  "blockFrom": 55696
+ },
+ {
+  "label": "S10 Enrolled",
+  "phrase": "enrolled",
+  "after": 55696,
+  "expect": 58080,
+  "blockFrom": 55696
+ },
+ {
+  "label": "S10 Enrolled",
+  "phrase": "154",
+  "after": 55696,
+  "expect": 58470,
+  "blockFrom": 55696
+ },
+ {
+  "label": "S11 TwoInThree",
+  "phrase": "Two in three",
+  "after": 60839,
+  "expect": 60839,
+  "blockFrom": 60839
+ },
+ {
+  "label": "S11 TwoInThree",
+  "phrase": "empasiprubart,",
+  "after": 60839,
+  "expect": 61720,
+  "blockFrom": 60839
+ },
+ {
+  "label": "S11 TwoInThree",
+  "phrase": "the rest",
+  "after": 60839,
+  "expect": 63342,
+  "blockFrom": 60839
+ },
+ {
+  "label": "S12 Masked",
+  "phrase": "Every patient",
+  "after": 64690,
+  "expect": 64690,
+  "blockFrom": 64690
+ },
+ {
+  "label": "S12 Masked",
+  "phrase": "both",
+  "after": 64690,
+  "expect": 66640,
+  "blockFrom": 64690
+ },
+ {
+  "label": "S12 Masked",
+  "phrase": "active drug",
+  "after": 64690,
+  "expect": 67040,
+  "blockFrom": 64690
+ },
+ {
+  "label": "S12 Masked",
+  "phrase": "dummy,",
+  "after": 64690,
+  "expect": 68080,
+  "blockFrom": 64690
+ },
+ {
+  "label": "S12 Masked",
+  "phrase": "tell",
+  "after": 64690,
+  "expect": 69600,
+  "blockFrom": 64690
+ },
+ {
+  "label": "S13 SetBar",
+  "phrase": "goal",
+  "after": 71630,
+  "expect": 72160,
+  "blockFrom": 71630
+ },
+ {
+  "label": "S13 SetBar",
+  "phrase": "24 weeks",
+  "after": 71630,
+  "expect": 75540,
+  "blockFrom": 71630
+ },
+ {
+  "label": "S13 SetBar",
+  "phrase": "no worse",
+  "after": 71630,
+  "expect": 76800,
+  "blockFrom": 71630
+ },
+ {
+  "label": "S14 Cleared",
+  "phrase": "cleared",
+  "after": 78916,
+  "expect": 79050,
+  "blockFrom": 78916
+ },
+ {
+  "label": "S14 Cleared",
+  "phrase": "18.82",
+  "after": 78916,
+  "expect": 82580,
+  "blockFrom": 78916
+ },
+ {
+  "label": "S15 BarsPast",
+  "phrase": "tests",
+  "after": 87000,
+  "expect": 87420,
+  "blockFrom": 87000
+ },
+ {
+  "label": "S15 BarsPast",
+  "phrase": "better.",
+  "after": 87000,
+  "expect": 89280,
+  "blockFrom": 87000
+ },
+ {
+  "label": "S15 BarsPast",
+  "phrase": "grip,",
+  "after": 87000,
+  "expect": 91040,
+  "blockFrom": 87000
+ },
+ {
+  "label": "S16 Clipboard",
+  "phrase": "10.56",
+  "after": 93514,
+  "expect": 94240,
+  "blockFrom": 93514
+ },
+ {
+  "label": "S16 Clipboard",
+  "phrase": "points",
+  "after": 93514,
+  "expect": 95440,
+  "blockFrom": 93514
+ },
+ {
+  "label": "S16 Clipboard",
+  "phrase": "fill",
+  "after": 93514,
+  "expect": 98080,
+  "blockFrom": 93514
+ },
+ {
+  "label": "S17 Holds",
+  "phrase": "within",
+  "after": 99537,
+  "expect": 101380,
+  "blockFrom": 99537
+ },
+ {
+  "label": "S17 Holds",
+  "phrase": "a week",
+  "after": 99537,
+  "expect": 101730,
+  "blockFrom": 99537
+ },
+ {
+  "label": "S17 Holds",
+  "phrase": "held",
+  "after": 99537,
+  "expect": 102400,
+  "blockFrom": 99537
+ },
+ {
+  "label": "S17 Holds",
+  "phrase": "for all",
+  "after": 99537,
+  "expect": 102720,
+  "blockFrom": 99537
+ },
+ {
+  "label": "S18 Leavers",
+  "phrase": "three",
+  "after": 104300,
+  "expect": 104960,
+  "blockFrom": 104300
+ },
+ {
+  "label": "S18 Leavers",
+  "phrase": "stopped",
+  "after": 104300,
+  "expect": 106760,
+  "blockFrom": 104300
+ },
+ {
+  "label": "S18 Leavers",
+  "phrase": "treatment.",
+  "after": 104300,
+  "expect": 107310,
+  "blockFrom": 104300
+ },
+ {
+  "label": "S18 Leavers",
+  "phrase": "mild",
+  "after": 104300,
+  "expect": 109840,
+  "blockFrom": 104300
+ },
+ {
+  "label": "S19 CapsC2",
+  "phrase": "blocks",
+  "after": 111471,
+  "expect": 112340,
+  "blockFrom": 111471
+ },
+ {
+  "label": "S19 CapsC2",
+  "phrase": "complement",
+  "after": 111471,
+  "expect": 114310,
+  "blockFrom": 111471
+ },
+ {
+  "label": "S19 CapsC2",
+  "phrase": "immune",
+  "after": 111471,
+  "expect": 116460,
+  "blockFrom": 111471
+ },
+ {
+  "label": "S19 CapsC2",
+  "phrase": "marks",
+  "after": 111471,
+  "expect": 117630,
+  "blockFrom": 111471
+ },
+ {
+  "label": "S20 FourWeeks",
+  "phrase": "given",
+  "after": 119480,
+  "expect": 120950,
+  "blockFrom": 119480
+ },
+ {
+  "label": "S20 FourWeeks",
+  "phrase": "four",
+  "after": 119480,
+  "expect": 122640,
+  "blockFrom": 119480
+ },
+ {
+  "label": "S21 OneMedicine",
+  "phrase": "bigger story",
+  "after": 124100,
+  "expect": 124820,
+  "blockFrom": 124100
+ },
+ {
+  "label": "S21 OneMedicine",
+  "phrase": "company",
+  "after": 124100,
+  "expect": 127850,
+  "blockFrom": 124100
+ },
+ {
+  "label": "S21 OneMedicine",
+  "phrase": "medicine,",
+  "after": 124100,
+  "expect": 129120,
+  "blockFrom": 124100
+ },
+ {
+  "label": "S22 DoorOpens",
+  "phrase": "opens",
+  "after": 131193,
+  "expect": 132650,
+  "blockFrom": 131193
+ },
+ {
+  "label": "S22 DoorOpens",
+  "phrase": "door",
+  "after": 131193,
+  "expect": 133330,
+  "blockFrom": 131193
+ },
+ {
+  "label": "S23 Lanes",
+  "phrase": "trials",
+  "after": 134780,
+  "expect": 136410,
+  "blockFrom": 134780
+ },
+ {
+  "label": "S23 Lanes",
+  "phrase": "alongside",
+  "after": 134780,
+  "expect": 143760,
+  "blockFrom": 134780
+ },
+ {
+  "label": "S24 Lens",
+  "phrase": "beats",
+  "after": 146461,
+  "expect": 146860,
+  "blockFrom": 146461
+ },
+ {
+  "label": "S24 Lens",
+  "phrase": "closer look",
+  "after": 146461,
+  "expect": 149950,
+  "blockFrom": 146461
+ },
+ {
+  "label": "S25 Sealed",
+  "phrase": "Two things",
+  "after": 151942,
+  "expect": 151942,
+  "blockFrom": 151942
+ },
+ {
+  "label": "S26 NotYet",
+  "phrase": "stops",
+  "after": 163360,
+  "expect": 165030,
+  "blockFrom": 163360
+ },
+ {
+  "label": "S26 NotYet",
+  "phrase": "starts becoming",
+  "after": 163360,
+  "expect": 166720,
+  "blockFrom": 163360
+ }
+]

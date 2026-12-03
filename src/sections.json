@@ -1,0 +1,42 @@
+[
+  {
+    "index": 0,
+    "title": "Only had to tie",
+    "firstBeat": 0
+  },
+  {
+    "index": 1,
+    "title": "The disease",
+    "firstBeat": 2
+  },
+  {
+    "index": 2,
+    "title": "One option",
+    "firstBeat": 4
+  },
+  {
+    "index": 3,
+    "title": "The trial",
+    "firstBeat": 6
+  },
+  {
+    "index": 4,
+    "title": "The result",
+    "firstBeat": 8
+  },
+  {
+    "index": 5,
+    "title": "How it works",
+    "firstBeat": 11
+  },
+  {
+    "index": 6,
+    "title": "Our view",
+    "firstBeat": 12
+  },
+  {
+    "index": 7,
+    "title": "Still missing",
+    "firstBeat": 14
+  }
+]
