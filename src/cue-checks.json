@@ -1,0 +1,212 @@
+[
+ {
+  "label": "S2 Amulet flies in",
+  "phrase": "complete",
+  "after": 2480,
+  "expect": 4330,
+  "blockFrom": 2480
+ },
+ {
+  "label": "S2 pouch named",
+  "phrase": "atrial",
+  "after": 2480,
+  "expect": 5260,
+  "blockFrom": 2480
+ },
+ {
+  "label": "S2 disc snaps",
+  "phrase": "closure",
+  "after": 2480,
+  "expect": 6080,
+  "blockFrom": 2480
+ },
+ {
+  "label": "S2 trial line",
+  "phrase": "VERITAS",
+  "after": 2480,
+  "expect": 7490,
+  "blockFrom": 2480
+ },
+ {
+  "label": "S3 450",
+  "phrase": "450",
+  "after": 8860,
+  "expect": 9960,
+  "blockFrom": 8860
+ },
+ {
+  "label": "S3 30",
+  "phrase": "30",
+  "after": 8860,
+  "expect": 12240,
+  "blockFrom": 8860
+ },
+ {
+  "label": "S3 hospitals",
+  "phrase": "hospitals,",
+  "after": 8860,
+  "expect": 12400,
+  "blockFrom": 8860
+ },
+ {
+  "label": "S3 regions",
+  "phrase": "across",
+  "after": 8860,
+  "expect": 13483,
+  "blockFrom": 8860
+ },
+ {
+  "label": "S4 name",
+  "phrase": "Amulet 360",
+  "after": 15800,
+  "expect": 17610,
+  "blockFrom": 15800
+ },
+ {
+  "label": "S4 date",
+  "phrase": "December",
+  "after": 15800,
+  "expect": 18960,
+  "blockFrom": 15800
+ },
+ {
+  "label": "S4 first",
+  "phrase": "The first",
+  "after": 15800,
+  "expect": 20366,
+  "blockFrom": 15800
+ },
+ {
+  "label": "S4 2021",
+  "phrase": "2021.",
+  "after": 15800,
+  "expect": 21820,
+  "blockFrom": 15800
+ },
+ {
+  "label": "S5 untreated",
+  "phrase": "untreated",
+  "after": 24880,
+  "expect": 26340,
+  "blockFrom": 24880
+ },
+ {
+  "label": "S5 4-5%",
+  "phrase": "4-5%",
+  "after": 24880,
+  "expect": 27600,
+  "blockFrom": 24880
+ },
+ {
+  "label": "S5 annual",
+  "phrase": "annual stroke",
+  "after": 24880,
+  "expect": 28720,
+  "blockFrom": 24880
+ },
+ {
+  "label": "S5 Most",
+  "phrase": "Most of",
+  "after": 24880,
+  "expect": 30347,
+  "blockFrom": 24880
+ },
+ {
+  "label": "S5 clots",
+  "phrase": "clots",
+  "after": 24880,
+  "expect": 30870,
+  "blockFrom": 24880
+ },
+ {
+  "label": "S6 Through",
+  "phrase": "Through",
+  "after": 33240,
+  "expect": 33670,
+  "blockFrom": 33240
+ },
+ {
+  "label": "S6 98",
+  "phrase": "98%",
+  "after": 33240,
+  "expect": 34990,
+  "blockFrom": 33240
+ },
+ {
+  "label": "S6 free",
+  "phrase": "free",
+  "after": 33240,
+  "expect": 35650,
+  "blockFrom": 33240
+ },
+ {
+  "label": "S6 99",
+  "phrase": "99%",
+  "after": 33240,
+  "expect": 38020,
+  "blockFrom": 33240
+ },
+ {
+  "label": "S6 no",
+  "phrase": "no significant",
+  "after": 33240,
+  "expect": 38960,
+  "blockFrom": 33240
+ },
+ {
+  "label": "S7 tighter",
+  "phrase": "tighter",
+  "after": 42080,
+  "expect": 42250,
+  "blockFrom": 42080
+ },
+ {
+  "label": "S7 seal",
+  "phrase": "seal",
+  "after": 42080,
+  "expect": 42510,
+  "blockFrom": 42080
+ },
+ {
+  "label": "S7 EP",
+  "phrase": "electrophysiologists",
+  "after": 42080,
+  "expect": 43690,
+  "blockFrom": 42080
+ },
+ {
+  "label": "S7 Abbott's",
+  "phrase": "Abbott's",
+  "after": 45333,
+  "expect": 45530,
+  "blockFrom": 45333
+ },
+ {
+  "label": "CTA This",
+  "phrase": "This week's",
+  "after": 48100,
+  "expect": 48451,
+  "blockFrom": 48100
+ },
+ {
+  "label": "CTA brief",
+  "phrase": "Catalyst Brief",
+  "after": 48100,
+  "expect": 49580,
+  "blockFrom": 48100
+ },
+ {
+  "label": "CTA subscribe",
+  "phrase": "Subscribe free",
+  "after": 48100,
+  "expect": 50902,
+  "blockFrom": 48100
+ },
+ {
+  "label": "CTA tail",
+  "phrase": "Signal over",
+  "after": 48100,
+  "expect": 52190,
+  "blockFrom": 48100
+ }
+]

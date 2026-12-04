@@ -1,0 +1,13 @@
+[
+  {
+    "id": "s3_echo",
+    "sceneKey": "scene3",
+    "query": "cardiac catheterization lab",
+    "start": 9.5,
+    "end": 16.3,
+    "file": "broll/s3_echo.mp4",
+    "pexelsId": 8460286,
+    "credit": "Los Muertos Crew",
+    "pexelsUrl": "https://www.pexels.com/video/a-echocardiogram-8460286/"
+  }
+]

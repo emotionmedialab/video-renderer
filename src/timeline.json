@@ -1,0 +1,889 @@
+{
+  "durationMs": 53440,
+  "fps": 30,
+  "meta": {
+    "title": "Abbott Amulet 360 — 96.3% complete closure in VERITAS",
+    "intro": "",
+    "cta": "This week's signal in The Catalyst Brief. Subscribe free… signal over noise."
+  },
+  "sections": [
+    {
+      "index": 0,
+      "title": "The result",
+      "startMs": 70
+    },
+    {
+      "index": 1,
+      "title": "The approval",
+      "startMs": 16306
+    },
+    {
+      "index": 2,
+      "title": "Why it matters",
+      "startMs": 25331
+    }
+  ],
+  "beats": [
+    {
+      "index": 0,
+      "sectionIndex": 0,
+      "section": "The result",
+      "text": "96.3%.",
+      "cue": null,
+      "startMs": 70,
+      "endMs": 1440
+    },
+    {
+      "index": 1,
+      "sectionIndex": 0,
+      "section": "The result",
+      "text": "That is the share of patients who hit complete left atrial appendage closure… in Abbott's VERITAS pivotal trial.",
+      "cue": null,
+      "startMs": 1440,
+      "endMs": 9323
+    },
+    {
+      "index": 2,
+      "sectionIndex": 0,
+      "section": "The result",
+      "text": "More than 450 patients. More than 30 hospitals. Across the US, Canada, and Europe.",
+      "cue": null,
+      "startMs": 9323,
+      "endMs": 16306
+    },
+    {
+      "index": 3,
+      "sectionIndex": 1,
+      "section": "The approval",
+      "text": "FDA approved Abbott's Amulet 360 on December 1. The first Amulet landed in 2021. This is the next generation.",
+      "cue": null,
+      "startMs": 16306,
+      "endMs": 25331
+    },
+    {
+      "index": 4,
+      "sectionIndex": 2,
+      "section": "Why it matters",
+      "text": "Atrial fibrillation untreated carries a 4-5% annual stroke risk. Most of those clots form in the left atrial appendage.",
+      "cue": null,
+      "startMs": 25331,
+      "endMs": 33670
+    },
+    {
+      "index": 5,
+      "sectionIndex": 2,
+      "section": "Why it matters",
+      "text": "Through one year… over 98% free from ischemic stroke. Over 99% with no significant pericardial effusion.",
+      "cue": null,
+      "startMs": 33670,
+      "endMs": 42107
+    },
+    {
+      "index": 6,
+      "sectionIndex": 2,
+      "section": "Why it matters",
+      "text": "A tighter seal is the pitch to electrophysiologists… and Abbott's challenge to Watchman just got sharper.",
+      "cue": null,
+      "startMs": 42107,
+      "endMs": 48451
+    },
+    {
+      "index": 7,
+      "sectionIndex": 2,
+      "section": "Why it matters",
+      "text": "This week's signal in The Catalyst Brief. Subscribe free… signal over noise.",
+      "cue": null,
+      "startMs": 48451,
+      "endMs": 53440
+    }
+  ],
+  "words": [
+    {
+      "raw": "96.3%.",
+      "beat": 0,
+      "startMs": 70,
+      "endMs": 1440
+    },
+    {
+      "raw": "That",
+      "beat": 1,
+      "startMs": 1440,
+      "endMs": 1840
+    },
+    {
+      "raw": "is",
+      "beat": 1,
+      "startMs": 1840,
+      "endMs": 1990
+    },
+    {
+      "raw": "the",
+      "beat": 1,
+      "startMs": 1990,
+      "endMs": 2510
+    },
+    {
+      "raw": "share",
+      "beat": 1,
+      "startMs": 2510,
+      "endMs": 2830
+    },
+    {
+      "raw": "of",
+      "beat": 1,
+      "startMs": 2830,
+      "endMs": 3030
+    },
+    {
+      "raw": "patients",
+      "beat": 1,
+      "startMs": 3030,
+      "endMs": 3840
+    },
+    {
+      "raw": "who",
+      "beat": 1,
+      "startMs": 3840,
+      "endMs": 4030
+    },
+    {
+      "raw": "hit",
+      "beat": 1,
+      "startMs": 4030,
+      "endMs": 4330
+    },
+    {
+      "raw": "complete",
+      "beat": 1,
+      "startMs": 4330,
+      "endMs": 4800
+    },
+    {
+      "raw": "left",
+      "beat": 1,
+      "startMs": 4800,
+      "endMs": 5260
+    },
+    {
+      "raw": "atrial",
+      "beat": 1,
+      "startMs": 5260,
+      "endMs": 5600
+    },
+    {
+      "raw": "appendage",
+      "beat": 1,
+      "startMs": 5600,
+      "endMs": 6080
+    },
+    {
+      "raw": "closure…",
+      "beat": 1,
+      "startMs": 6080,
+      "endMs": 6720
+    },
+    {
+      "raw": "in",
+      "beat": 1,
+      "startMs": 6878,
+      "endMs": 6878
+    },
+    {
+      "raw": "Abbott's",
+      "beat": 1,
+      "startMs": 7050,
+      "endMs": 7490
+    },
+    {
+      "raw": "VERITAS",
+      "beat": 1,
+      "startMs": 7490,
+      "endMs": 8090
+    },
+    {
+      "raw": "pivotal",
+      "beat": 1,
+      "startMs": 8090,
+      "endMs": 8550
+    },
+    {
+      "raw": "trial.",
+      "beat": 1,
+      "startMs": 8550,
+      "endMs": 9320
+    },
+    {
+      "raw": "More",
+      "beat": 2,
+      "startMs": 9323,
+      "endMs": 9580
+    },
+    {
+      "raw": "than",
+      "beat": 2,
+      "startMs": 9580,
+      "endMs": 9960
+    },
+    {
+      "raw": "450",
+      "beat": 2,
+      "startMs": 9960,
+      "endMs": 10840
+    },
+    {
+      "raw": "patients.",
+      "beat": 2,
+      "startMs": 10840,
+      "endMs": 11780
+    },
+    {
+      "raw": "More",
+      "beat": 2,
+      "startMs": 11780,
+      "endMs": 11890
+    },
+    {
+      "raw": "than",
+      "beat": 2,
+      "startMs": 11890,
+      "endMs": 12240
+    },
+    {
+      "raw": "30",
+      "beat": 2,
+      "startMs": 12240,
+      "endMs": 12400
+    },
+    {
+      "raw": "hospitals.",
+      "beat": 2,
+      "startMs": 12400,
+      "endMs": 13360
+    },
+    {
+      "raw": "Across",
+      "beat": 2,
+      "startMs": 13483,
+      "endMs": 13860
+    },
+    {
+      "raw": "the",
+      "beat": 2,
+      "startMs": 13860,
+      "endMs": 14110
+    },
+    {
+      "raw": "US,",
+      "beat": 2,
+      "startMs": 14110,
+      "endMs": 14710
+    },
+    {
+      "raw": "Canada,",
+      "beat": 2,
+      "startMs": 14710,
+      "endMs": 15100
+    },
+    {
+      "raw": "and",
+      "beat": 2,
+      "startMs": 15100,
+      "endMs": 15350
+    },
+    {
+      "raw": "Europe.",
+      "beat": 2,
+      "startMs": 15350,
+      "endMs": 16300
+    },
+    {
+      "raw": "FDA",
+      "beat": 3,
+      "startMs": 16306,
+      "endMs": 16390
+    },
+    {
+      "raw": "approved",
+      "beat": 3,
+      "startMs": 16390,
+      "endMs": 17000
+    },
+    {
+      "raw": "Abbott's",
+      "beat": 3,
+      "startMs": 17000,
+      "endMs": 17610
+    },
+    {
+      "raw": "Amulet",
+      "beat": 3,
+      "startMs": 17610,
+      "endMs": 18080
+    },
+    {
+      "raw": "360",
+      "beat": 3,
+      "startMs": 18080,
+      "endMs": 18800
+    },
+    {
+      "raw": "on",
+      "beat": 3,
+      "startMs": 18800,
+      "endMs": 18960
+    },
+    {
+      "raw": "December",
+      "beat": 3,
+      "startMs": 18960,
+      "endMs": 19540
+    },
+    {
+      "raw": "1.",
+      "beat": 3,
+      "startMs": 19540,
+      "endMs": 20360
+    },
+    {
+      "raw": "The",
+      "beat": 3,
+      "startMs": 20366,
+      "endMs": 20400
+    },
+    {
+      "raw": "first",
+      "beat": 3,
+      "startMs": 20400,
+      "endMs": 20720
+    },
+    {
+      "raw": "Amulet",
+      "beat": 3,
+      "startMs": 20720,
+      "endMs": 21180
+    },
+    {
+      "raw": "landed",
+      "beat": 3,
+      "startMs": 21180,
+      "endMs": 21640
+    },
+    {
+      "raw": "in",
+      "beat": 3,
+      "startMs": 21640,
+      "endMs": 21820
+    },
+    {
+      "raw": "2021.",
+      "beat": 3,
+      "startMs": 21820,
+      "endMs": 23050
+    },
+    {
+      "raw": "This",
+      "beat": 3,
+      "startMs": 23050,
+      "endMs": 23260
+    },
+    {
+      "raw": "is",
+      "beat": 3,
+      "startMs": 23260,
+      "endMs": 23410
+    },
+    {
+      "raw": "the",
+      "beat": 3,
+      "startMs": 23410,
+      "endMs": 23640
+    },
+    {
+      "raw": "next",
+      "beat": 3,
+      "startMs": 23640,
+      "endMs": 23950
+    },
+    {
+      "raw": "generation.",
+      "beat": 3,
+      "startMs": 23950,
+      "endMs": 25110
+    },
+    {
+      "raw": "Atrial",
+      "beat": 4,
+      "startMs": 25331,
+      "endMs": 25420
+    },
+    {
+      "raw": "fibrillation",
+      "beat": 4,
+      "startMs": 25420,
+      "endMs": 26340
+    },
+    {
+      "raw": "untreated",
+      "beat": 4,
+      "startMs": 26340,
+      "endMs": 27120
+    },
+    {
+      "raw": "carries",
+      "beat": 4,
+      "startMs": 27120,
+      "endMs": 27530
+    },
+    {
+      "raw": "a",
+      "beat": 4,
+      "startMs": 27530,
+      "endMs": 27600
+    },
+    {
+      "raw": "4-5%",
+      "beat": 4,
+      "startMs": 27600,
+      "endMs": 28720
+    },
+    {
+      "raw": "annual",
+      "beat": 4,
+      "startMs": 28720,
+      "endMs": 29150
+    },
+    {
+      "raw": "stroke",
+      "beat": 4,
+      "startMs": 29150,
+      "endMs": 29570
+    },
+    {
+      "raw": "risk.",
+      "beat": 4,
+      "startMs": 29570,
+      "endMs": 30340
+    },
+    {
+      "raw": "Most",
+      "beat": 4,
+      "startMs": 30347,
+      "endMs": 30370
+    },
+    {
+      "raw": "of",
+      "beat": 4,
+      "startMs": 30370,
+      "endMs": 30510
+    },
+    {
+      "raw": "those",
+      "beat": 4,
+      "startMs": 30510,
+      "endMs": 30870
+    },
+    {
+      "raw": "clots",
+      "beat": 4,
+      "startMs": 30870,
+      "endMs": 31260
+    },
+    {
+      "raw": "form",
+      "beat": 4,
+      "startMs": 31260,
+      "endMs": 31510
+    },
+    {
+      "raw": "in",
+      "beat": 4,
+      "startMs": 31510,
+      "endMs": 31650
+    },
+    {
+      "raw": "the",
+      "beat": 4,
+      "startMs": 31650,
+      "endMs": 31860
+    },
+    {
+      "raw": "left",
+      "beat": 4,
+      "startMs": 31860,
+      "endMs": 32190
+    },
+    {
+      "raw": "atrial",
+      "beat": 4,
+      "startMs": 32190,
+      "endMs": 32580
+    },
+    {
+      "raw": "appendage.",
+      "beat": 4,
+      "startMs": 32580,
+      "endMs": 33670
+    },
+    {
+      "raw": "Through",
+      "beat": 5,
+      "startMs": 33670,
+      "endMs": 34070
+    },
+    {
+      "raw": "one",
+      "beat": 5,
+      "startMs": 34070,
+      "endMs": 34310
+    },
+    {
+      "raw": "year…",
+      "beat": 5,
+      "startMs": 34310,
+      "endMs": 34640
+    },
+    {
+      "raw": "over",
+      "beat": 5,
+      "startMs": 34763,
+      "endMs": 34990
+    },
+    {
+      "raw": "98%",
+      "beat": 5,
+      "startMs": 34990,
+      "endMs": 35650
+    },
+    {
+      "raw": "free",
+      "beat": 5,
+      "startMs": 35650,
+      "endMs": 35940
+    },
+    {
+      "raw": "from",
+      "beat": 5,
+      "startMs": 35940,
+      "endMs": 36320
+    },
+    {
+      "raw": "ischemic",
+      "beat": 5,
+      "startMs": 36320,
+      "endMs": 36980
+    },
+    {
+      "raw": "stroke.",
+      "beat": 5,
+      "startMs": 36980,
+      "endMs": 37970
+    },
+    {
+      "raw": "Over",
+      "beat": 5,
+      "startMs": 37974,
+      "endMs": 38020
+    },
+    {
+      "raw": "99%",
+      "beat": 5,
+      "startMs": 38020,
+      "endMs": 38620
+    },
+    {
+      "raw": "with",
+      "beat": 5,
+      "startMs": 38620,
+      "endMs": 38960
+    },
+    {
+      "raw": "no",
+      "beat": 5,
+      "startMs": 38960,
+      "endMs": 39140
+    },
+    {
+      "raw": "significant",
+      "beat": 5,
+      "startMs": 39140,
+      "endMs": 40100
+    },
+    {
+      "raw": "pericardial",
+      "beat": 5,
+      "startMs": 40100,
+      "endMs": 41120
+    },
+    {
+      "raw": "effusion.",
+      "beat": 5,
+      "startMs": 41120,
+      "endMs": 41920
+    },
+    {
+      "raw": "A",
+      "beat": 6,
+      "startMs": 42107,
+      "endMs": 42107
+    },
+    {
+      "raw": "tighter",
+      "beat": 6,
+      "startMs": 42250,
+      "endMs": 42510
+    },
+    {
+      "raw": "seal",
+      "beat": 6,
+      "startMs": 42510,
+      "endMs": 42800
+    },
+    {
+      "raw": "is",
+      "beat": 6,
+      "startMs": 42800,
+      "endMs": 42940
+    },
+    {
+      "raw": "the",
+      "beat": 6,
+      "startMs": 42940,
+      "endMs": 43180
+    },
+    {
+      "raw": "pitch",
+      "beat": 6,
+      "startMs": 43180,
+      "endMs": 43580
+    },
+    {
+      "raw": "to",
+      "beat": 6,
+      "startMs": 43580,
+      "endMs": 43690
+    },
+    {
+      "raw": "electrophysiologists…",
+      "beat": 6,
+      "startMs": 43690,
+      "endMs": 45330
+    },
+    {
+      "raw": "and",
+      "beat": 6,
+      "startMs": 45333,
+      "endMs": 45530
+    },
+    {
+      "raw": "Abbott's",
+      "beat": 6,
+      "startMs": 45530,
+      "endMs": 45840
+    },
+    {
+      "raw": "challenge",
+      "beat": 6,
+      "startMs": 45840,
+      "endMs": 46160
+    },
+    {
+      "raw": "to",
+      "beat": 6,
+      "startMs": 46160,
+      "endMs": 46330
+    },
+    {
+      "raw": "Watchman",
+      "beat": 6,
+      "startMs": 46330,
+      "endMs": 46950
+    },
+    {
+      "raw": "just",
+      "beat": 6,
+      "startMs": 46950,
+      "endMs": 47270
+    },
+    {
+      "raw": "got",
+      "beat": 6,
+      "startMs": 47270,
+      "endMs": 47510
+    },
+    {
+      "raw": "sharper.",
+      "beat": 6,
+      "startMs": 47510,
+      "endMs": 48450
+    },
+    {
+      "raw": "This",
+      "beat": 7,
+      "startMs": 48451,
+      "endMs": 48560
+    },
+    {
+      "raw": "week's",
+      "beat": 7,
+      "startMs": 48560,
+      "endMs": 48920
+    },
+    {
+      "raw": "signal",
+      "beat": 7,
+      "startMs": 48920,
+      "endMs": 49280
+    },
+    {
+      "raw": "in",
+      "beat": 7,
+      "startMs": 49280,
+      "endMs": 49400
+    },
+    {
+      "raw": "The",
+      "beat": 7,
+      "startMs": 49400,
+      "endMs": 49580
+    },
+    {
+      "raw": "Catalyst",
+      "beat": 7,
+      "startMs": 49580,
+      "endMs": 50060
+    },
+    {
+      "raw": "Brief.",
+      "beat": 7,
+      "startMs": 50060,
+      "endMs": 50800
+    },
+    {
+      "raw": "Subscribe",
+      "beat": 7,
+      "startMs": 50902,
+      "endMs": 51560
+    },
+    {
+      "raw": "free…",
+      "beat": 7,
+      "startMs": 51560,
+      "endMs": 52190
+    },
+    {
+      "raw": "signal",
+      "beat": 7,
+      "startMs": 52190,
+      "endMs": 52670
+    },
+    {
+      "raw": "over",
+      "beat": 7,
+      "startMs": 52670,
+      "endMs": 53000
+    },
+    {
+      "raw": "noise.",
+      "beat": 7,
+      "startMs": 53000,
+      "endMs": 53440
+    }
+  ],
+  "captions": [
+    {
+      "text": "96.3%.",
+      "startMs": 70,
+      "endMs": 1440
+    },
+    {
+      "text": "That is the share of patients who hit complete",
+      "startMs": 1440,
+      "endMs": 4800
+    },
+    {
+      "text": "left atrial appendage closure… in Abbott's",
+      "startMs": 4800,
+      "endMs": 7490
+    },
+    {
+      "text": "VERITAS pivotal trial.",
+      "startMs": 7490,
+      "endMs": 9323
+    },
+    {
+      "text": "More than 450 patients.",
+      "startMs": 9323,
+      "endMs": 11780
+    },
+    {
+      "text": "More than 30 hospitals.",
+      "startMs": 11780,
+      "endMs": 13483
+    },
+    {
+      "text": "Across the US, Canada, and Europe.",
+      "startMs": 13483,
+      "endMs": 16306
+    },
+    {
+      "text": "FDA approved Abbott's Amulet 360 on December 1.",
+      "startMs": 16306,
+      "endMs": 20366
+    },
+    {
+      "text": "The first Amulet landed in 2021.",
+      "startMs": 20366,
+      "endMs": 23050
+    },
+    {
+      "text": "This is the next generation.",
+      "startMs": 23050,
+      "endMs": 25331
+    },
+    {
+      "text": "Atrial fibrillation untreated carries a 4-5%",
+      "startMs": 25331,
+      "endMs": 28720
+    },
+    {
+      "text": "annual stroke risk.",
+      "startMs": 28720,
+      "endMs": 30347
+    },
+    {
+      "text": "Most of those clots form in the left atrial appendage.",
+      "startMs": 30347,
+      "endMs": 33670
+    },
+    {
+      "text": "Through one year… over 98% free from ischemic stroke.",
+      "startMs": 33670,
+      "endMs": 37974
+    },
+    {
+      "text": "Over 99% with no significant pericardial effusion.",
+      "startMs": 37974,
+      "endMs": 42107
+    },
+    {
+      "text": "A tighter seal is the pitch to electrophysiologists…",
+      "startMs": 42107,
+      "endMs": 45333
+    },
+    {
+      "text": "and Abbott's challenge to Watchman just got sharper.",
+      "startMs": 45333,
+      "endMs": 48451
+    },
+    {
+      "text": "This week's signal in The Catalyst Brief.",
+      "startMs": 48451,
+      "endMs": 50902
+    },
+    {
+      "text": "Subscribe free… signal over noise.",
+      "startMs": 50902,
+      "endMs": 53840
+    }
+  ]
+}

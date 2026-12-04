@@ -1,0 +1,215 @@
+{
+ "composition": "AbbottAmuletReel",
+ "compFile": "src/AbbottAmuletReel.tsx",
+ "chunk": 1,
+ "kit": [
+  "src/kit/ab1.tsx"
+ ],
+ "scenes": [
+  {
+   "n": 1,
+   "title": "disc rolls in, 96.3% stands",
+   "peakFrame": 57,
+   "world": "red",
+   "hero": "the Amulet disc face-on with 96.3% on it",
+   "supports": [],
+   "move": "tablet-rolls-in",
+   "note": "the device's round disc is already rolling in on its edge at frame 0, rocks once and rests; 96.3% stands up on its face; camera pushes in on 'That'",
+   "camera": [
+    {
+     "ms": 1440
+    }
+   ],
+   "movers": [
+    {
+     "what": "disc rolls in + rocks",
+     "ms": -90,
+     "durMs": 700
+    },
+    {
+     "what": "96.3% stands up",
+     "ms": 620,
+     "durMs": 400
+    },
+    {
+     "what": "push-in",
+     "ms": 1440,
+     "durMs": 600
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "title": "Amulet seals the pouch",
+   "peakFrame": 262,
+   "world": "paper",
+   "hero": "cut-away appendage pouch with the Amulet seated",
+   "supports": [
+    "closure label block: 96.3% complete closure / At 1 year, on TEE · VERITAS pivotal trial",
+    "Left atrial appendage"
+   ],
+   "move": "NEW: plug-seals-pouch",
+   "note": "cut-away left atrium with the appendage pouch off its floor rises from depth; on 'complete' the Amulet comes in from the camera side and hangs over the red mouth (camera cranes); pouch named on 'atrial'; on 'closure' it plugs in, disc flush, red band hidden (camera pushes in); trial name prints on 'VERITAS'",
+   "camera": [
+    {
+     "cue": "complete",
+     "after": 2480
+    },
+    {
+     "cue": "closure",
+     "after": 2480
+    }
+   ],
+   "movers": [
+    {
+     "what": "wall + pouch rise",
+     "ms": 2500,
+     "durMs": 600
+    },
+    {
+     "what": "Amulet flies in",
+     "cue": "complete",
+     "after": 2480,
+     "durMs": 700
+    },
+    {
+     "what": "pouch named",
+     "cue": "atrial",
+     "after": 2480,
+     "durMs": 380
+    },
+    {
+     "what": "disc snaps flush",
+     "cue": "closure",
+     "after": 2480,
+     "durMs": 500
+    },
+    {
+     "what": "label lands",
+     "ms": 6400,
+     "durMs": 400
+    },
+    {
+     "what": "trial line prints",
+     "cue": "VERITAS",
+     "after": 2480,
+     "durMs": 380
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "title": "wristband, then 30 hospitals",
+   "peakFrame": 450,
+   "world": "ink",
+   "hero": "30 hospitals in offset rows",
+   "supports": [
+    "30+ hospitals",
+    "US · Canada · Europe ground slab"
+   ],
+   "move": "NEW: wristband-hinges-then-hospitals-spring",
+   "note": "a patient wristband hinges up off the floor and stands by '450' with 450+ patients on it; it leaves toward the camera; 30 hospitals spring up in offset rows leading '30' as the camera pulls back; '30+ hospitals' lands; the slab prints the regions on 'across'. Echo footage at 0.32 behind.",
+   "camera": [
+    {
+     "ms": 11980
+    }
+   ],
+   "movers": [
+    {
+     "what": "wristband hinges up",
+     "ms": 9300,
+     "durMs": 600
+    },
+    {
+     "what": "450+ patients",
+     "cue": "450",
+     "after": 8860,
+     "durMs": 400
+    },
+    {
+     "what": "band leaves",
+     "ms": 11660,
+     "durMs": 320
+    },
+    {
+     "what": "hospitals sweep + pull back",
+     "ms": 11980,
+     "durMs": 700
+    },
+    {
+     "what": "30+ hospitals",
+     "cue": "hospitals,",
+     "after": 8860,
+     "durMs": 400
+    },
+    {
+     "what": "regions print",
+     "cue": "across",
+     "after": 8860,
+     "durMs": 380
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "title": "turntable swaps generations",
+   "peakFrame": 735,
+   "world": "red",
+   "hero": "turntable with Amulet 360 in front, the 2021 Amulet behind",
+   "supports": [
+    "base face: Amulet 360 / FDA approved · Dec 1, 2026 (2021 / First US Amulet while turned)"
+   ],
+   "move": "NEW: turntable-swaps-generations",
+   "note": "Amulet 360 drops onto the turntable and lands on 'approved'; the blank ink face flips to white FDA approved; name prints on 'Amulet', date on 'December'; on 'The first' the table turns half round (camera pushes in) and the grey 2021 Amulet comes to the front, the face riding round to First US Amulet; '2021' prints; leading 'next' it turns back to the 360 (camera eases back)",
+   "camera": [
+    {
+     "ms": 20366
+    },
+    {
+     "ms": 23500
+    }
+   ],
+   "movers": [
+    {
+     "what": "Amulet 360 drops",
+     "ms": 16010,
+     "durMs": 600
+    },
+    {
+     "what": "face flips",
+     "ms": 16450,
+     "durMs": 500
+    },
+    {
+     "what": "name prints",
+     "cue": "Amulet 360",
+     "after": 15800,
+     "durMs": 380
+    },
+    {
+     "what": "date prints",
+     "cue": "December",
+     "after": 15800,
+     "durMs": 380
+    },
+    {
+     "what": "table turns to 2021 + push",
+     "cue": "The first",
+     "after": 15800,
+     "durMs": 800
+    },
+    {
+     "what": "2021 prints",
+     "cue": "2021.",
+     "after": 15800,
+     "durMs": 380
+    },
+    {
+     "what": "table turns back",
+     "ms": 23500,
+     "durMs": 800
+    }
+   ]
+  }
+ ]
+}

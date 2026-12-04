@@ -1,0 +1,218 @@
+{
+ "composition": "AbbottAmuletReel",
+ "compFile": "src/AbbottAmuletReel.tsx",
+ "chunk": 2,
+ "kit": [
+  "src/kit/ab2.tsx"
+ ],
+ "scenes": [
+  {
+   "n": 5,
+   "title": "clots form in the appendage",
+   "peakFrame": 984,
+   "world": "paper",
+   "hero": "heart outline with the open atrium + appendage, four red clots forming in the pouch (before the truck: the 10×10 tile grid)",
+   "supports": [
+    "risk block: Untreated atrial fibrillation / About 4–5% stroke risk a year (scrolls out)",
+    "Left atrial appendage / Where most clots form"
+   ],
+   "move": "NEW: clots-form-in-pouch",
+   "note": "100 ink tiles fly in as a grid; on 4-5% four turn red and drop out; on Most the whole grid fades as the camera trucks down and the heart rises from depth; on clots four red clots form in the pouch one by one; label prints on form",
+   "camera": [
+    {
+     "cue": "Most of",
+     "after": 24880
+    }
+   ],
+   "movers": [
+    {
+     "what": "grid flies in",
+     "ms": 25331,
+     "durMs": 840
+    },
+    {
+     "what": "risk line 1",
+     "cue": "untreated",
+     "after": 24880,
+     "durMs": 380
+    },
+    {
+     "what": "4 dots drop out",
+     "cue": "4-5%",
+     "after": 24880,
+     "durMs": 520
+    },
+    {
+     "what": "risk line 2",
+     "cue": "annual stroke",
+     "after": 24880,
+     "durMs": 380
+    },
+    {
+     "what": "truck + atrium rises",
+     "cue": "Most of",
+     "after": 24880,
+     "durMs": 600
+    },
+    {
+     "what": "clots form in pouch",
+     "cue": "clots",
+     "after": 24880,
+     "durMs": 470
+    },
+    {
+     "what": "label prints",
+     "durMs": 580,
+     "ms": 31400
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "title": "calendar pages flip to 1 year, plates land",
+   "peakFrame": 1236,
+   "world": "ink",
+   "hero": "calendar pad landing on 1 year",
+   "supports": [
+    "plate: Over 98% free from / ischemic stroke",
+    "plate: Over 99% no pericardial effusion / requiring intervention"
+   ],
+   "move": "pages-flip-away",
+   "note": "a calendar pad arrives; on Through its month pages flip away fast (1 month … 11 months) and it lands on 1 year; plates drop-land with their figures on 98% and 99%; camera pushes in",
+   "camera": [
+    {
+     "cue": "Through",
+     "after": 33240
+    }
+   ],
+   "movers": [
+    {
+     "what": "sealed pouch arrives",
+     "ms": 33280,
+     "durMs": 380
+    },
+    {
+     "what": "pages flip to 1 year",
+     "cue": "Through",
+     "after": 33240,
+     "durMs": 922
+    },
+    {
+     "what": "plate 1 drops",
+     "ms": 34610,
+     "durMs": 600
+    },
+    {
+     "what": "plate 1 words",
+     "cue": "free",
+     "after": 33240,
+     "durMs": 380
+    },
+    {
+     "what": "plate 2 drops",
+     "ms": 37640,
+     "durMs": 600
+    },
+    {
+     "what": "plate 2 words",
+     "cue": "no significant",
+     "after": 33240,
+     "durMs": 380
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "title": "rings cinch, then the point",
+   "peakFrame": 1434,
+   "world": "red",
+   "hero": "part A: the S1 disc with both seal rings cinched · part B: Abbott's short bar with a point stamped on, Watchman's long bar",
+   "supports": [
+    "A: Tighter seal · Pitched to electrophysiologists  /  B: bar faces Watchman · market leader, Abbott"
+   ],
+   "move": "NEW: rings-cinch-then-tip-stamps",
+   "note": "face-on disc; outer then inner seal ring cinch on tighter / seal; then two equal plates grow from the centre (Abbott below, Watchman above, market leader) and a point stamps on top of Abbott's plate aimed straight up at Watchman; camera pushes in",
+   "camera": [
+    {
+     "ms": 45300
+    },
+    {
+     "ms": 46700
+    }
+   ],
+   "movers": [
+    {
+     "what": "disc returns",
+     "ms": 42030,
+     "durMs": 300
+    },
+    {
+     "what": "outer ring cinches",
+     "cue": "tighter",
+     "after": 42080,
+     "durMs": 400
+    },
+    {
+     "what": "inner ring cinches",
+     "cue": "seal",
+     "after": 42080,
+     "durMs": 400
+    },
+    {
+     "what": "Tighter seal lands",
+     "ms": 42800,
+     "durMs": 400
+    },
+    {
+     "what": "EP line prints",
+     "cue": "electrophysiologists",
+     "after": 42080,
+     "durMs": 530
+    },
+    {
+     "what": "disc leaves",
+     "ms": 45060,
+     "durMs": 300
+    },
+    {
+     "what": "Abbott bar grows",
+     "cue": "Abbott's",
+     "after": 45333,
+     "durMs": 600
+    },
+    {
+     "what": "Watchman bar grows",
+     "ms": 46200,
+     "durMs": 600
+    },
+    {
+     "what": "point stamps + push",
+     "ms": 46700,
+     "durMs": 500
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "title": "CTA",
+   "peakFrame": 1590,
+   "world": "paper",
+   "hero": "kit CTACard",
+   "supports": [],
+   "move": "NEW: cta-card (A5 standard)",
+   "note": "standard kit CTACard: This week's signal / In The Catalyst Brief / Subscribe free / link / Signal over noise",
+   "camera": [
+    {
+     "ms": 48100
+    }
+   ],
+   "movers": [
+    {
+     "what": "CTA elements on cues",
+     "ms": 48451,
+     "durMs": 400
+    }
+   ]
+  }
+ ]
+}
