@@ -1,0 +1,180 @@
+{
+  "composition": "SanofiInsmed",
+  "chunk": 5,
+  "kit": [
+    "src/kit/si5.tsx"
+  ],
+  "scenes": [
+    {
+      "n": 20,
+      "title": "the deal card flips from Insmed to Sanofi",
+      "peakFrame": 3987,
+      "world": "ink",
+      "hero": "deal card (Insmed face → Sanofi face)",
+      "supports": [
+        "Says more about Sanofi than Insmed"
+      ],
+      "move": "NEW: card-tumbles-over",
+      "note": "the white Insmed card lands on 'deal'; the line prints on 'more'; on 'Sanofi' the card tumbles over its long axis (lift, then a contact thump) to a red face that says only Sanofi; at rest both faces are exactly flat; camera pushes in",
+      "camera": [
+        {
+          "cue": "Sanofi",
+          "after": 129100
+        }
+      ],
+      "movers": [
+        {
+          "what": "card lands",
+          "cue": "deal",
+          "after": 129100,
+          "durMs": 600
+        },
+        {
+          "what": "line",
+          "cue": "more",
+          "after": 129100,
+          "durMs": 130
+        },
+        {
+          "what": "card tumbles over",
+          "cue": "Sanofi",
+          "after": 129100,
+          "durMs": 600
+        }
+      ]
+    },
+    {
+      "n": 21,
+      "title": "lungs land; two ink pins plant",
+      "peakFrame": 4245,
+      "world": "paper",
+      "hero": "lungs + ink pins (asthma, COPD)",
+      "supports": [
+        "COPD plate"
+      ],
+      "move": "assembling-spine",
+      "note": "the line prints on 'Dupixent'; the windpipe draws down, then the two lobes inflate and land on 'lungs.' (built, not flown in); the line retires as the asthma pin drops on 'asthma,'; the COPD pin plants on 'first biologic' on the opposite lobe; plates (the COPD one names Dupixent) sit off the lungs on leader lines; camera pulls back",
+      "camera": [
+        {
+          "cue": "first biologic",
+          "after": 133480
+        }
+      ],
+      "movers": [
+        {
+          "what": "line",
+          "cue": "Dupixent",
+          "after": 133480,
+          "durMs": 130
+        },
+        {
+          "what": "lungs build (windpipe draws, lobes inflate)",
+          "cue": "lungs.",
+          "after": 133480,
+          "durMs": 700
+        },
+        {
+          "what": "asthma pin",
+          "cue": "asthma,",
+          "after": 133480,
+          "durMs": 300
+        },
+        {
+          "what": "COPD pin",
+          "cue": "first biologic",
+          "after": 133480,
+          "durMs": 300
+        }
+      ]
+    },
+    {
+      "n": 22,
+      "title": "two red pins plant; the respiratory band closes",
+      "peakFrame": 4572,
+      "world": "ink",
+      "hero": "lungs + four pins (same seats)",
+      "supports": [
+        "Insmed tag",
+        "band + its quote label"
+      ],
+      "move": "NEW: band-closes-around",
+      "note": "S21 plates retire at the cut; two red pins plant on 'two' (mixed across both lobes) and share one red Insmed tag on 'diseases'; the band drops in from depth with the quote seated on its top stroke and lands ON 'respiratory' with a thump; camera pulls back so the band sits inside the safe area",
+      "camera": [
+        {
+          "cue": "respiratory",
+          "after": 142250
+        }
+      ],
+      "movers": [
+        {
+          "what": "red pin 1",
+          "cue": "two",
+          "after": 142250,
+          "durMs": 300
+        },
+        {
+          "what": "red pin 2",
+          "cue": "more",
+          "after": 142250,
+          "durMs": 300
+        },
+        {
+          "what": "Insmed tag",
+          "cue": "diseases",
+          "after": 142250,
+          "durMs": 130
+        },
+        {
+          "what": "band drops in from depth",
+          "cue": "respiratory",
+          "after": 142250,
+          "durMs": 450
+        }
+      ]
+    },
+    {
+      "n": 23,
+      "title": "the second leg slides in under the stand",
+      "peakFrame": 4878,
+      "world": "red",
+      "hero": "stand: 'Sanofi in the lungs' top on a Dupixent leg + Insmed leg",
+      "supports": [
+        "already selling plate (one plate, two lines)"
+      ],
+      "move": "NEW: second-leg-slides-in",
+      "note": "the slab-and-ink-leg stand falls on 'not'; the white Insmed leg slides in under it on 'second leg' (names printed on the legs' faces); one plate prints 'already selling' on 'already selling,' and its second line on 'revenue'; camera trucks with the sliding leg and stops as it lands",
+      "camera": [
+        {
+          "cue": "second leg",
+          "after": 152850
+        }
+      ],
+      "movers": [
+        {
+          "what": "stand lands",
+          "cue": "not",
+          "after": 152850,
+          "durMs": 600
+        },
+        {
+          "what": "second leg slides",
+          "cue": "second leg",
+          "after": 152850,
+          "durMs": 700
+        },
+        {
+          "what": "already selling plate",
+          "cue": "already selling,",
+          "after": 152850,
+          "durMs": 130
+        },
+        {
+          "what": "plate line 2",
+          "cue": "revenue",
+          "after": 152850,
+          "durMs": 200
+        }
+      ]
+    }
+  ]
+}

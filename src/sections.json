@@ -1,0 +1,32 @@
+[
+  {
+    "index": 0,
+    "title": "Still growing",
+    "firstBeat": 0
+  },
+  {
+    "index": 1,
+    "title": "The price",
+    "firstBeat": 4
+  },
+  {
+    "index": 2,
+    "title": "One pill",
+    "firstBeat": 6
+  },
+  {
+    "index": 3,
+    "title": "Two more",
+    "firstBeat": 11
+  },
+  {
+    "index": 4,
+    "title": "Our reading",
+    "firstBeat": 13
+  },
+  {
+    "index": 5,
+    "title": "The checkpoint",
+    "firstBeat": 16
+  }
+]

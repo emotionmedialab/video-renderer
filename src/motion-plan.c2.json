@@ -1,0 +1,255 @@
+{
+  "composition": "SanofiInsmed",
+  "chunk": 2,
+  "kit": [
+    "src/kit/si2.tsx"
+  ],
+  "scenes": [
+    {
+      "n": 5,
+      "title": "Insmed trades a share for $175 cash",
+      "peakFrame": 1245,
+      "world": "paper",
+      "hero": "Insmed HQ",
+      "supports": [
+        "share certificate → $175 / share cash bundle",
+        "drugmaker · New Jersey"
+      ],
+      "move": "NEW: certificate-swaps-for-cash",
+      "note": "the HQ lands on pay; a 1-share certificate slides up out of a roof slot on share; on cash it flies off left as the $175 / share bundle drops into its place; location line on drugmaker; camera pulls back on Insmed",
+      "camera": [
+        {
+          "cue": "for Insmed,",
+          "after": 35593
+        }
+      ],
+      "movers": [
+        {
+          "what": "HQ lands",
+          "cue": "pay",
+          "after": 35593,
+          "durMs": 600
+        },
+        {
+          "what": "certificate slides up",
+          "cue": "share,",
+          "after": 35593,
+          "durMs": 600
+        },
+        {
+          "what": "certificate off + bundle drops",
+          "cue": "cash,",
+          "after": 35593,
+          "durMs": 800
+        },
+        {
+          "what": "location line",
+          "cue": "drugmaker",
+          "after": 35593,
+          "durMs": 130
+        }
+      ]
+    },
+    {
+      "n": 6,
+      "title": "the red $41B block rises beside Nov 18",
+      "peakFrame": 1470,
+      "world": "ink",
+      "hero": "Nov 18 block + red $41B / +46% block",
+      "supports": [],
+      "move": "NEW: riser-rises-beside",
+      "note": "the grey Nov 18 share-price block lands on adds; the red block, 46% taller, rises out of the floor beside it on $41 with $41B on its face; +46% prints on its face on 46%; camera drifts on premium",
+      "camera": [
+        {
+          "cue": "premium",
+          "after": 42650
+        }
+      ],
+      "movers": [
+        {
+          "what": "grey block lands",
+          "cue": "adds",
+          "after": 42650,
+          "durMs": 600
+        },
+        {
+          "what": "red block rises",
+          "cue": "$41",
+          "after": 42650,
+          "durMs": 600
+        },
+        {
+          "what": "+46% prints",
+          "cue": "46%",
+          "after": 42650,
+          "durMs": 130
+        }
+      ]
+    },
+    {
+      "n": 7,
+      "title": "2027 unfolds, an ink fill runs the first half",
+      "peakFrame": 1605,
+      "world": "red",
+      "hero": "2027 calendar (12 month tiles)",
+      "supports": [
+        "expected close"
+      ],
+      "move": "NEW: calendar-unfolds",
+      "note": "the 2027 bar and twelve month tiles hinge up off the floor in one sweep on deal; expected close prints on expected; an ink fill runs across Jan–Jun on first half; a bracket under Jan–Jun carries expected close; camera settles centred",
+      "camera": [
+        {
+          "cue": "first half",
+          "after": 50060
+        }
+      ],
+      "movers": [
+        {
+          "what": "calendar unfolds",
+          "cue": "deal",
+          "after": 50060,
+          "durMs": 700
+        },
+        {
+          "what": "label",
+          "cue": "expected",
+          "after": 50060,
+          "durMs": 130
+        },
+        {
+          "what": "ink fill Jan–Jun",
+          "cue": "first half",
+          "after": 50060,
+          "durMs": 600
+        }
+      ]
+    },
+    {
+      "n": 8,
+      "title": "one tablet flies in from depth",
+      "peakFrame": 1770,
+      "world": "ink",
+      "hero": "Brinsupri tablet on a plinth",
+      "supports": [
+        "Brinsupri (brensocatib)"
+      ],
+      "move": "fall-and-squash",
+      "note": "the plinth drops on 'centre'; the tablet flies from deep z, turns once and lands with a squash on 'pill'; the name prints on 'Brinsupri'; camera pushes in",
+      "camera": [
+        {
+          "cue": "pill.",
+          "after": 54200
+        }
+      ],
+      "movers": [
+        {
+          "what": "plinth",
+          "cue": "centre",
+          "after": 54200,
+          "durMs": 600
+        },
+        {
+          "what": "tablet flies in",
+          "cue": "one",
+          "after": 54200,
+          "durMs": 640
+        },
+        {
+          "what": "name",
+          "cue": "Brinsupri,",
+          "after": 54200,
+          "durMs": 130
+        }
+      ]
+    },
+    {
+      "n": 9,
+      "title": "the airway grows",
+      "peakFrame": 1890,
+      "world": "paper",
+      "hero": "windpipe + two bronchi",
+      "supports": [
+        "Bronchiectasis",
+        "not caused by cystic fibrosis"
+      ],
+      "move": "NEW: airway-grows",
+      "note": "the windpipe grows down and splits into two bronchi on 'treats'; the red Bronchiectasis chip on its word; the qualifier on 'caused'; camera trucks",
+      "camera": [
+        {
+          "cue": "bronchiectasis",
+          "after": 59650
+        }
+      ],
+      "movers": [
+        {
+          "what": "airway grows",
+          "cue": "It treats",
+          "after": 59650,
+          "durMs": 700
+        },
+        {
+          "what": "chip",
+          "cue": "bronchiectasis",
+          "after": 59650,
+          "durMs": 130
+        },
+        {
+          "what": "qualifier",
+          "cue": "caused",
+          "after": 59650,
+          "durMs": 130
+        }
+      ]
+    },
+    {
+      "n": 10,
+      "title": "the branch widens; the bead runs the cycle once",
+      "peakFrame": 2100,
+      "world": "ink",
+      "hero": "infection → inflammation → damage ring",
+      "supports": [
+        "permanently widened"
+      ],
+      "move": "NEW: bead-runs-cycle",
+      "note": "S9 airway in its seat: the right bronchus swells to twice its width on widened (left stays normal); it retires up on cycle and the centred three-node ring lands; a bead runs infection → inflammation → lung damage once and stops; camera pushes in",
+      "camera": [
+        {
+          "cue": "cycle",
+          "after": 63800
+        }
+      ],
+      "movers": [
+        {
+          "what": "airway fades in (S9 seat)",
+          "cue": "airways",
+          "after": 63800,
+          "durMs": 520
+        },
+        {
+          "what": "right bronchus swells",
+          "cue": "widened",
+          "after": 63800,
+          "durMs": 600
+        },
+        {
+          "what": "airway retires",
+          "cue": "cycle",
+          "after": 63800,
+          "durMs": 400
+        },
+        {
+          "what": "bead leg 1",
+          "cue": "of infection,",
+          "after": 63800,
+          "durMs": 860
+        },
+        {
+          "what": "bead leg 2",
+          "cue": "inflammation and lung",
+          "after": 63800,
+          "durMs": 860
+        }
+      ]
+    }
+  ]
+}

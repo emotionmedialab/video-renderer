@@ -1,0 +1,101 @@
+{
+  "composition": "SanofiInsmed",
+  "chunk": 6,
+  "kit": [
+    "src/kit/si6.tsx"
+  ],
+  "scenes": [
+    {
+      "n": 24,
+      "title": "two sign-offs still to come",
+      "peakFrame": 5082,
+      "world": "ink",
+      "hero": "ballot box (front face + top surface with the slot), the YES ballot stuck halfway in",
+      "supports": [
+        "Two sign-offs still to come",
+        "regulators' document with a light wax seal hovering above it"
+      ],
+      "move": "fall-and-squash",
+      "big": true,
+      "note": "header prints on 'First,'; the ballot box falls and squashes on 'shareholders'; the red YES ballot drops on 'yes,' and hangs just above the slot (vote still to come); the regulators' document (folded corner, empty signature line) slides in behind and to the right on 'regulators'; a light scalloped seal arrives through depth to a hover above the page on 'US' (one overshoot, then still); camera trucks right to left with the arrivals",
+      "camera": [
+        {
+          "cue": "regulators",
+          "after": 163370
+        }
+      ],
+      "movers": [
+        {
+          "what": "header",
+          "cue": "First,",
+          "after": 163370,
+          "durMs": 130
+        },
+        {
+          "what": "box falls",
+          "cue": "shareholders",
+          "after": 163370,
+          "durMs": 600
+        },
+        {
+          "what": "ballot drops to hover above the slot",
+          "cue": "yes,",
+          "after": 163370,
+          "durMs": 380
+        },
+        {
+          "what": "document slides in",
+          "cue": "regulators",
+          "after": 163370,
+          "durMs": 600
+        },
+        {
+          "what": "seal arrives through depth to a hover",
+          "cue": "US",
+          "after": 166900,
+          "durMs": 500
+        }
+      ]
+    },
+    {
+      "n": 25,
+      "title": "the quarter block carries the $41B slab",
+      "peakFrame": 5418,
+      "world": "red",
+      "hero": "the S14 Jul–Sep 2026 $400.1M block (now ink, at S14's x) carrying a heavy $41B weight",
+      "supports": [
+        "solid stair treads rising",
+        "needs to keep climbing (on the first tread)"
+      ],
+      "move": "NEW: slab-lands-on-tower",
+      "big": true,
+      "note": "the Brinsupri $400.1M Jul–Sep 2026 block from S14 rises back on 'one number' (name on its face); the heavy white $41B weight lands on it on '$41', the block squashes and recovers square; three solid treads rise right from its baseline on 'keep climbing', the first carrying needs to keep climbing; camera cranes up and pushes in",
+      "camera": [
+        {
+          "cue": "keep climbing",
+          "after": 170340
+        }
+      ],
+      "movers": [
+        {
+          "what": "block rises",
+          "cue": "one number",
+          "after": 170340,
+          "durMs": 500
+        },
+        {
+          "what": "$41B weight lands",
+          "cue": "$41",
+          "after": 170340,
+          "durMs": 600
+        },
+        {
+          "what": "solid treads rise (staggered 260ms)",
+          "cue": "keep climbing",
+          "after": 170340,
+          "durMs": 920
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,183 @@
+{
+  "composition": "SanofiInsmed",
+  "chunk": 4,
+  "kit": [
+    "src/kit/si4.tsx"
+  ],
+  "scenes": [
+    {
+      "n": 16,
+      "title": "the Arikayce cup lands over X-ray footage and puffs once",
+      "peakFrame": 3309,
+      "world": "ink",
+      "hero": "Arikayce nebulizer handset (over chest X-ray footage, scrim)",
+      "supports": [
+        "Arikayce · inhaled antibiotic",
+        "MAC lung disease · hard-to-treat lung infection"
+      ],
+      "move": "NEW: cup-puffs",
+      "note": "Pexels chest X-ray footage (reframed) under the ink scrim; the handset (mouthpiece, reservoir, cord) drops on Arikayce with the name; one puff of mist rises from the mouthpiece on inhaled; the red disease plate prints on MAC; camera dollies in",
+      "camera": [
+        {
+          "cue": "inhaled",
+          "after": 103720
+        }
+      ],
+      "movers": [
+        {
+          "what": "cup lands + name",
+          "cue": "Arikayce,",
+          "after": 103720,
+          "durMs": 600
+        },
+        {
+          "what": "mist puff",
+          "cue": "inhaled",
+          "after": 103720,
+          "durMs": 1300
+        },
+        {
+          "what": "disease plate",
+          "cue": "MAC",
+          "after": 103720,
+          "durMs": 130
+        }
+      ]
+    },
+    {
+      "n": 17,
+      "title": "the cup fills past its 2024 line",
+      "peakFrame": 3474,
+      "world": "paper",
+      "hero": "the same handset, large, its reservoir filling red",
+      "supports": [
+        "2024 line + label",
+        "$433.8M · 2025 · +19% on 2024"
+      ],
+      "move": "NEW: fill-past-line",
+      "note": "the S16 handset rises in large; the 2024 line on its reservoir and label print on made; the red fill rises past the line to $433.8M on $433.8; +19% on 2024 prints on year; camera cranes up with the fill",
+      "camera": [
+        {
+          "cue": "$433.8",
+          "after": 110850
+        }
+      ],
+      "movers": [
+        {
+          "what": "2024 line",
+          "cue": "made",
+          "after": 110850,
+          "durMs": 130
+        },
+        {
+          "what": "fill rises",
+          "cue": "$433.8",
+          "after": 110850,
+          "durMs": 1400
+        },
+        {
+          "what": "+19% chip",
+          "cue": "year,",
+          "after": 110850,
+          "durMs": 130
+        }
+      ]
+    },
+    {
+      "n": 18,
+      "title": "the TPIP capsule travels through Phase gates into depth",
+      "peakFrame": 3651,
+      "world": "ink",
+      "hero": "three arch gates in depth (Phase 3 nearest, largest) + TPIP capsule",
+      "supports": [
+        "TPIP · inhaled · late-stage trials",
+        "pulmonary hypertension"
+      ],
+      "move": "walk-through-gates",
+      "note": "three arch gates rise on Then, Phase 1 far right, Phase 3 big in front; the name prints on TPIP; the capsule rides the centreline out of depth through Phase 1 and 2 on inhaled drug and stops in Phase 3 on trials (its lintel turns red); the disease plate prints on pulmonary; camera pushes in",
+      "camera": [
+        {
+          "cue": "inhaled drug",
+          "after": 116350
+        }
+      ],
+      "movers": [
+        {
+          "what": "gates rise",
+          "cue": "Then",
+          "after": 116350,
+          "durMs": 700
+        },
+        {
+          "what": "name",
+          "cue": "TPIP,",
+          "after": 116350,
+          "durMs": 130
+        },
+        {
+          "what": "capsule travels",
+          "cue": "inhaled drug",
+          "after": 116350,
+          "durMs": 1460
+        },
+        {
+          "what": "disease plate",
+          "cue": "pulmonary",
+          "after": 116350,
+          "durMs": 130
+        }
+      ]
+    },
+    {
+      "n": 19,
+      "title": "a dashed growth path draws beyond 2030",
+      "peakFrame": 3855,
+      "world": "red",
+      "hero": "axis with a dashed growth path after 2030",
+      "supports": [
+        "TPIP capsule · not approved",
+        "If the trials succeed · Sanofi: could drive growth after 2030"
+      ],
+      "move": "fall-and-squash",
+      "note": "the S18 capsule (ink half on red) falls and squashes onto its spot on approved; not approved prints under it on anywhere; the axis and its 2030 tick extend on if with If the trials succeed; Sanofi line prints on Sanofi; a dashed (hypothetical) path draws up from just above 2030 on growth; camera trucks with the path",
+      "camera": [
+        {
+          "cue": "growth",
+          "after": 122280
+        }
+      ],
+      "movers": [
+        {
+          "what": "capsule falls + squashes",
+          "cue": "approved",
+          "after": 122280,
+          "durMs": 600
+        },
+        {
+          "what": "not approved",
+          "cue": "anywhere,",
+          "after": 122280,
+          "durMs": 130
+        },
+        {
+          "what": "axis + 2030",
+          "cue": "if",
+          "after": 122280,
+          "durMs": 500
+        },
+        {
+          "what": "Sanofi line",
+          "cue": "Sanofi",
+          "after": 122280,
+          "durMs": 130
+        },
+        {
+          "what": "dashed path draws",
+          "cue": "growth",
+          "after": 122280,
+          "durMs": 800
+        }
+      ]
+    }
+  ]
+}

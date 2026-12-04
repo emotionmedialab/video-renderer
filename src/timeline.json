@@ -1,0 +1,3190 @@
+{
+  "durationMs": 186800,
+  "fps": 30,
+  "meta": {
+    "title": "Sanofi Buys Insmed for $41 Billion: The Post-Dupixent Bet",
+    "intro": "Its top drug is still growing. So why spend $41 billion?",
+    "cta": "This week's signal in The Catalyst Brief. Subscribe free… Signal over noise."
+  },
+  "sections": [
+    {
+      "index": 0,
+      "title": "Still growing",
+      "startMs": 70
+    },
+    {
+      "index": 1,
+      "title": "The price",
+      "startMs": 35593
+    },
+    {
+      "index": 2,
+      "title": "One pill",
+      "startMs": 54200
+    },
+    {
+      "index": 3,
+      "title": "Two more",
+      "startMs": 103720
+    },
+    {
+      "index": 4,
+      "title": "Our reading",
+      "startMs": 129100
+    },
+    {
+      "index": 5,
+      "title": "The checkpoint",
+      "startMs": 163370
+    }
+  ],
+  "beats": [
+    {
+      "index": 0,
+      "sectionIndex": 0,
+      "section": "Still growing",
+      "text": "Sanofi's best-selling medicine, Dupixent, brought in €5.7 billion in a single quarter this year. Sales were up almost 35%.",
+      "cue": null,
+      "startMs": 70,
+      "endMs": 10400
+    },
+    {
+      "index": 1,
+      "sectionIndex": 0,
+      "section": "Still growing",
+      "text": "So why is Sanofi paying $41 billion for somebody else's medicines?",
+      "cue": null,
+      "startMs": 10400,
+      "endMs": 15650
+    },
+    {
+      "index": 2,
+      "sectionIndex": 0,
+      "section": "Still growing",
+      "text": "Because Sanofi has already named the problem. Its chief executive, Belén Garijo, says the whole company is focused on life after Dupixent, over the next decade, as the drug heads toward losing its exclusivity.",
+      "cue": null,
+      "startMs": 15650,
+      "endMs": 28950
+    },
+    {
+      "index": 3,
+      "sectionIndex": 0,
+      "section": "Still growing",
+      "text": "Last quarter, close to four in every ten euros Sanofi made in sales came from that one drug.",
+      "cue": null,
+      "startMs": 28950,
+      "endMs": 35593
+    },
+    {
+      "index": 4,
+      "sectionIndex": 1,
+      "section": "The price",
+      "text": "Sanofi will pay $175 a share, in cash, for Insmed, a drugmaker based in New Jersey. That adds up to $41 billion, a 46% premium to Insmed's share price on November 18.",
+      "cue": null,
+      "startMs": 35593,
+      "endMs": 50060
+    },
+    {
+      "index": 5,
+      "sectionIndex": 1,
+      "section": "The price",
+      "text": "The deal is expected to close in the first half of 2027.",
+      "cue": null,
+      "startMs": 50060,
+      "endMs": 54200
+    },
+    {
+      "index": 6,
+      "sectionIndex": 2,
+      "section": "One pill",
+      "text": "At the centre of the deal is one pill. Brinsupri, or brensocatib.",
+      "cue": null,
+      "startMs": 54200,
+      "endMs": 59650
+    },
+    {
+      "index": 7,
+      "sectionIndex": 2,
+      "section": "One pill",
+      "text": "It treats bronchiectasis that isn't caused by cystic fibrosis. The airways become permanently widened and get stuck in a cycle of infection, inflammation and lung damage.",
+      "cue": null,
+      "startMs": 59650,
+      "endMs": 70600
+    },
+    {
+      "index": 8,
+      "sectionIndex": 2,
+      "section": "One pill",
+      "text": "Until August 2025, no medicine was approved for it. Brinsupri was the first, and the first of a new class of drugs, called DPP1 inhibitors, aimed at the inflammation that keeps the damage going.",
+      "cue": null,
+      "startMs": 70600,
+      "endMs": 83294
+    },
+    {
+      "index": 9,
+      "sectionIndex": 2,
+      "section": "One pill",
+      "text": "In the main trial, patients on it had about a fifth fewer flare-ups a year than on placebo.",
+      "cue": null,
+      "startMs": 83294,
+      "endMs": 88920
+    },
+    {
+      "index": 10,
+      "sectionIndex": 2,
+      "section": "One pill",
+      "text": "Since its launch, Brinsupri has brought in $1.09 billion. $400.1 million of that came in the third quarter alone. Insmed now expects $1.35 to $1.4 billion this year.",
+      "cue": null,
+      "startMs": 88920,
+      "endMs": 103720
+    },
+    {
+      "index": 11,
+      "sectionIndex": 3,
+      "section": "Two more",
+      "text": "Insmed also sells Arikayce, an inhaled antibiotic for a hard-to-treat lung infection called MAC lung disease. It made $433.8 million last year, up 19%.",
+      "cue": null,
+      "startMs": 103720,
+      "endMs": 116350
+    },
+    {
+      "index": 12,
+      "sectionIndex": 3,
+      "section": "Two more",
+      "text": "Then there is TPIP, an inhaled drug in late-stage trials for pulmonary hypertension. It is not approved anywhere, but if the trials succeed, Sanofi says it could drive growth after 2030.",
+      "cue": null,
+      "startMs": 116350,
+      "endMs": 129100
+    },
+    {
+      "index": 13,
+      "sectionIndex": 4,
+      "section": "Our reading",
+      "text": "We think this deal says more about Sanofi than about Insmed.",
+      "cue": null,
+      "startMs": 129100,
+      "endMs": 133480
+    },
+    {
+      "index": 14,
+      "sectionIndex": 4,
+      "section": "Our reading",
+      "text": "Dupixent already took Sanofi into the lungs. It treats asthma, and in 2024 it became the first biologic approved in the US for COPD. Insmed adds two more lung diseases where infection and inflammation keep doing harm. Sanofi itself says the deal broadens its presence in respiratory disease.",
+      "cue": null,
+      "startMs": 133480,
+      "endMs": 152850
+    },
+    {
+      "index": 15,
+      "sectionIndex": 4,
+      "section": "Our reading",
+      "text": "So this is not a replacement for Dupixent. It is a second leg in the same territory, bought already selling, so the revenue arrives before the exclusivity runs out.",
+      "cue": null,
+      "startMs": 152850,
+      "endMs": 163370
+    },
+    {
+      "index": 16,
+      "sectionIndex": 5,
+      "section": "The checkpoint",
+      "text": "First, Insmed's shareholders have to vote yes, and regulators in the US and elsewhere have to sign off.",
+      "cue": null,
+      "startMs": 163370,
+      "endMs": 170340
+    },
+    {
+      "index": 17,
+      "sectionIndex": 5,
+      "section": "The checkpoint",
+      "text": "After that, one number carries the deal: Brinsupri's quarterly sales. At $41 billion, Sanofi needs that launch to keep climbing well past its first year.",
+      "cue": null,
+      "startMs": 170340,
+      "endMs": 181800
+    },
+    {
+      "index": 18,
+      "sectionIndex": 5,
+      "section": "The checkpoint",
+      "text": "This week's signal in The Catalyst Brief. Subscribe free… Signal over noise.",
+      "cue": null,
+      "startMs": 181800,
+      "endMs": 186800
+    }
+  ],
+  "words": [
+    {
+      "raw": "Sanofi's",
+      "beat": 0,
+      "startMs": 70,
+      "endMs": 530
+    },
+    {
+      "raw": "best-selling",
+      "beat": 0,
+      "startMs": 530,
+      "endMs": 1330
+    },
+    {
+      "raw": "medicine,",
+      "beat": 0,
+      "startMs": 1330,
+      "endMs": 2000
+    },
+    {
+      "raw": "Dupixent,",
+      "beat": 0,
+      "startMs": 2000,
+      "endMs": 2870
+    },
+    {
+      "raw": "brought",
+      "beat": 0,
+      "startMs": 2870,
+      "endMs": 3370
+    },
+    {
+      "raw": "in",
+      "beat": 0,
+      "startMs": 3370,
+      "endMs": 3450
+    },
+    {
+      "raw": "€5.7",
+      "beat": 0,
+      "startMs": 3450,
+      "endMs": 4170
+    },
+    {
+      "raw": "billion",
+      "beat": 0,
+      "startMs": 4170,
+      "endMs": 5150
+    },
+    {
+      "raw": "in",
+      "beat": 0,
+      "startMs": 5150,
+      "endMs": 5370
+    },
+    {
+      "raw": "a",
+      "beat": 0,
+      "startMs": 5370,
+      "endMs": 5390
+    },
+    {
+      "raw": "single",
+      "beat": 0,
+      "startMs": 5390,
+      "endMs": 5920
+    },
+    {
+      "raw": "quarter",
+      "beat": 0,
+      "startMs": 5920,
+      "endMs": 6340
+    },
+    {
+      "raw": "this",
+      "beat": 0,
+      "startMs": 6340,
+      "endMs": 6619
+    },
+    {
+      "raw": "year.",
+      "beat": 0,
+      "startMs": 6619,
+      "endMs": 7680
+    },
+    {
+      "raw": "Sales",
+      "beat": 0,
+      "startMs": 7680,
+      "endMs": 8110
+    },
+    {
+      "raw": "were",
+      "beat": 0,
+      "startMs": 8110,
+      "endMs": 8350
+    },
+    {
+      "raw": "up",
+      "beat": 0,
+      "startMs": 8350,
+      "endMs": 8620
+    },
+    {
+      "raw": "almost",
+      "beat": 0,
+      "startMs": 8620,
+      "endMs": 9130
+    },
+    {
+      "raw": "35%.",
+      "beat": 0,
+      "startMs": 9130,
+      "endMs": 10400
+    },
+    {
+      "raw": "So",
+      "beat": 1,
+      "startMs": 10400,
+      "endMs": 10710
+    },
+    {
+      "raw": "why",
+      "beat": 1,
+      "startMs": 10710,
+      "endMs": 11000
+    },
+    {
+      "raw": "is",
+      "beat": 1,
+      "startMs": 11000,
+      "endMs": 11200
+    },
+    {
+      "raw": "Sanofi",
+      "beat": 1,
+      "startMs": 11200,
+      "endMs": 11640
+    },
+    {
+      "raw": "paying",
+      "beat": 1,
+      "startMs": 11640,
+      "endMs": 12140
+    },
+    {
+      "raw": "$41",
+      "beat": 1,
+      "startMs": 12140,
+      "endMs": 12720
+    },
+    {
+      "raw": "billion",
+      "beat": 1,
+      "startMs": 12720,
+      "endMs": 13140
+    },
+    {
+      "raw": "for",
+      "beat": 1,
+      "startMs": 13140,
+      "endMs": 13360
+    },
+    {
+      "raw": "somebody",
+      "beat": 1,
+      "startMs": 13360,
+      "endMs": 14020
+    },
+    {
+      "raw": "else's",
+      "beat": 1,
+      "startMs": 14020,
+      "endMs": 14620
+    },
+    {
+      "raw": "medicines?",
+      "beat": 1,
+      "startMs": 14620,
+      "endMs": 15650
+    },
+    {
+      "raw": "Because",
+      "beat": 2,
+      "startMs": 15650,
+      "endMs": 16380
+    },
+    {
+      "raw": "Sanofi",
+      "beat": 2,
+      "startMs": 16380,
+      "endMs": 16800
+    },
+    {
+      "raw": "has",
+      "beat": 2,
+      "startMs": 16800,
+      "endMs": 17010
+    },
+    {
+      "raw": "already",
+      "beat": 2,
+      "startMs": 17010,
+      "endMs": 17510
+    },
+    {
+      "raw": "named",
+      "beat": 2,
+      "startMs": 17510,
+      "endMs": 17870
+    },
+    {
+      "raw": "the",
+      "beat": 2,
+      "startMs": 17870,
+      "endMs": 18070
+    },
+    {
+      "raw": "problem.",
+      "beat": 2,
+      "startMs": 18070,
+      "endMs": 18700
+    },
+    {
+      "raw": "Its",
+      "beat": 2,
+      "startMs": 18700,
+      "endMs": 19070
+    },
+    {
+      "raw": "chief",
+      "beat": 2,
+      "startMs": 19070,
+      "endMs": 19420
+    },
+    {
+      "raw": "executive,",
+      "beat": 2,
+      "startMs": 19420,
+      "endMs": 20000
+    },
+    {
+      "raw": "Belén",
+      "beat": 2,
+      "startMs": 20000,
+      "endMs": 20570
+    },
+    {
+      "raw": "Garijo,",
+      "beat": 2,
+      "startMs": 20570,
+      "endMs": 21230
+    },
+    {
+      "raw": "says",
+      "beat": 2,
+      "startMs": 21230,
+      "endMs": 21380
+    },
+    {
+      "raw": "the",
+      "beat": 2,
+      "startMs": 21380,
+      "endMs": 21720
+    },
+    {
+      "raw": "whole",
+      "beat": 2,
+      "startMs": 21720,
+      "endMs": 21940
+    },
+    {
+      "raw": "company",
+      "beat": 2,
+      "startMs": 21940,
+      "endMs": 22420
+    },
+    {
+      "raw": "is",
+      "beat": 2,
+      "startMs": 22420,
+      "endMs": 22580
+    },
+    {
+      "raw": "focused",
+      "beat": 2,
+      "startMs": 22580,
+      "endMs": 23040
+    },
+    {
+      "raw": "on",
+      "beat": 2,
+      "startMs": 23040,
+      "endMs": 23180
+    },
+    {
+      "raw": "life",
+      "beat": 2,
+      "startMs": 23180,
+      "endMs": 23600
+    },
+    {
+      "raw": "after",
+      "beat": 2,
+      "startMs": 23600,
+      "endMs": 23900
+    },
+    {
+      "raw": "Dupixent,",
+      "beat": 2,
+      "startMs": 23900,
+      "endMs": 24740
+    },
+    {
+      "raw": "over",
+      "beat": 2,
+      "startMs": 24788,
+      "endMs": 25040
+    },
+    {
+      "raw": "the",
+      "beat": 2,
+      "startMs": 25040,
+      "endMs": 25250
+    },
+    {
+      "raw": "next",
+      "beat": 2,
+      "startMs": 25250,
+      "endMs": 25560
+    },
+    {
+      "raw": "decade,",
+      "beat": 2,
+      "startMs": 25560,
+      "endMs": 26010
+    },
+    {
+      "raw": "as",
+      "beat": 2,
+      "startMs": 26010,
+      "endMs": 26160
+    },
+    {
+      "raw": "the",
+      "beat": 2,
+      "startMs": 26160,
+      "endMs": 26380
+    },
+    {
+      "raw": "drug",
+      "beat": 2,
+      "startMs": 26380,
+      "endMs": 26680
+    },
+    {
+      "raw": "heads",
+      "beat": 2,
+      "startMs": 26680,
+      "endMs": 27050
+    },
+    {
+      "raw": "toward",
+      "beat": 2,
+      "startMs": 27050,
+      "endMs": 27500
+    },
+    {
+      "raw": "losing",
+      "beat": 2,
+      "startMs": 27500,
+      "endMs": 27950
+    },
+    {
+      "raw": "its",
+      "beat": 2,
+      "startMs": 27950,
+      "endMs": 28170
+    },
+    {
+      "raw": "exclusivity.",
+      "beat": 2,
+      "startMs": 28170,
+      "endMs": 28950
+    },
+    {
+      "raw": "Last",
+      "beat": 3,
+      "startMs": 28950,
+      "endMs": 29570
+    },
+    {
+      "raw": "quarter,",
+      "beat": 3,
+      "startMs": 29570,
+      "endMs": 29950
+    },
+    {
+      "raw": "close",
+      "beat": 3,
+      "startMs": 29950,
+      "endMs": 30650
+    },
+    {
+      "raw": "to",
+      "beat": 3,
+      "startMs": 30650,
+      "endMs": 30800
+    },
+    {
+      "raw": "four",
+      "beat": 3,
+      "startMs": 30800,
+      "endMs": 31030
+    },
+    {
+      "raw": "in",
+      "beat": 3,
+      "startMs": 31030,
+      "endMs": 31180
+    },
+    {
+      "raw": "every",
+      "beat": 3,
+      "startMs": 31180,
+      "endMs": 31570
+    },
+    {
+      "raw": "ten",
+      "beat": 3,
+      "startMs": 31570,
+      "endMs": 32030
+    },
+    {
+      "raw": "euros",
+      "beat": 3,
+      "startMs": 32030,
+      "endMs": 32420
+    },
+    {
+      "raw": "Sanofi",
+      "beat": 3,
+      "startMs": 32420,
+      "endMs": 32880
+    },
+    {
+      "raw": "made",
+      "beat": 3,
+      "startMs": 32880,
+      "endMs": 33190
+    },
+    {
+      "raw": "in",
+      "beat": 3,
+      "startMs": 33190,
+      "endMs": 33430
+    },
+    {
+      "raw": "sales",
+      "beat": 3,
+      "startMs": 33430,
+      "endMs": 33800
+    },
+    {
+      "raw": "came",
+      "beat": 3,
+      "startMs": 33800,
+      "endMs": 34040
+    },
+    {
+      "raw": "from",
+      "beat": 3,
+      "startMs": 34040,
+      "endMs": 34350
+    },
+    {
+      "raw": "that",
+      "beat": 3,
+      "startMs": 34350,
+      "endMs": 34660
+    },
+    {
+      "raw": "one",
+      "beat": 3,
+      "startMs": 34660,
+      "endMs": 34870
+    },
+    {
+      "raw": "drug.",
+      "beat": 3,
+      "startMs": 34870,
+      "endMs": 35520
+    },
+    {
+      "raw": "Sanofi",
+      "beat": 4,
+      "startMs": 35593,
+      "endMs": 36100
+    },
+    {
+      "raw": "will",
+      "beat": 4,
+      "startMs": 36100,
+      "endMs": 36490
+    },
+    {
+      "raw": "pay",
+      "beat": 4,
+      "startMs": 36490,
+      "endMs": 36780
+    },
+    {
+      "raw": "$175",
+      "beat": 4,
+      "startMs": 36780,
+      "endMs": 37800
+    },
+    {
+      "raw": "a",
+      "beat": 4,
+      "startMs": 37800,
+      "endMs": 37840
+    },
+    {
+      "raw": "share,",
+      "beat": 4,
+      "startMs": 37840,
+      "endMs": 38320
+    },
+    {
+      "raw": "in",
+      "beat": 4,
+      "startMs": 38320,
+      "endMs": 38520
+    },
+    {
+      "raw": "cash,",
+      "beat": 4,
+      "startMs": 38520,
+      "endMs": 38910
+    },
+    {
+      "raw": "for",
+      "beat": 4,
+      "startMs": 38910,
+      "endMs": 39200
+    },
+    {
+      "raw": "Insmed,",
+      "beat": 4,
+      "startMs": 39200,
+      "endMs": 39700
+    },
+    {
+      "raw": "a",
+      "beat": 4,
+      "startMs": 39700,
+      "endMs": 40050
+    },
+    {
+      "raw": "drugmaker",
+      "beat": 4,
+      "startMs": 40050,
+      "endMs": 40600
+    },
+    {
+      "raw": "based",
+      "beat": 4,
+      "startMs": 40600,
+      "endMs": 41410
+    },
+    {
+      "raw": "in",
+      "beat": 4,
+      "startMs": 41410,
+      "endMs": 41600
+    },
+    {
+      "raw": "New",
+      "beat": 4,
+      "startMs": 41600,
+      "endMs": 41890
+    },
+    {
+      "raw": "Jersey.",
+      "beat": 4,
+      "startMs": 41890,
+      "endMs": 42650
+    },
+    {
+      "raw": "That",
+      "beat": 4,
+      "startMs": 42650,
+      "endMs": 42980
+    },
+    {
+      "raw": "adds",
+      "beat": 4,
+      "startMs": 42980,
+      "endMs": 43080
+    },
+    {
+      "raw": "up",
+      "beat": 4,
+      "startMs": 43080,
+      "endMs": 43310
+    },
+    {
+      "raw": "to",
+      "beat": 4,
+      "startMs": 43310,
+      "endMs": 43420
+    },
+    {
+      "raw": "$41",
+      "beat": 4,
+      "startMs": 43420,
+      "endMs": 44020
+    },
+    {
+      "raw": "billion,",
+      "beat": 4,
+      "startMs": 44020,
+      "endMs": 44800
+    },
+    {
+      "raw": "a",
+      "beat": 4,
+      "startMs": 44800,
+      "endMs": 44880
+    },
+    {
+      "raw": "46%",
+      "beat": 4,
+      "startMs": 44880,
+      "endMs": 45500
+    },
+    {
+      "raw": "premium",
+      "beat": 4,
+      "startMs": 45500,
+      "endMs": 46770
+    },
+    {
+      "raw": "to",
+      "beat": 4,
+      "startMs": 46770,
+      "endMs": 46790
+    },
+    {
+      "raw": "Insmed's",
+      "beat": 4,
+      "startMs": 46790,
+      "endMs": 47490
+    },
+    {
+      "raw": "share",
+      "beat": 4,
+      "startMs": 47490,
+      "endMs": 47900
+    },
+    {
+      "raw": "price",
+      "beat": 4,
+      "startMs": 47900,
+      "endMs": 48330
+    },
+    {
+      "raw": "on",
+      "beat": 4,
+      "startMs": 48330,
+      "endMs": 48500
+    },
+    {
+      "raw": "November",
+      "beat": 4,
+      "startMs": 48500,
+      "endMs": 49190
+    },
+    {
+      "raw": "18.",
+      "beat": 4,
+      "startMs": 49190,
+      "endMs": 50060
+    },
+    {
+      "raw": "The",
+      "beat": 5,
+      "startMs": 50060,
+      "endMs": 50290
+    },
+    {
+      "raw": "deal",
+      "beat": 5,
+      "startMs": 50290,
+      "endMs": 50590
+    },
+    {
+      "raw": "is",
+      "beat": 5,
+      "startMs": 50590,
+      "endMs": 50740
+    },
+    {
+      "raw": "expected",
+      "beat": 5,
+      "startMs": 50740,
+      "endMs": 51350
+    },
+    {
+      "raw": "to",
+      "beat": 5,
+      "startMs": 51350,
+      "endMs": 51490
+    },
+    {
+      "raw": "close",
+      "beat": 5,
+      "startMs": 51490,
+      "endMs": 51890
+    },
+    {
+      "raw": "in",
+      "beat": 5,
+      "startMs": 51890,
+      "endMs": 52030
+    },
+    {
+      "raw": "the",
+      "beat": 5,
+      "startMs": 52030,
+      "endMs": 52260
+    },
+    {
+      "raw": "first",
+      "beat": 5,
+      "startMs": 52260,
+      "endMs": 52650
+    },
+    {
+      "raw": "half",
+      "beat": 5,
+      "startMs": 52650,
+      "endMs": 52970
+    },
+    {
+      "raw": "of",
+      "beat": 5,
+      "startMs": 52970,
+      "endMs": 53090
+    },
+    {
+      "raw": "2027.",
+      "beat": 5,
+      "startMs": 53090,
+      "endMs": 54200
+    },
+    {
+      "raw": "At",
+      "beat": 6,
+      "startMs": 54200,
+      "endMs": 54500
+    },
+    {
+      "raw": "the",
+      "beat": 6,
+      "startMs": 54500,
+      "endMs": 54780
+    },
+    {
+      "raw": "centre",
+      "beat": 6,
+      "startMs": 54780,
+      "endMs": 55340
+    },
+    {
+      "raw": "of",
+      "beat": 6,
+      "startMs": 55340,
+      "endMs": 55560
+    },
+    {
+      "raw": "the",
+      "beat": 6,
+      "startMs": 55565,
+      "endMs": 55800
+    },
+    {
+      "raw": "deal",
+      "beat": 6,
+      "startMs": 55800,
+      "endMs": 56170
+    },
+    {
+      "raw": "is",
+      "beat": 6,
+      "startMs": 56170,
+      "endMs": 56350
+    },
+    {
+      "raw": "one",
+      "beat": 6,
+      "startMs": 56350,
+      "endMs": 56980
+    },
+    {
+      "raw": "pill.",
+      "beat": 6,
+      "startMs": 56991,
+      "endMs": 57180
+    },
+    {
+      "raw": "Brinsupri,",
+      "beat": 6,
+      "startMs": 57180,
+      "endMs": 58180
+    },
+    {
+      "raw": "or",
+      "beat": 6,
+      "startMs": 58450,
+      "endMs": 58450
+    },
+    {
+      "raw": "brensocatib.",
+      "beat": 6,
+      "startMs": 58650,
+      "endMs": 59650
+    },
+    {
+      "raw": "It",
+      "beat": 7,
+      "startMs": 59650,
+      "endMs": 59870
+    },
+    {
+      "raw": "treats",
+      "beat": 7,
+      "startMs": 59870,
+      "endMs": 60210
+    },
+    {
+      "raw": "bronchiectasis",
+      "beat": 7,
+      "startMs": 60210,
+      "endMs": 61000
+    },
+    {
+      "raw": "that",
+      "beat": 7,
+      "startMs": 61000,
+      "endMs": 61320
+    },
+    {
+      "raw": "isn't",
+      "beat": 7,
+      "startMs": 61374,
+      "endMs": 61730
+    },
+    {
+      "raw": "caused",
+      "beat": 7,
+      "startMs": 61730,
+      "endMs": 62210
+    },
+    {
+      "raw": "by",
+      "beat": 7,
+      "startMs": 62210,
+      "endMs": 62360
+    },
+    {
+      "raw": "cystic",
+      "beat": 7,
+      "startMs": 62360,
+      "endMs": 62860
+    },
+    {
+      "raw": "fibrosis.",
+      "beat": 7,
+      "startMs": 62860,
+      "endMs": 63800
+    },
+    {
+      "raw": "The",
+      "beat": 7,
+      "startMs": 63800,
+      "endMs": 63980
+    },
+    {
+      "raw": "airways",
+      "beat": 7,
+      "startMs": 63980,
+      "endMs": 64390
+    },
+    {
+      "raw": "become",
+      "beat": 7,
+      "startMs": 64390,
+      "endMs": 64840
+    },
+    {
+      "raw": "permanently",
+      "beat": 7,
+      "startMs": 64840,
+      "endMs": 65400
+    },
+    {
+      "raw": "widened",
+      "beat": 7,
+      "startMs": 65400,
+      "endMs": 65930
+    },
+    {
+      "raw": "and",
+      "beat": 7,
+      "startMs": 65933,
+      "endMs": 66020
+    },
+    {
+      "raw": "get",
+      "beat": 7,
+      "startMs": 66020,
+      "endMs": 66220
+    },
+    {
+      "raw": "stuck",
+      "beat": 7,
+      "startMs": 66220,
+      "endMs": 66620
+    },
+    {
+      "raw": "in",
+      "beat": 7,
+      "startMs": 66620,
+      "endMs": 66680
+    },
+    {
+      "raw": "a",
+      "beat": 7,
+      "startMs": 66680,
+      "endMs": 66760
+    },
+    {
+      "raw": "cycle",
+      "beat": 7,
+      "startMs": 66760,
+      "endMs": 67160
+    },
+    {
+      "raw": "of",
+      "beat": 7,
+      "startMs": 67160,
+      "endMs": 67320
+    },
+    {
+      "raw": "infection,",
+      "beat": 7,
+      "startMs": 67320,
+      "endMs": 68180
+    },
+    {
+      "raw": "inflammation",
+      "beat": 7,
+      "startMs": 68180,
+      "endMs": 69280
+    },
+    {
+      "raw": "and",
+      "beat": 7,
+      "startMs": 69280,
+      "endMs": 69510
+    },
+    {
+      "raw": "lung",
+      "beat": 7,
+      "startMs": 69510,
+      "endMs": 69840
+    },
+    {
+      "raw": "damage.",
+      "beat": 7,
+      "startMs": 69840,
+      "endMs": 70600
+    },
+    {
+      "raw": "Until",
+      "beat": 8,
+      "startMs": 70600,
+      "endMs": 70950
+    },
+    {
+      "raw": "August",
+      "beat": 8,
+      "startMs": 70950,
+      "endMs": 71370
+    },
+    {
+      "raw": "2025,",
+      "beat": 8,
+      "startMs": 71370,
+      "endMs": 72360
+    },
+    {
+      "raw": "no",
+      "beat": 8,
+      "startMs": 72360,
+      "endMs": 72500
+    },
+    {
+      "raw": "medicine",
+      "beat": 8,
+      "startMs": 72500,
+      "endMs": 73060
+    },
+    {
+      "raw": "was",
+      "beat": 8,
+      "startMs": 73060,
+      "endMs": 73260
+    },
+    {
+      "raw": "approved",
+      "beat": 8,
+      "startMs": 73260,
+      "endMs": 73600
+    },
+    {
+      "raw": "for",
+      "beat": 8,
+      "startMs": 73600,
+      "endMs": 73750
+    },
+    {
+      "raw": "it.",
+      "beat": 8,
+      "startMs": 73750,
+      "endMs": 74350
+    },
+    {
+      "raw": "Brinsupri",
+      "beat": 8,
+      "startMs": 74350,
+      "endMs": 75020
+    },
+    {
+      "raw": "was",
+      "beat": 8,
+      "startMs": 75020,
+      "endMs": 75220
+    },
+    {
+      "raw": "the",
+      "beat": 8,
+      "startMs": 75220,
+      "endMs": 75420
+    },
+    {
+      "raw": "first,",
+      "beat": 8,
+      "startMs": 75420,
+      "endMs": 76050
+    },
+    {
+      "raw": "and",
+      "beat": 8,
+      "startMs": 76057,
+      "endMs": 76080
+    },
+    {
+      "raw": "the",
+      "beat": 8,
+      "startMs": 76080,
+      "endMs": 76360
+    },
+    {
+      "raw": "first",
+      "beat": 8,
+      "startMs": 76360,
+      "endMs": 76640
+    },
+    {
+      "raw": "of",
+      "beat": 8,
+      "startMs": 76640,
+      "endMs": 76780
+    },
+    {
+      "raw": "a",
+      "beat": 8,
+      "startMs": 76780,
+      "endMs": 76850
+    },
+    {
+      "raw": "new",
+      "beat": 8,
+      "startMs": 76850,
+      "endMs": 77060
+    },
+    {
+      "raw": "class",
+      "beat": 8,
+      "startMs": 77060,
+      "endMs": 77420
+    },
+    {
+      "raw": "of",
+      "beat": 8,
+      "startMs": 77420,
+      "endMs": 77550
+    },
+    {
+      "raw": "drugs,",
+      "beat": 8,
+      "startMs": 77550,
+      "endMs": 77900
+    },
+    {
+      "raw": "called",
+      "beat": 8,
+      "startMs": 77900,
+      "endMs": 78200
+    },
+    {
+      "raw": "DPP1",
+      "beat": 8,
+      "startMs": 78200,
+      "endMs": 78810
+    },
+    {
+      "raw": "inhibitors,",
+      "beat": 8,
+      "startMs": 78810,
+      "endMs": 79520
+    },
+    {
+      "raw": "aimed",
+      "beat": 8,
+      "startMs": 79520,
+      "endMs": 79870
+    },
+    {
+      "raw": "at",
+      "beat": 8,
+      "startMs": 79870,
+      "endMs": 80220
+    },
+    {
+      "raw": "the",
+      "beat": 8,
+      "startMs": 80254,
+      "endMs": 80254
+    },
+    {
+      "raw": "inflammation",
+      "beat": 8,
+      "startMs": 80662,
+      "endMs": 81070
+    },
+    {
+      "raw": "that",
+      "beat": 8,
+      "startMs": 81070,
+      "endMs": 81350
+    },
+    {
+      "raw": "keeps",
+      "beat": 8,
+      "startMs": 81350,
+      "endMs": 81700
+    },
+    {
+      "raw": "the",
+      "beat": 8,
+      "startMs": 81700,
+      "endMs": 81910
+    },
+    {
+      "raw": "damage",
+      "beat": 8,
+      "startMs": 81910,
+      "endMs": 82400
+    },
+    {
+      "raw": "going.",
+      "beat": 8,
+      "startMs": 82400,
+      "endMs": 82860
+    },
+    {
+      "raw": "In",
+      "beat": 9,
+      "startMs": 83294,
+      "endMs": 83294
+    },
+    {
+      "raw": "the",
+      "beat": 9,
+      "startMs": 83386,
+      "endMs": 83386
+    },
+    {
+      "raw": "main",
+      "beat": 9,
+      "startMs": 83478,
+      "endMs": 83570
+    },
+    {
+      "raw": "trial,",
+      "beat": 9,
+      "startMs": 83570,
+      "endMs": 84040
+    },
+    {
+      "raw": "patients",
+      "beat": 9,
+      "startMs": 84040,
+      "endMs": 84400
+    },
+    {
+      "raw": "on",
+      "beat": 9,
+      "startMs": 84400,
+      "endMs": 84730
+    },
+    {
+      "raw": "it",
+      "beat": 9,
+      "startMs": 84730,
+      "endMs": 84870
+    },
+    {
+      "raw": "had",
+      "beat": 9,
+      "startMs": 84870,
+      "endMs": 85100
+    },
+    {
+      "raw": "about",
+      "beat": 9,
+      "startMs": 85100,
+      "endMs": 85480
+    },
+    {
+      "raw": "a",
+      "beat": 9,
+      "startMs": 85480,
+      "endMs": 85550
+    },
+    {
+      "raw": "fifth",
+      "beat": 9,
+      "startMs": 85550,
+      "endMs": 86150
+    },
+    {
+      "raw": "fewer",
+      "beat": 9,
+      "startMs": 86150,
+      "endMs": 86250
+    },
+    {
+      "raw": "flare-ups",
+      "beat": 9,
+      "startMs": 86250,
+      "endMs": 86860
+    },
+    {
+      "raw": "a",
+      "beat": 9,
+      "startMs": 86860,
+      "endMs": 86950
+    },
+    {
+      "raw": "year",
+      "beat": 9,
+      "startMs": 86950,
+      "endMs": 87230
+    },
+    {
+      "raw": "than",
+      "beat": 9,
+      "startMs": 87230,
+      "endMs": 87520
+    },
+    {
+      "raw": "on",
+      "beat": 9,
+      "startMs": 87520,
+      "endMs": 87740
+    },
+    {
+      "raw": "placebo.",
+      "beat": 9,
+      "startMs": 87740,
+      "endMs": 88920
+    },
+    {
+      "raw": "Since",
+      "beat": 10,
+      "startMs": 88920,
+      "endMs": 89250
+    },
+    {
+      "raw": "its",
+      "beat": 10,
+      "startMs": 89250,
+      "endMs": 89400
+    },
+    {
+      "raw": "launch,",
+      "beat": 10,
+      "startMs": 89400,
+      "endMs": 89880
+    },
+    {
+      "raw": "Brinsupri",
+      "beat": 10,
+      "startMs": 89880,
+      "endMs": 90420
+    },
+    {
+      "raw": "has",
+      "beat": 10,
+      "startMs": 90420,
+      "endMs": 90600
+    },
+    {
+      "raw": "brought",
+      "beat": 10,
+      "startMs": 90600,
+      "endMs": 91030
+    },
+    {
+      "raw": "in",
+      "beat": 10,
+      "startMs": 91030,
+      "endMs": 91220
+    },
+    {
+      "raw": "$1.09",
+      "beat": 10,
+      "startMs": 91220,
+      "endMs": 92600
+    },
+    {
+      "raw": "billion.",
+      "beat": 10,
+      "startMs": 92600,
+      "endMs": 93910
+    },
+    {
+      "raw": "$400.1",
+      "beat": 10,
+      "startMs": 93910,
+      "endMs": 95030
+    },
+    {
+      "raw": "million",
+      "beat": 10,
+      "startMs": 95030,
+      "endMs": 95600
+    },
+    {
+      "raw": "of",
+      "beat": 10,
+      "startMs": 95600,
+      "endMs": 95720
+    },
+    {
+      "raw": "that",
+      "beat": 10,
+      "startMs": 95720,
+      "endMs": 96120
+    },
+    {
+      "raw": "came",
+      "beat": 10,
+      "startMs": 96120,
+      "endMs": 96300
+    },
+    {
+      "raw": "in",
+      "beat": 10,
+      "startMs": 96300,
+      "endMs": 96440
+    },
+    {
+      "raw": "the",
+      "beat": 10,
+      "startMs": 96440,
+      "endMs": 96660
+    },
+    {
+      "raw": "third",
+      "beat": 10,
+      "startMs": 96660,
+      "endMs": 97020
+    },
+    {
+      "raw": "quarter",
+      "beat": 10,
+      "startMs": 97020,
+      "endMs": 97530
+    },
+    {
+      "raw": "alone.",
+      "beat": 10,
+      "startMs": 97530,
+      "endMs": 98160
+    },
+    {
+      "raw": "Insmed",
+      "beat": 10,
+      "startMs": 98164,
+      "endMs": 98710
+    },
+    {
+      "raw": "now",
+      "beat": 10,
+      "startMs": 98710,
+      "endMs": 98990
+    },
+    {
+      "raw": "expects",
+      "beat": 10,
+      "startMs": 98990,
+      "endMs": 99640
+    },
+    {
+      "raw": "$1.35",
+      "beat": 10,
+      "startMs": 99640,
+      "endMs": 100850
+    },
+    {
+      "raw": "to",
+      "beat": 10,
+      "startMs": 100850,
+      "endMs": 101090
+    },
+    {
+      "raw": "$1.4",
+      "beat": 10,
+      "startMs": 101090,
+      "endMs": 101960
+    },
+    {
+      "raw": "billion",
+      "beat": 10,
+      "startMs": 101960,
+      "endMs": 102610
+    },
+    {
+      "raw": "this",
+      "beat": 10,
+      "startMs": 102610,
+      "endMs": 102827
+    },
+    {
+      "raw": "year.",
+      "beat": 10,
+      "startMs": 102827,
+      "endMs": 103720
+    },
+    {
+      "raw": "Insmed",
+      "beat": 11,
+      "startMs": 103720,
+      "endMs": 104170
+    },
+    {
+      "raw": "also",
+      "beat": 11,
+      "startMs": 104170,
+      "endMs": 104380
+    },
+    {
+      "raw": "sells",
+      "beat": 11,
+      "startMs": 104380,
+      "endMs": 104720
+    },
+    {
+      "raw": "Arikayce,",
+      "beat": 11,
+      "startMs": 104720,
+      "endMs": 105380
+    },
+    {
+      "raw": "an",
+      "beat": 11,
+      "startMs": 105380,
+      "endMs": 105510
+    },
+    {
+      "raw": "inhaled",
+      "beat": 11,
+      "startMs": 105510,
+      "endMs": 105980
+    },
+    {
+      "raw": "antibiotic",
+      "beat": 11,
+      "startMs": 105980,
+      "endMs": 106660
+    },
+    {
+      "raw": "for",
+      "beat": 11,
+      "startMs": 106660,
+      "endMs": 106860
+    },
+    {
+      "raw": "a",
+      "beat": 11,
+      "startMs": 106860,
+      "endMs": 106920
+    },
+    {
+      "raw": "hard-to-treat",
+      "beat": 11,
+      "startMs": 106920,
+      "endMs": 107800
+    },
+    {
+      "raw": "lung",
+      "beat": 11,
+      "startMs": 107800,
+      "endMs": 108040
+    },
+    {
+      "raw": "infection",
+      "beat": 11,
+      "startMs": 108040,
+      "endMs": 108650
+    },
+    {
+      "raw": "called",
+      "beat": 11,
+      "startMs": 108650,
+      "endMs": 109200
+    },
+    {
+      "raw": "MAC",
+      "beat": 11,
+      "startMs": 109230,
+      "endMs": 109580
+    },
+    {
+      "raw": "lung",
+      "beat": 11,
+      "startMs": 109580,
+      "endMs": 109950
+    },
+    {
+      "raw": "disease.",
+      "beat": 11,
+      "startMs": 109950,
+      "endMs": 110850
+    },
+    {
+      "raw": "It",
+      "beat": 11,
+      "startMs": 110850,
+      "endMs": 111370
+    },
+    {
+      "raw": "made",
+      "beat": 11,
+      "startMs": 111370,
+      "endMs": 111670
+    },
+    {
+      "raw": "$433.8",
+      "beat": 11,
+      "startMs": 111670,
+      "endMs": 113400
+    },
+    {
+      "raw": "million",
+      "beat": 11,
+      "startMs": 113400,
+      "endMs": 114160
+    },
+    {
+      "raw": "last",
+      "beat": 11,
+      "startMs": 114160,
+      "endMs": 114610
+    },
+    {
+      "raw": "year,",
+      "beat": 11,
+      "startMs": 114611,
+      "endMs": 115230
+    },
+    {
+      "raw": "up",
+      "beat": 11,
+      "startMs": 115230,
+      "endMs": 115440
+    },
+    {
+      "raw": "19%.",
+      "beat": 11,
+      "startMs": 115440,
+      "endMs": 116350
+    },
+    {
+      "raw": "Then",
+      "beat": 12,
+      "startMs": 116350,
+      "endMs": 116940
+    },
+    {
+      "raw": "there",
+      "beat": 12,
+      "startMs": 116940,
+      "endMs": 117340
+    },
+    {
+      "raw": "is",
+      "beat": 12,
+      "startMs": 117340,
+      "endMs": 117460
+    },
+    {
+      "raw": "TPIP,",
+      "beat": 12,
+      "startMs": 117460,
+      "endMs": 117910
+    },
+    {
+      "raw": "an",
+      "beat": 12,
+      "startMs": 117910,
+      "endMs": 118280
+    },
+    {
+      "raw": "inhaled",
+      "beat": 12,
+      "startMs": 118311,
+      "endMs": 118600
+    },
+    {
+      "raw": "drug",
+      "beat": 12,
+      "startMs": 118600,
+      "endMs": 118930
+    },
+    {
+      "raw": "in",
+      "beat": 12,
+      "startMs": 118930,
+      "endMs": 119030
+    },
+    {
+      "raw": "late-stage",
+      "beat": 12,
+      "startMs": 119030,
+      "endMs": 119770
+    },
+    {
+      "raw": "trials",
+      "beat": 12,
+      "startMs": 119770,
+      "endMs": 120220
+    },
+    {
+      "raw": "for",
+      "beat": 12,
+      "startMs": 120220,
+      "endMs": 120450
+    },
+    {
+      "raw": "pulmonary",
+      "beat": 12,
+      "startMs": 120450,
+      "endMs": 121100
+    },
+    {
+      "raw": "hypertension.",
+      "beat": 12,
+      "startMs": 121100,
+      "endMs": 122280
+    },
+    {
+      "raw": "It",
+      "beat": 12,
+      "startMs": 122280,
+      "endMs": 122370
+    },
+    {
+      "raw": "is",
+      "beat": 12,
+      "startMs": 122370,
+      "endMs": 122460
+    },
+    {
+      "raw": "not",
+      "beat": 12,
+      "startMs": 122460,
+      "endMs": 122600
+    },
+    {
+      "raw": "approved",
+      "beat": 12,
+      "startMs": 122600,
+      "endMs": 123190
+    },
+    {
+      "raw": "anywhere,",
+      "beat": 12,
+      "startMs": 123190,
+      "endMs": 123800
+    },
+    {
+      "raw": "but",
+      "beat": 12,
+      "startMs": 123800,
+      "endMs": 124140
+    },
+    {
+      "raw": "if",
+      "beat": 12,
+      "startMs": 124140,
+      "endMs": 124280
+    },
+    {
+      "raw": "the",
+      "beat": 12,
+      "startMs": 124280,
+      "endMs": 124500
+    },
+    {
+      "raw": "trials",
+      "beat": 12,
+      "startMs": 124500,
+      "endMs": 124930
+    },
+    {
+      "raw": "succeed,",
+      "beat": 12,
+      "startMs": 124930,
+      "endMs": 125450
+    },
+    {
+      "raw": "Sanofi",
+      "beat": 12,
+      "startMs": 125450,
+      "endMs": 126030
+    },
+    {
+      "raw": "says",
+      "beat": 12,
+      "startMs": 126030,
+      "endMs": 126320
+    },
+    {
+      "raw": "it",
+      "beat": 12,
+      "startMs": 126320,
+      "endMs": 126530
+    },
+    {
+      "raw": "could",
+      "beat": 12,
+      "startMs": 126530,
+      "endMs": 126830
+    },
+    {
+      "raw": "drive",
+      "beat": 12,
+      "startMs": 126830,
+      "endMs": 127200
+    },
+    {
+      "raw": "growth",
+      "beat": 12,
+      "startMs": 127200,
+      "endMs": 127630
+    },
+    {
+      "raw": "after",
+      "beat": 12,
+      "startMs": 127630,
+      "endMs": 128010
+    },
+    {
+      "raw": "2030.",
+      "beat": 12,
+      "startMs": 128010,
+      "endMs": 129100
+    },
+    {
+      "raw": "We",
+      "beat": 13,
+      "startMs": 129100,
+      "endMs": 129360
+    },
+    {
+      "raw": "think",
+      "beat": 13,
+      "startMs": 129360,
+      "endMs": 129760
+    },
+    {
+      "raw": "this",
+      "beat": 13,
+      "startMs": 129760,
+      "endMs": 130070
+    },
+    {
+      "raw": "deal",
+      "beat": 13,
+      "startMs": 130070,
+      "endMs": 130390
+    },
+    {
+      "raw": "says",
+      "beat": 13,
+      "startMs": 130390,
+      "endMs": 130710
+    },
+    {
+      "raw": "more",
+      "beat": 13,
+      "startMs": 130710,
+      "endMs": 131030
+    },
+    {
+      "raw": "about",
+      "beat": 13,
+      "startMs": 131030,
+      "endMs": 131420
+    },
+    {
+      "raw": "Sanofi",
+      "beat": 13,
+      "startMs": 131420,
+      "endMs": 131900
+    },
+    {
+      "raw": "than",
+      "beat": 13,
+      "startMs": 131900,
+      "endMs": 132210
+    },
+    {
+      "raw": "about",
+      "beat": 13,
+      "startMs": 132210,
+      "endMs": 132329
+    },
+    {
+      "raw": "Insmed.",
+      "beat": 13,
+      "startMs": 132329,
+      "endMs": 133360
+    },
+    {
+      "raw": "Dupixent",
+      "beat": 14,
+      "startMs": 133480,
+      "endMs": 133740
+    },
+    {
+      "raw": "already",
+      "beat": 14,
+      "startMs": 133740,
+      "endMs": 134200
+    },
+    {
+      "raw": "took",
+      "beat": 14,
+      "startMs": 134200,
+      "endMs": 134530
+    },
+    {
+      "raw": "Sanofi",
+      "beat": 14,
+      "startMs": 134530,
+      "endMs": 134850
+    },
+    {
+      "raw": "into",
+      "beat": 14,
+      "startMs": 134850,
+      "endMs": 135110
+    },
+    {
+      "raw": "the",
+      "beat": 14,
+      "startMs": 135110,
+      "endMs": 135310
+    },
+    {
+      "raw": "lungs.",
+      "beat": 14,
+      "startMs": 135310,
+      "endMs": 135860
+    },
+    {
+      "raw": "It",
+      "beat": 14,
+      "startMs": 135863,
+      "endMs": 136000
+    },
+    {
+      "raw": "treats",
+      "beat": 14,
+      "startMs": 136000,
+      "endMs": 136370
+    },
+    {
+      "raw": "asthma,",
+      "beat": 14,
+      "startMs": 136370,
+      "endMs": 137070
+    },
+    {
+      "raw": "and",
+      "beat": 14,
+      "startMs": 137079,
+      "endMs": 137080
+    },
+    {
+      "raw": "in",
+      "beat": 14,
+      "startMs": 137080,
+      "endMs": 137200
+    },
+    {
+      "raw": "2024",
+      "beat": 14,
+      "startMs": 137200,
+      "endMs": 138120
+    },
+    {
+      "raw": "it",
+      "beat": 14,
+      "startMs": 138120,
+      "endMs": 138370
+    },
+    {
+      "raw": "became",
+      "beat": 14,
+      "startMs": 138372,
+      "endMs": 138760
+    },
+    {
+      "raw": "the",
+      "beat": 14,
+      "startMs": 138760,
+      "endMs": 138860
+    },
+    {
+      "raw": "first",
+      "beat": 14,
+      "startMs": 138860,
+      "endMs": 139360
+    },
+    {
+      "raw": "biologic",
+      "beat": 14,
+      "startMs": 139360,
+      "endMs": 140140
+    },
+    {
+      "raw": "approved",
+      "beat": 14,
+      "startMs": 140140,
+      "endMs": 140790
+    },
+    {
+      "raw": "in",
+      "beat": 14,
+      "startMs": 140790,
+      "endMs": 140950
+    },
+    {
+      "raw": "the",
+      "beat": 14,
+      "startMs": 140950,
+      "endMs": 141240
+    },
+    {
+      "raw": "US",
+      "beat": 14,
+      "startMs": 141240,
+      "endMs": 141420
+    },
+    {
+      "raw": "for",
+      "beat": 14,
+      "startMs": 141420,
+      "endMs": 141690
+    },
+    {
+      "raw": "COPD.",
+      "beat": 14,
+      "startMs": 141690,
+      "endMs": 142250
+    },
+    {
+      "raw": "Insmed",
+      "beat": 14,
+      "startMs": 142250,
+      "endMs": 142830
+    },
+    {
+      "raw": "adds",
+      "beat": 14,
+      "startMs": 142830,
+      "endMs": 143060
+    },
+    {
+      "raw": "two",
+      "beat": 14,
+      "startMs": 143060,
+      "endMs": 143260
+    },
+    {
+      "raw": "more",
+      "beat": 14,
+      "startMs": 143260,
+      "endMs": 143530
+    },
+    {
+      "raw": "lung",
+      "beat": 14,
+      "startMs": 143530,
+      "endMs": 143800
+    },
+    {
+      "raw": "diseases",
+      "beat": 14,
+      "startMs": 143800,
+      "endMs": 144340
+    },
+    {
+      "raw": "where",
+      "beat": 14,
+      "startMs": 144340,
+      "endMs": 144690
+    },
+    {
+      "raw": "infection",
+      "beat": 14,
+      "startMs": 144690,
+      "endMs": 145360
+    },
+    {
+      "raw": "and",
+      "beat": 14,
+      "startMs": 145360,
+      "endMs": 145630
+    },
+    {
+      "raw": "inflammation",
+      "beat": 14,
+      "startMs": 145630,
+      "endMs": 146680
+    },
+    {
+      "raw": "keep",
+      "beat": 14,
+      "startMs": 146680,
+      "endMs": 147030
+    },
+    {
+      "raw": "doing",
+      "beat": 14,
+      "startMs": 147030,
+      "endMs": 147470
+    },
+    {
+      "raw": "harm.",
+      "beat": 14,
+      "startMs": 147470,
+      "endMs": 148120
+    },
+    {
+      "raw": "Sanofi",
+      "beat": 14,
+      "startMs": 148120,
+      "endMs": 148520
+    },
+    {
+      "raw": "itself",
+      "beat": 14,
+      "startMs": 148520,
+      "endMs": 148930
+    },
+    {
+      "raw": "says",
+      "beat": 14,
+      "startMs": 148930,
+      "endMs": 149200
+    },
+    {
+      "raw": "the",
+      "beat": 14,
+      "startMs": 149200,
+      "endMs": 149430
+    },
+    {
+      "raw": "deal",
+      "beat": 14,
+      "startMs": 149430,
+      "endMs": 149670
+    },
+    {
+      "raw": "broadens",
+      "beat": 14,
+      "startMs": 149670,
+      "endMs": 150210
+    },
+    {
+      "raw": "its",
+      "beat": 14,
+      "startMs": 150210,
+      "endMs": 150480
+    },
+    {
+      "raw": "presence",
+      "beat": 14,
+      "startMs": 150480,
+      "endMs": 151000
+    },
+    {
+      "raw": "in",
+      "beat": 14,
+      "startMs": 151000,
+      "endMs": 151170
+    },
+    {
+      "raw": "respiratory",
+      "beat": 14,
+      "startMs": 151170,
+      "endMs": 152100
+    },
+    {
+      "raw": "disease.",
+      "beat": 14,
+      "startMs": 152100,
+      "endMs": 152850
+    },
+    {
+      "raw": "So",
+      "beat": 15,
+      "startMs": 152850,
+      "endMs": 153240
+    },
+    {
+      "raw": "this",
+      "beat": 15,
+      "startMs": 153240,
+      "endMs": 153530
+    },
+    {
+      "raw": "is",
+      "beat": 15,
+      "startMs": 153530,
+      "endMs": 153670
+    },
+    {
+      "raw": "not",
+      "beat": 15,
+      "startMs": 153670,
+      "endMs": 153920
+    },
+    {
+      "raw": "a",
+      "beat": 15,
+      "startMs": 153920,
+      "endMs": 153960
+    },
+    {
+      "raw": "replacement",
+      "beat": 15,
+      "startMs": 153960,
+      "endMs": 154760
+    },
+    {
+      "raw": "for",
+      "beat": 15,
+      "startMs": 154760,
+      "endMs": 154980
+    },
+    {
+      "raw": "Dupixent.",
+      "beat": 15,
+      "startMs": 154980,
+      "endMs": 155820
+    },
+    {
+      "raw": "It",
+      "beat": 15,
+      "startMs": 155820,
+      "endMs": 155950
+    },
+    {
+      "raw": "is",
+      "beat": 15,
+      "startMs": 155950,
+      "endMs": 156080
+    },
+    {
+      "raw": "a",
+      "beat": 15,
+      "startMs": 156080,
+      "endMs": 156140
+    },
+    {
+      "raw": "second",
+      "beat": 15,
+      "startMs": 156140,
+      "endMs": 156530
+    },
+    {
+      "raw": "leg",
+      "beat": 15,
+      "startMs": 156530,
+      "endMs": 156720
+    },
+    {
+      "raw": "in",
+      "beat": 15,
+      "startMs": 156720,
+      "endMs": 156850
+    },
+    {
+      "raw": "the",
+      "beat": 15,
+      "startMs": 156850,
+      "endMs": 157040
+    },
+    {
+      "raw": "same",
+      "beat": 15,
+      "startMs": 157040,
+      "endMs": 157300
+    },
+    {
+      "raw": "territory,",
+      "beat": 15,
+      "startMs": 157300,
+      "endMs": 158020
+    },
+    {
+      "raw": "bought",
+      "beat": 15,
+      "startMs": 158300,
+      "endMs": 158410
+    },
+    {
+      "raw": "already",
+      "beat": 15,
+      "startMs": 158650,
+      "endMs": 158860
+    },
+    {
+      "raw": "selling,",
+      "beat": 15,
+      "startMs": 159100,
+      "endMs": 159460
+    },
+    {
+      "raw": "so",
+      "beat": 15,
+      "startMs": 159460,
+      "endMs": 159590
+    },
+    {
+      "raw": "the",
+      "beat": 15,
+      "startMs": 159590,
+      "endMs": 159790
+    },
+    {
+      "raw": "revenue",
+      "beat": 15,
+      "startMs": 159790,
+      "endMs": 160240
+    },
+    {
+      "raw": "arrives",
+      "beat": 15,
+      "startMs": 160240,
+      "endMs": 160780
+    },
+    {
+      "raw": "before",
+      "beat": 15,
+      "startMs": 160780,
+      "endMs": 161270
+    },
+    {
+      "raw": "the",
+      "beat": 15,
+      "startMs": 161270,
+      "endMs": 161510
+    },
+    {
+      "raw": "exclusivity",
+      "beat": 15,
+      "startMs": 161510,
+      "endMs": 162400
+    },
+    {
+      "raw": "runs",
+      "beat": 15,
+      "startMs": 162400,
+      "endMs": 162700
+    },
+    {
+      "raw": "out.",
+      "beat": 15,
+      "startMs": 162700,
+      "endMs": 163370
+    },
+    {
+      "raw": "First,",
+      "beat": 16,
+      "startMs": 163370,
+      "endMs": 163710
+    },
+    {
+      "raw": "Insmed's",
+      "beat": 16,
+      "startMs": 163950,
+      "endMs": 164100
+    },
+    {
+      "raw": "shareholders",
+      "beat": 16,
+      "startMs": 164100,
+      "endMs": 164920
+    },
+    {
+      "raw": "have",
+      "beat": 16,
+      "startMs": 164920,
+      "endMs": 165190
+    },
+    {
+      "raw": "to",
+      "beat": 16,
+      "startMs": 165190,
+      "endMs": 165340
+    },
+    {
+      "raw": "vote",
+      "beat": 16,
+      "startMs": 165340,
+      "endMs": 165680
+    },
+    {
+      "raw": "yes,",
+      "beat": 16,
+      "startMs": 165680,
+      "endMs": 166450
+    },
+    {
+      "raw": "and",
+      "beat": 16,
+      "startMs": 166450,
+      "endMs": 166900
+    },
+    {
+      "raw": "regulators",
+      "beat": 16,
+      "startMs": 166900,
+      "endMs": 167660
+    },
+    {
+      "raw": "in",
+      "beat": 16,
+      "startMs": 167660,
+      "endMs": 167810
+    },
+    {
+      "raw": "the",
+      "beat": 16,
+      "startMs": 167810,
+      "endMs": 168030
+    },
+    {
+      "raw": "US",
+      "beat": 16,
+      "startMs": 168030,
+      "endMs": 168180
+    },
+    {
+      "raw": "and",
+      "beat": 16,
+      "startMs": 168180,
+      "endMs": 168400
+    },
+    {
+      "raw": "elsewhere",
+      "beat": 16,
+      "startMs": 168400,
+      "endMs": 169080
+    },
+    {
+      "raw": "have",
+      "beat": 16,
+      "startMs": 169080,
+      "endMs": 169380
+    },
+    {
+      "raw": "to",
+      "beat": 16,
+      "startMs": 169380,
+      "endMs": 169520
+    },
+    {
+      "raw": "sign",
+      "beat": 16,
+      "startMs": 169520,
+      "endMs": 169576
+    },
+    {
+      "raw": "off.",
+      "beat": 16,
+      "startMs": 169576,
+      "endMs": 170340
+    },
+    {
+      "raw": "After",
+      "beat": 17,
+      "startMs": 170340,
+      "endMs": 170960
+    },
+    {
+      "raw": "that,",
+      "beat": 17,
+      "startMs": 170969,
+      "endMs": 171180
+    },
+    {
+      "raw": "one",
+      "beat": 17,
+      "startMs": 171180,
+      "endMs": 171410
+    },
+    {
+      "raw": "number",
+      "beat": 17,
+      "startMs": 171410,
+      "endMs": 171870
+    },
+    {
+      "raw": "carries",
+      "beat": 17,
+      "startMs": 171870,
+      "endMs": 172410
+    },
+    {
+      "raw": "the",
+      "beat": 17,
+      "startMs": 172410,
+      "endMs": 172950
+    },
+    {
+      "raw": "deal:",
+      "beat": 17,
+      "startMs": 172962,
+      "endMs": 173100
+    },
+    {
+      "raw": "Brinsupri's",
+      "beat": 17,
+      "startMs": 173100,
+      "endMs": 173930
+    },
+    {
+      "raw": "quarterly",
+      "beat": 17,
+      "startMs": 173930,
+      "endMs": 174610
+    },
+    {
+      "raw": "sales.",
+      "beat": 17,
+      "startMs": 174610,
+      "endMs": 175320
+    },
+    {
+      "raw": "At",
+      "beat": 17,
+      "startMs": 175320,
+      "endMs": 175500
+    },
+    {
+      "raw": "$41",
+      "beat": 17,
+      "startMs": 175500,
+      "endMs": 176110
+    },
+    {
+      "raw": "billion,",
+      "beat": 17,
+      "startMs": 176110,
+      "endMs": 176830
+    },
+    {
+      "raw": "Sanofi",
+      "beat": 17,
+      "startMs": 176830,
+      "endMs": 177150
+    },
+    {
+      "raw": "needs",
+      "beat": 17,
+      "startMs": 177150,
+      "endMs": 177760
+    },
+    {
+      "raw": "that",
+      "beat": 17,
+      "startMs": 177760,
+      "endMs": 178110
+    },
+    {
+      "raw": "launch",
+      "beat": 17,
+      "startMs": 178110,
+      "endMs": 178610
+    },
+    {
+      "raw": "to",
+      "beat": 17,
+      "startMs": 178610,
+      "endMs": 178830
+    },
+    {
+      "raw": "keep",
+      "beat": 17,
+      "startMs": 178830,
+      "endMs": 179120
+    },
+    {
+      "raw": "climbing",
+      "beat": 17,
+      "startMs": 179120,
+      "endMs": 179800
+    },
+    {
+      "raw": "well",
+      "beat": 17,
+      "startMs": 179800,
+      "endMs": 180140
+    },
+    {
+      "raw": "past",
+      "beat": 17,
+      "startMs": 180140,
+      "endMs": 180490
+    },
+    {
+      "raw": "its",
+      "beat": 17,
+      "startMs": 180490,
+      "endMs": 180730
+    },
+    {
+      "raw": "first",
+      "beat": 17,
+      "startMs": 180730,
+      "endMs": 180881
+    },
+    {
+      "raw": "year.",
+      "beat": 17,
+      "startMs": 180881,
+      "endMs": 181800
+    },
+    {
+      "raw": "This",
+      "beat": 18,
+      "startMs": 181800,
+      "endMs": 182090
+    },
+    {
+      "raw": "week's",
+      "beat": 18,
+      "startMs": 182090,
+      "endMs": 182420
+    },
+    {
+      "raw": "signal",
+      "beat": 18,
+      "startMs": 182420,
+      "endMs": 182900
+    },
+    {
+      "raw": "in",
+      "beat": 18,
+      "startMs": 182900,
+      "endMs": 182920
+    },
+    {
+      "raw": "The",
+      "beat": 18,
+      "startMs": 182920,
+      "endMs": 183110
+    },
+    {
+      "raw": "Catalyst",
+      "beat": 18,
+      "startMs": 183110,
+      "endMs": 183570
+    },
+    {
+      "raw": "Brief.",
+      "beat": 18,
+      "startMs": 183570,
+      "endMs": 184160
+    },
+    {
+      "raw": "Subscribe",
+      "beat": 18,
+      "startMs": 184160,
+      "endMs": 185470
+    },
+    {
+      "raw": "free…",
+      "beat": 18,
+      "startMs": 185470,
+      "endMs": 185880
+    },
+    {
+      "raw": "Signal",
+      "beat": 18,
+      "startMs": 185880,
+      "endMs": 186240
+    },
+    {
+      "raw": "over",
+      "beat": 18,
+      "startMs": 186240,
+      "endMs": 186480
+    },
+    {
+      "raw": "noise.",
+      "beat": 18,
+      "startMs": 186480,
+      "endMs": 186800
+    }
+  ],
+  "captions": [
+    {
+      "text": "Sanofi's best-selling medicine, Dupixent,",
+      "startMs": 70,
+      "endMs": 2870
+    },
+    {
+      "text": "brought in €5.7 billion in a single quarter this year.",
+      "startMs": 2870,
+      "endMs": 7680
+    },
+    {
+      "text": "Sales were up almost 35%.",
+      "startMs": 7680,
+      "endMs": 10400
+    },
+    {
+      "text": "So why is Sanofi paying $41 billion for somebody",
+      "startMs": 10400,
+      "endMs": 14020
+    },
+    {
+      "text": "else's medicines?",
+      "startMs": 14020,
+      "endMs": 15650
+    },
+    {
+      "text": "Because Sanofi has already named the problem.",
+      "startMs": 15650,
+      "endMs": 18700
+    },
+    {
+      "text": "Its chief executive, Belén Garijo, says the",
+      "startMs": 18700,
+      "endMs": 21720
+    },
+    {
+      "text": "whole company is focused on life after Dupixent,",
+      "startMs": 21720,
+      "endMs": 24788
+    },
+    {
+      "text": "over the next decade, as the drug heads toward",
+      "startMs": 24788,
+      "endMs": 27500
+    },
+    {
+      "text": "losing its exclusivity.",
+      "startMs": 27500,
+      "endMs": 28950
+    },
+    {
+      "text": "Last quarter, close to four in every ten euros",
+      "startMs": 28950,
+      "endMs": 32420
+    },
+    {
+      "text": "Sanofi made in sales came from that one drug.",
+      "startMs": 32420,
+      "endMs": 35593
+    },
+    {
+      "text": "Sanofi will pay $175 a share, in cash, for",
+      "startMs": 35593,
+      "endMs": 39200
+    },
+    {
+      "text": "Insmed, a drugmaker based in New Jersey.",
+      "startMs": 39200,
+      "endMs": 42650
+    },
+    {
+      "text": "That adds up to $41 billion, a 46% premium",
+      "startMs": 42650,
+      "endMs": 46770
+    },
+    {
+      "text": "to Insmed's share price on November 18.",
+      "startMs": 46770,
+      "endMs": 50060
+    },
+    {
+      "text": "The deal is expected to close in the first",
+      "startMs": 50060,
+      "endMs": 52650
+    },
+    {
+      "text": "half of 2027.",
+      "startMs": 52650,
+      "endMs": 54200
+    },
+    {
+      "text": "At the centre of the deal is one pill.",
+      "startMs": 54200,
+      "endMs": 57180
+    },
+    {
+      "text": "Brinsupri, or brensocatib.",
+      "startMs": 57180,
+      "endMs": 59650
+    },
+    {
+      "text": "It treats bronchiectasis that isn't caused",
+      "startMs": 59650,
+      "endMs": 62210
+    },
+    {
+      "text": "by cystic fibrosis.",
+      "startMs": 62210,
+      "endMs": 63800
+    },
+    {
+      "text": "The airways become permanently widened and",
+      "startMs": 63800,
+      "endMs": 66020
+    },
+    {
+      "text": "get stuck in a cycle of infection, inflammation",
+      "startMs": 66020,
+      "endMs": 69280
+    },
+    {
+      "text": "and lung damage.",
+      "startMs": 69280,
+      "endMs": 70600
+    },
+    {
+      "text": "Until August 2025, no medicine was approved for it.",
+      "startMs": 70600,
+      "endMs": 74350
+    },
+    {
+      "text": "Brinsupri was the first, and the first of",
+      "startMs": 74350,
+      "endMs": 76780
+    },
+    {
+      "text": "a new class of drugs, called DPP1 inhibitors,",
+      "startMs": 76780,
+      "endMs": 79520
+    },
+    {
+      "text": "aimed at the inflammation that keeps the damage going.",
+      "startMs": 79520,
+      "endMs": 83294
+    },
+    {
+      "text": "In the main trial, patients on it had about",
+      "startMs": 83294,
+      "endMs": 85480
+    },
+    {
+      "text": "a fifth fewer flare-ups a year than on placebo.",
+      "startMs": 85480,
+      "endMs": 88920
+    },
+    {
+      "text": "Since its launch, Brinsupri has brought in $1.09 billion.",
+      "startMs": 88920,
+      "endMs": 93910
+    },
+    {
+      "text": "$400.1 million of that came in the third quarter alone.",
+      "startMs": 93910,
+      "endMs": 98164
+    },
+    {
+      "text": "Insmed now expects $1.35 to $1.4 billion this year.",
+      "startMs": 98164,
+      "endMs": 103720
+    },
+    {
+      "text": "Insmed also sells Arikayce, an inhaled antibiotic",
+      "startMs": 103720,
+      "endMs": 106660
+    },
+    {
+      "text": "for a hard-to-treat lung infection called",
+      "startMs": 106660,
+      "endMs": 109230
+    },
+    {
+      "text": "MAC lung disease.",
+      "startMs": 109230,
+      "endMs": 110850
+    },
+    {
+      "text": "It made $433.8 million last year, up 19%.",
+      "startMs": 110850,
+      "endMs": 116350
+    },
+    {
+      "text": "Then there is TPIP, an inhaled drug in late-stage",
+      "startMs": 116350,
+      "endMs": 119770
+    },
+    {
+      "text": "trials for pulmonary hypertension.",
+      "startMs": 119770,
+      "endMs": 122280
+    },
+    {
+      "text": "It is not approved anywhere, but if the trials",
+      "startMs": 122280,
+      "endMs": 124930
+    },
+    {
+      "text": "succeed, Sanofi says it could drive growth after 2030.",
+      "startMs": 124930,
+      "endMs": 129100
+    },
+    {
+      "text": "We think this deal says more about Sanofi",
+      "startMs": 129100,
+      "endMs": 131900
+    },
+    {
+      "text": "than about Insmed.",
+      "startMs": 131900,
+      "endMs": 133480
+    },
+    {
+      "text": "Dupixent already took Sanofi into the lungs.",
+      "startMs": 133480,
+      "endMs": 135863
+    },
+    {
+      "text": "It treats asthma, and in 2024 it became the",
+      "startMs": 135863,
+      "endMs": 138860
+    },
+    {
+      "text": "first biologic approved in the US for COPD.",
+      "startMs": 138860,
+      "endMs": 142250
+    },
+    {
+      "text": "Insmed adds two more lung diseases where infection",
+      "startMs": 142250,
+      "endMs": 145360
+    },
+    {
+      "text": "and inflammation keep doing harm.",
+      "startMs": 145360,
+      "endMs": 148120
+    },
+    {
+      "text": "Sanofi itself says the deal broadens its presence",
+      "startMs": 148120,
+      "endMs": 151000
+    },
+    {
+      "text": "in respiratory disease.",
+      "startMs": 151000,
+      "endMs": 152850
+    },
+    {
+      "text": "So this is not a replacement for Dupixent.",
+      "startMs": 152850,
+      "endMs": 155820
+    },
+    {
+      "text": "It is a second leg in the same territory,",
+      "startMs": 155820,
+      "endMs": 158300
+    },
+    {
+      "text": "bought already selling, so the revenue arrives",
+      "startMs": 158300,
+      "endMs": 160780
+    },
+    {
+      "text": "before the exclusivity runs out.",
+      "startMs": 160780,
+      "endMs": 163370
+    },
+    {
+      "text": "First, Insmed's shareholders have to vote",
+      "startMs": 163370,
+      "endMs": 165680
+    },
+    {
+      "text": "yes, and regulators in the US and elsewhere",
+      "startMs": 165680,
+      "endMs": 169080
+    },
+    {
+      "text": "have to sign off.",
+      "startMs": 169080,
+      "endMs": 170340
+    },
+    {
+      "text": "After that, one number carries the deal: Brinsupri's",
+      "startMs": 170340,
+      "endMs": 173930
+    },
+    {
+      "text": "quarterly sales.",
+      "startMs": 173930,
+      "endMs": 175320
+    },
+    {
+      "text": "At $41 billion, Sanofi needs that launch to",
+      "startMs": 175320,
+      "endMs": 178830
+    },
+    {
+      "text": "keep climbing well past its first year.",
+      "startMs": 178830,
+      "endMs": 181800
+    },
+    {
+      "text": "This week's signal in The Catalyst Brief.",
+      "startMs": 181800,
+      "endMs": 184160
+    },
+    {
+      "text": "Subscribe free… Signal over noise.",
+      "startMs": 184160,
+      "endMs": 187200
+    }
+  ]
+}

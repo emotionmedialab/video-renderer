@@ -1,0 +1,237 @@
+{
+  "composition": "SanofiInsmed",
+  "chunk": 3,
+  "kit": [
+    "src/kit/si3.tsx"
+  ],
+  "scenes": [
+    {
+      "n": 11,
+      "title": "the odometer drum rolls 0 → 1",
+      "peakFrame": 2262,
+      "world": "paper",
+      "hero": "white odometer drum (0 → 1 approved for bronchiectasis)",
+      "supports": [
+        "Until → Since August 2025",
+        "tablet"
+      ],
+      "move": "NEW: counter-rolls-on-landing",
+      "note": "the drum rises on Until showing 0; Until August 2025 prints on no; the tablet drops beside it on Brinsupri, the digit rolls to a red 1 and the line becomes Since August 2025; camera pushes in",
+      "camera": [
+        {
+          "cue": "Brinsupri",
+          "after": 70600
+        }
+      ],
+      "movers": [
+        {
+          "what": "counter rises",
+          "cue": "Until",
+          "after": 70600,
+          "durMs": 700
+        },
+        {
+          "what": "line prints",
+          "cue": "no",
+          "after": 70600,
+          "durMs": 130
+        },
+        {
+          "what": "tablet lands + digit rolls",
+          "cue": "Brinsupri",
+          "after": 70600,
+          "durMs": 600
+        }
+      ]
+    },
+    {
+      "n": 12,
+      "title": "the tablet plugs the DPP1 switch; the flare drops",
+      "peakFrame": 2475,
+      "world": "red",
+      "hero": "DPP1 enzyme block + inflammation flame",
+      "supports": [
+        "First of a new class: DPP1 inhibitors",
+        "inflammation label"
+      ],
+      "move": "NEW: tablet-plugs-switch",
+      "note": "the white DPP1 block lands on first and its flame grows; the class line prints on DPP1; the tablet slides in from the left like a key and seats in the socket on inhibitors, the block and feed go dark; on inflammation the flame shrinks to a third; camera pushes in on inflammation",
+      "camera": [
+        {
+          "cue": "inflammation",
+          "after": 76057
+        }
+      ],
+      "movers": [
+        {
+          "what": "block lands",
+          "cue": "first",
+          "after": 76057,
+          "durMs": 600
+        },
+        {
+          "what": "class line",
+          "cue": "DPP1",
+          "after": 76057,
+          "durMs": 130
+        },
+        {
+          "what": "tablet slides into socket, block goes dark",
+          "cue": "inhibitors,",
+          "after": 76057,
+          "durMs": 600
+        },
+        {
+          "what": "flame shrinks",
+          "cue": "inflammation",
+          "after": 76057,
+          "durMs": 700
+        }
+      ]
+    },
+    {
+      "n": 13,
+      "title": "two flames drop through the Brinsupri rail",
+      "peakFrame": 2650,
+      "world": "paper",
+      "hero": "two rails of ten flames (names on the rails)",
+      "supports": [
+        "flare-ups a year, per 10 on placebo",
+        "about 1 in 5 fewer"
+      ],
+      "move": "NEW: flames-drop-through-rail",
+      "note": "the placebo rail slides in from the left on trial, the Brinsupri rail from the right on patients; its last two flames turn red and drop through on fifth; the chip prints on fewer; camera pulls back",
+      "camera": [
+        {
+          "cue": "fifth",
+          "after": 83294
+        }
+      ],
+      "movers": [
+        {
+          "what": "placebo rail",
+          "cue": "trial,",
+          "after": 83294,
+          "durMs": 600
+        },
+        {
+          "what": "Brinsupri rail",
+          "cue": "patients",
+          "after": 83294,
+          "durMs": 600
+        },
+        {
+          "what": "two flames drop",
+          "cue": "fifth",
+          "after": 83294,
+          "durMs": 720
+        },
+        {
+          "what": "chip",
+          "cue": "fewer",
+          "after": 83294,
+          "durMs": 130
+        }
+      ]
+    },
+    {
+      "n": 14,
+      "title": "sales blocks stack into a tower; Q3 turns red",
+      "peakFrame": 2925,
+      "world": "ink",
+      "hero": "three-block sales tower",
+      "supports": [
+        "$1.09B bracket"
+      ],
+      "move": "fall-and-squash",
+      "note": "2025, Jan–Jun 2026 and Jul–Sep 2026 blocks drop and stack on 'launch', 'brought', '$1.09'; the total bracket prints on 'billion'; the top block turns red with $400.1M on '$400.1'; camera cranes up the tower on $1.09, pushes in on the red block on $400.1",
+      "camera": [
+        {
+          "cue": "$1.09",
+          "after": 88920
+        },
+        {
+          "cue": "$400.1",
+          "after": 88920
+        }
+      ],
+      "movers": [
+        {
+          "what": "2025 block",
+          "cue": "launch,",
+          "after": 88920,
+          "durMs": 600
+        },
+        {
+          "what": "H1 block",
+          "cue": "brought",
+          "after": 88920,
+          "durMs": 600
+        },
+        {
+          "what": "Q3 block",
+          "cue": "$1.09",
+          "after": 88920,
+          "durMs": 600
+        },
+        {
+          "what": "bracket",
+          "cue": "billion.",
+          "after": 88920,
+          "durMs": 130
+        },
+        {
+          "what": "Q3 turns red",
+          "cue": "$400.1",
+          "after": 88920,
+          "durMs": 400
+        }
+      ]
+    },
+    {
+      "n": 15,
+      "title": "a bracket clamps the guidance span",
+      "peakFrame": 3090,
+      "world": "red",
+      "hero": "horizontal $1.2–1.5B scale with the $1.35–1.40 span",
+      "supports": [
+        "bracket",
+        "$1.35–1.4B · 2026 guidance"
+      ],
+      "move": "NEW: bracket-clamps-span",
+      "note": "the empty scale slides in on expects; the ink span fills flush from $1.35 to $1.40 on $1.35; a bracket drops from above and clamps both ends on $1.4; the label prints on billion; camera pushes in on the span",
+      "camera": [
+        {
+          "cue": "$1.4",
+          "after": 98164
+        }
+      ],
+      "movers": [
+        {
+          "what": "scale slides in",
+          "cue": "expects",
+          "after": 98164,
+          "durMs": 600
+        },
+        {
+          "what": "band fills",
+          "cue": "$1.35",
+          "after": 98164,
+          "durMs": 500
+        },
+        {
+          "what": "bracket lands",
+          "cue": "$1.4",
+          "after": 98164,
+          "durMs": 300
+        },
+        {
+          "what": "label",
+          "cue": "billion",
+          "after": 98164,
+          "durMs": 130
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,723 @@
+[
+ {
+  "label": "S1 PenCoin",
+  "phrase": "€5.7",
+  "after": 0,
+  "expect": 3450,
+  "blockFrom": 0
+ },
+ {
+  "label": "S1 PenCoin",
+  "phrase": "up",
+  "after": 0,
+  "expect": 8350,
+  "blockFrom": 0
+ },
+ {
+  "label": "S2 TagSwings",
+  "phrase": "why",
+  "after": 10400,
+  "expect": 10710,
+  "blockFrom": 10400
+ },
+ {
+  "label": "S2 TagSwings",
+  "phrase": "$41",
+  "after": 10400,
+  "expect": 12140,
+  "blockFrom": 10400
+ },
+ {
+  "label": "S3 DecadeTrack",
+  "phrase": "named",
+  "after": 15650,
+  "expect": 17510,
+  "blockFrom": 15650
+ },
+ {
+  "label": "S3 DecadeTrack",
+  "phrase": "Belén",
+  "after": 15650,
+  "expect": 20000,
+  "blockFrom": 15650
+ },
+ {
+  "label": "S3 DecadeTrack",
+  "phrase": "company",
+  "after": 15650,
+  "expect": 21940,
+  "blockFrom": 15650
+ },
+ {
+  "label": "S3 DecadeTrack",
+  "phrase": "Dupixent,",
+  "after": 15650,
+  "expect": 23900,
+  "blockFrom": 15650
+ },
+ {
+  "label": "S3 DecadeTrack",
+  "phrase": "next",
+  "after": 15650,
+  "expect": 25250,
+  "blockFrom": 15650
+ },
+ {
+  "label": "S3 DecadeTrack",
+  "phrase": "decade,",
+  "after": 15650,
+  "expect": 25560,
+  "blockFrom": 15650
+ },
+ {
+  "label": "S3 DecadeTrack",
+  "phrase": "heads",
+  "after": 15650,
+  "expect": 26680,
+  "blockFrom": 15650
+ },
+ {
+  "label": "S3 DecadeTrack",
+  "phrase": "losing",
+  "after": 15650,
+  "expect": 27500,
+  "blockFrom": 15650
+ },
+ {
+  "label": "S4 FourOfTen",
+  "phrase": "close",
+  "after": 28950,
+  "expect": 29950,
+  "blockFrom": 28950
+ },
+ {
+  "label": "S4 FourOfTen",
+  "phrase": "four",
+  "after": 28950,
+  "expect": 30800,
+  "blockFrom": 28950
+ },
+ {
+  "label": "S4 FourOfTen",
+  "phrase": "euros",
+  "after": 28950,
+  "expect": 32030,
+  "blockFrom": 28950
+ },
+ {
+  "label": "S4 FourOfTen",
+  "phrase": "sales",
+  "after": 28950,
+  "expect": 33430,
+  "blockFrom": 28950
+ },
+ {
+  "label": "S4 FourOfTen",
+  "phrase": "one drug.",
+  "after": 28950,
+  "expect": 34660,
+  "blockFrom": 28950
+ },
+ {
+  "label": "S5 ShareForCash",
+  "phrase": "pay",
+  "after": 35593,
+  "expect": 36490,
+  "blockFrom": 35593
+ },
+ {
+  "label": "S5 ShareForCash",
+  "phrase": "share,",
+  "after": 35593,
+  "expect": 37840,
+  "blockFrom": 35593
+ },
+ {
+  "label": "S5 ShareForCash",
+  "phrase": "cash,",
+  "after": 35593,
+  "expect": 38520,
+  "blockFrom": 35593
+ },
+ {
+  "label": "S5 ShareForCash",
+  "phrase": "drugmaker",
+  "after": 35593,
+  "expect": 40050,
+  "blockFrom": 35593
+ },
+ {
+  "label": "S5 ShareForCash",
+  "phrase": "for Insmed,",
+  "after": 35593,
+  "expect": 38910,
+  "blockFrom": 35593
+ },
+ {
+  "label": "S6 TokenSprings",
+  "phrase": "adds",
+  "after": 42650,
+  "expect": 42980,
+  "blockFrom": 42650
+ },
+ {
+  "label": "S6 TokenSprings",
+  "phrase": "$41",
+  "after": 42650,
+  "expect": 43420,
+  "blockFrom": 42650
+ },
+ {
+  "label": "S6 TokenSprings",
+  "phrase": "46%",
+  "after": 42650,
+  "expect": 44880,
+  "blockFrom": 42650
+ },
+ {
+  "label": "S6 TokenSprings",
+  "phrase": "premium",
+  "after": 42650,
+  "expect": 45500,
+  "blockFrom": 42650
+ },
+ {
+  "label": "S7 HalfLifts",
+  "phrase": "deal",
+  "after": 50060,
+  "expect": 50290,
+  "blockFrom": 50060
+ },
+ {
+  "label": "S7 HalfLifts",
+  "phrase": "expected",
+  "after": 50060,
+  "expect": 50740,
+  "blockFrom": 50060
+ },
+ {
+  "label": "S7 HalfLifts",
+  "phrase": "first half",
+  "after": 50060,
+  "expect": 52260,
+  "blockFrom": 50060
+ },
+ {
+  "label": "S8 TabletLands",
+  "phrase": "centre",
+  "after": 54200,
+  "expect": 54780,
+  "blockFrom": 54200
+ },
+ {
+  "label": "S8 TabletLands",
+  "phrase": "one",
+  "after": 54200,
+  "expect": 56350,
+  "blockFrom": 54200
+ },
+ {
+  "label": "S8 TabletLands",
+  "phrase": "Brinsupri,",
+  "after": 54200,
+  "expect": 57180,
+  "blockFrom": 54200
+ },
+ {
+  "label": "S8 TabletLands",
+  "phrase": "pill.",
+  "after": 54200,
+  "expect": 56991,
+  "blockFrom": 54200
+ },
+ {
+  "label": "S9 AirwayGrows",
+  "phrase": "It treats",
+  "after": 59650,
+  "expect": 59650,
+  "blockFrom": 59650
+ },
+ {
+  "label": "S9 AirwayGrows",
+  "phrase": "bronchiectasis",
+  "after": 59650,
+  "expect": 60210,
+  "blockFrom": 59650
+ },
+ {
+  "label": "S9 AirwayGrows",
+  "phrase": "caused",
+  "after": 59650,
+  "expect": 61730,
+  "blockFrom": 59650
+ },
+ {
+  "label": "S10 CycleRuns",
+  "phrase": "airways",
+  "after": 63800,
+  "expect": 63980,
+  "blockFrom": 63800
+ },
+ {
+  "label": "S10 CycleRuns",
+  "phrase": "widened",
+  "after": 63800,
+  "expect": 65400,
+  "blockFrom": 63800
+ },
+ {
+  "label": "S10 CycleRuns",
+  "phrase": "cycle",
+  "after": 63800,
+  "expect": 66760,
+  "blockFrom": 63800
+ },
+ {
+  "label": "S10 CycleRuns",
+  "phrase": "of infection,",
+  "after": 63800,
+  "expect": 67160,
+  "blockFrom": 63800
+ },
+ {
+  "label": "S10 CycleRuns",
+  "phrase": "inflammation and lung",
+  "after": 63800,
+  "expect": 68180,
+  "blockFrom": 63800
+ },
+ {
+  "label": "S11 Podium",
+  "phrase": "Until",
+  "after": 70600,
+  "expect": 70600,
+  "blockFrom": 70600
+ },
+ {
+  "label": "S11 Podium",
+  "phrase": "no",
+  "after": 70600,
+  "expect": 72360,
+  "blockFrom": 70600
+ },
+ {
+  "label": "S11 Podium",
+  "phrase": "Brinsupri",
+  "after": 70600,
+  "expect": 74350,
+  "blockFrom": 70600
+ },
+ {
+  "label": "S12 SwitchBlocked",
+  "phrase": "first",
+  "after": 76057,
+  "expect": 76360,
+  "blockFrom": 76057
+ },
+ {
+  "label": "S12 SwitchBlocked",
+  "phrase": "DPP1",
+  "after": 76057,
+  "expect": 78200,
+  "blockFrom": 76057
+ },
+ {
+  "label": "S12 SwitchBlocked",
+  "phrase": "inhibitors,",
+  "after": 76057,
+  "expect": 78810,
+  "blockFrom": 76057
+ },
+ {
+  "label": "S12 SwitchBlocked",
+  "phrase": "inflammation",
+  "after": 76057,
+  "expect": 80662,
+  "blockFrom": 76057
+ },
+ {
+  "label": "S13 FifthFewer",
+  "phrase": "trial,",
+  "after": 83294,
+  "expect": 83570,
+  "blockFrom": 83294
+ },
+ {
+  "label": "S13 FifthFewer",
+  "phrase": "patients",
+  "after": 83294,
+  "expect": 84040,
+  "blockFrom": 83294
+ },
+ {
+  "label": "S13 FifthFewer",
+  "phrase": "fifth",
+  "after": 83294,
+  "expect": 85550,
+  "blockFrom": 83294
+ },
+ {
+  "label": "S13 FifthFewer",
+  "phrase": "fewer",
+  "after": 83294,
+  "expect": 86150,
+  "blockFrom": 83294
+ },
+ {
+  "label": "S14 SalesTower",
+  "phrase": "launch,",
+  "after": 88920,
+  "expect": 89400,
+  "blockFrom": 88920
+ },
+ {
+  "label": "S14 SalesTower",
+  "phrase": "brought",
+  "after": 88920,
+  "expect": 90600,
+  "blockFrom": 88920
+ },
+ {
+  "label": "S14 SalesTower",
+  "phrase": "$1.09",
+  "after": 88920,
+  "expect": 91220,
+  "blockFrom": 88920
+ },
+ {
+  "label": "S14 SalesTower",
+  "phrase": "billion.",
+  "after": 88920,
+  "expect": 92600,
+  "blockFrom": 88920
+ },
+ {
+  "label": "S14 SalesTower",
+  "phrase": "$400.1",
+  "after": 88920,
+  "expect": 93910,
+  "blockFrom": 88920
+ },
+ {
+  "label": "S15 BandMarker",
+  "phrase": "expects",
+  "after": 98164,
+  "expect": 98990,
+  "blockFrom": 98164
+ },
+ {
+  "label": "S15 BandMarker",
+  "phrase": "$1.35",
+  "after": 98164,
+  "expect": 99640,
+  "blockFrom": 98164
+ },
+ {
+  "label": "S15 BandMarker",
+  "phrase": "$1.4",
+  "after": 98164,
+  "expect": 101090,
+  "blockFrom": 98164
+ },
+ {
+  "label": "S15 BandMarker",
+  "phrase": "billion",
+  "after": 98164,
+  "expect": 101960,
+  "blockFrom": 98164
+ },
+ {
+  "label": "S16 CupPuffs",
+  "phrase": "Arikayce,",
+  "after": 103720,
+  "expect": 104720,
+  "blockFrom": 103720
+ },
+ {
+  "label": "S16 CupPuffs",
+  "phrase": "inhaled",
+  "after": 103720,
+  "expect": 105510,
+  "blockFrom": 103720
+ },
+ {
+  "label": "S16 CupPuffs",
+  "phrase": "MAC",
+  "after": 103720,
+  "expect": 109230,
+  "blockFrom": 103720
+ },
+ {
+  "label": "S17 CupFills",
+  "phrase": "made",
+  "after": 110850,
+  "expect": 111370,
+  "blockFrom": 110850
+ },
+ {
+  "label": "S17 CupFills",
+  "phrase": "$433.8",
+  "after": 110850,
+  "expect": 111670,
+  "blockFrom": 110850
+ },
+ {
+  "label": "S17 CupFills",
+  "phrase": "year,",
+  "after": 110850,
+  "expect": 114611,
+  "blockFrom": 110850
+ },
+ {
+  "label": "S18 CapsuleGates",
+  "phrase": "Then",
+  "after": 116350,
+  "expect": 116350,
+  "blockFrom": 116350
+ },
+ {
+  "label": "S18 CapsuleGates",
+  "phrase": "TPIP,",
+  "after": 116350,
+  "expect": 117460,
+  "blockFrom": 116350
+ },
+ {
+  "label": "S18 CapsuleGates",
+  "phrase": "inhaled drug",
+  "after": 116350,
+  "expect": 118311,
+  "blockFrom": 116350
+ },
+ {
+  "label": "S18 CapsuleGates",
+  "phrase": "trials",
+  "after": 116350,
+  "expect": 119770,
+  "blockFrom": 116350
+ },
+ {
+  "label": "S18 CapsuleGates",
+  "phrase": "pulmonary",
+  "after": 116350,
+  "expect": 120450,
+  "blockFrom": 116350
+ },
+ {
+  "label": "S19 GhostPath",
+  "phrase": "anywhere,",
+  "after": 122280,
+  "expect": 123190,
+  "blockFrom": 122280
+ },
+ {
+  "label": "S19 GhostPath",
+  "phrase": "if",
+  "after": 122280,
+  "expect": 124140,
+  "blockFrom": 122280
+ },
+ {
+  "label": "S19 GhostPath",
+  "phrase": "Sanofi",
+  "after": 122280,
+  "expect": 125450,
+  "blockFrom": 122280
+ },
+ {
+  "label": "S19 GhostPath",
+  "phrase": "growth",
+  "after": 122280,
+  "expect": 127200,
+  "blockFrom": 122280
+ },
+ {
+  "label": "S19 GhostPath",
+  "phrase": "approved",
+  "after": 122280,
+  "expect": 122600,
+  "blockFrom": 122280
+ },
+ {
+  "label": "S20 CardFlips",
+  "phrase": "deal",
+  "after": 129100,
+  "expect": 130070,
+  "blockFrom": 129100
+ },
+ {
+  "label": "S20 CardFlips",
+  "phrase": "more",
+  "after": 129100,
+  "expect": 130710,
+  "blockFrom": 129100
+ },
+ {
+  "label": "S20 CardFlips",
+  "phrase": "Sanofi",
+  "after": 129100,
+  "expect": 131420,
+  "blockFrom": 129100
+ },
+ {
+  "label": "S21 LungsPinsInk",
+  "phrase": "Dupixent",
+  "after": 133480,
+  "expect": 133480,
+  "blockFrom": 133480
+ },
+ {
+  "label": "S21 LungsPinsInk",
+  "phrase": "lungs.",
+  "after": 133480,
+  "expect": 135310,
+  "blockFrom": 133480
+ },
+ {
+  "label": "S21 LungsPinsInk",
+  "phrase": "asthma,",
+  "after": 133480,
+  "expect": 136370,
+  "blockFrom": 133480
+ },
+ {
+  "label": "S21 LungsPinsInk",
+  "phrase": "first biologic",
+  "after": 133480,
+  "expect": 138860,
+  "blockFrom": 133480
+ },
+ {
+  "label": "S22 LungsPinsRed",
+  "phrase": "two",
+  "after": 142250,
+  "expect": 143060,
+  "blockFrom": 142250
+ },
+ {
+  "label": "S22 LungsPinsRed",
+  "phrase": "diseases",
+  "after": 142250,
+  "expect": 143800,
+  "blockFrom": 142250
+ },
+ {
+  "label": "S22 LungsPinsRed",
+  "phrase": "respiratory",
+  "after": 142250,
+  "expect": 151170,
+  "blockFrom": 142250
+ },
+ {
+  "label": "S23 SecondLeg",
+  "phrase": "not",
+  "after": 152850,
+  "expect": 153670,
+  "blockFrom": 152850
+ },
+ {
+  "label": "S23 SecondLeg",
+  "phrase": "second leg",
+  "after": 152850,
+  "expect": 156140,
+  "blockFrom": 152850
+ },
+ {
+  "label": "S23 SecondLeg",
+  "phrase": "already selling,",
+  "after": 152850,
+  "expect": 158650,
+  "blockFrom": 152850
+ },
+ {
+  "label": "S23 SecondLeg",
+  "phrase": "revenue",
+  "after": 152850,
+  "expect": 159790,
+  "blockFrom": 152850
+ },
+ {
+  "label": "S24 SignOffs",
+  "phrase": "First,",
+  "after": 163370,
+  "expect": 163370,
+  "blockFrom": 163370
+ },
+ {
+  "label": "S24 SignOffs",
+  "phrase": "shareholders",
+  "after": 163370,
+  "expect": 164100,
+  "blockFrom": 163370
+ },
+ {
+  "label": "S24 SignOffs",
+  "phrase": "yes,",
+  "after": 163370,
+  "expect": 165680,
+  "blockFrom": 163370
+ },
+ {
+  "label": "S24 SignOffs",
+  "phrase": "regulators",
+  "after": 163370,
+  "expect": 166900,
+  "blockFrom": 163370
+ },
+ {
+  "label": "S24 SignOffs",
+  "phrase": "US",
+  "after": 163370,
+  "expect": 168030,
+  "blockFrom": 163370
+ },
+ {
+  "label": "S25 SlabOnTower",
+  "phrase": "one number",
+  "after": 170340,
+  "expect": 171180,
+  "blockFrom": 170340
+ },
+ {
+  "label": "S25 SlabOnTower",
+  "phrase": "$41",
+  "after": 170340,
+  "expect": 175500,
+  "blockFrom": 170340
+ },
+ {
+  "label": "S25 SlabOnTower",
+  "phrase": "keep climbing",
+  "after": 170340,
+  "expect": 178830,
+  "blockFrom": 170340
+ },
+ {
+  "label": "CTA",
+  "phrase": "This week's",
+  "after": 181800,
+  "expect": 181800,
+  "blockFrom": 181800
+ },
+ {
+  "label": "CTA",
+  "phrase": "Catalyst Brief",
+  "after": 181800,
+  "expect": 183110,
+  "blockFrom": 181800
+ },
+ {
+  "label": "CTA",
+  "phrase": "Subscribe free",
+  "after": 181800,
+  "expect": 184160,
+  "blockFrom": 181800
+ },
+ {
+  "label": "CTA",
+  "phrase": "Signal over",
+  "after": 181800,
+  "expect": 185880,
+  "blockFrom": 181800
+ }
+]
