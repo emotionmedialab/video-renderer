@@ -1,0 +1,181 @@
+{
+ "composition": "LundbeckBex",
+ "chunk": 5,
+ "kit": [
+  "src/kit/lb5.tsx"
+ ],
+ "scenes": [
+  {
+   "n": 19,
+   "title": "width slab stretches under the size column",
+   "peakFrame": 3840,
+   "world": "red",
+   "hero": "tall narrow column standing on a wide slab",
+   "supports": [
+    "Size (column face)",
+    "Width (slab face)"
+   ],
+   "move": "NEW: slab-stretches-wide",
+   "big": true,
+   "note": "a tall narrow 'Size' column flies in from depth on 'size' and stands; on 'The width' a wide slab stretches out from under its foot to both sides (one overshoot, stops) and 'Width' prints on its face; camera pushes in",
+   "camera": [
+    {
+     "cue": "The",
+     "after": 126900
+    }
+   ],
+   "movers": [
+    {
+     "what": "column flies in",
+     "cue": "the",
+     "after": 123700,
+     "durMs": 500
+    },
+    {
+     "what": "slab stretches wide",
+     "cue": "The",
+     "after": 126900,
+     "durMs": 450
+    }
+   ]
+  },
+  {
+   "n": 20,
+   "title": "tray returns, tablet hovers over it",
+   "peakFrame": 4002,
+   "world": "ink",
+   "hero": "the 80-bead tray in its ink band, the tablet hovering in front of it",
+   "supports": [
+    "80+ genetic causes (tray rim)",
+    "bexicaserin (tablet face, red)"
+   ],
+   "move": "fall-and-squash",
+   "big": true,
+   "note": "spine callback, same seats as S2/S3: the tray drops back into its seat with its band (now ink, K3) and squashes on landing (fall-and-squash); '80+ genetic causes' docks on the rim on 'eighty'; on 'test' the tablet comes out of depth and HOVERS in front of the tray (gap + shadow): a test, not a result; its name prints red on 'drug'; camera cranes",
+   "camera": [
+    {
+     "cue": "test",
+     "after": 128680
+    }
+   ],
+   "movers": [
+    {
+     "what": "tray drops into its seat",
+     "cue": "spans",
+     "after": 128600,
+     "durMs": 380
+    },
+    {
+     "what": "rim plate",
+     "cue": "than",
+     "after": 128680,
+     "durMs": 430
+    },
+    {
+     "what": "tablet descends and hovers",
+     "cue": "test",
+     "after": 128680,
+     "durMs": 800
+    },
+    {
+     "what": "tablet name",
+     "cue": "drug",
+     "after": 128680,
+     "durMs": 130
+    }
+   ]
+  },
+  {
+   "n": 21,
+   "title": "label unrolls into a shut gate",
+   "peakFrame": 4264,
+   "world": "paper",
+   "hero": "carton whose broad label unrolls and stops against the regulator's shut gate",
+   "supports": [
+    "Broad label (strip face)",
+    "Still an if (plate on the gate)"
+   ],
+   "move": "NEW: label-hits-gate",
+   "big": true,
+   "note": "a gate (posts, shut panel, padlock) drops on 'accept'; the bexicaserin carton drops on 'label'; on 'could be broad' a white leaflet unrolls out of its side toward the gate, wider than the box, and stops just short of it; 'Still an if' lands on the gate panel on 'still'; camera trucks",
+   "camera": [
+    {
+     "cue": "be",
+     "after": 139259
+    }
+   ],
+   "movers": [
+    {
+     "what": "gate drops",
+     "cue": "accept",
+     "after": 136496,
+     "durMs": 380
+    },
+    {
+     "what": "carton drops",
+     "cue": "label",
+     "after": 136496,
+     "durMs": 380
+    },
+    {
+     "what": "label unrolls into gate",
+     "cue": "be",
+     "after": 139259,
+     "durMs": 560
+    },
+    {
+     "what": "plate lands on gate",
+     "cue": "still",
+     "after": 136496,
+     "durMs": 380
+    }
+   ]
+  },
+  {
+   "n": 22,
+   "title": "sealed envelope comes to rest just above the 2027 lectern",
+   "peakFrame": 4504,
+   "world": "ink",
+   "hero": "sealed Full data envelope hovering just above a lectern shelf",
+   "supports": [
+    "Full data / subgroup detail expected (envelope face)",
+    "Presentations 2027 (lectern front)"
+   ],
+   "move": "NEW: envelope-to-lectern",
+   "big": true,
+   "note": "'Headline results' on 'headline'; a lectern rises on 'Full data'; the sealed envelope flies out of depth on 'presentations' and stops just above the shelf on '2027,' (not delivered yet: gap + shadow); 'subgroup detail expected' prints on 'subgroup'; camera pushes in",
+   "camera": [
+    {
+     "cue": "2027,",
+     "after": 142639
+    }
+   ],
+   "movers": [
+    {
+     "what": "header line",
+     "cue": "headline",
+     "after": 142639,
+     "durMs": 300
+    },
+    {
+     "what": "lectern rises",
+     "cue": "Full",
+     "after": 142639,
+     "durMs": 600
+    },
+    {
+     "what": "envelope flies to shelf",
+     "cue": "presentations",
+     "after": 142639,
+     "durMs": 930
+    },
+    {
+     "what": "subgroup line",
+     "cue": "subgroup",
+     "after": 142639,
+     "durMs": 130
+    }
+   ]
+  }
+ ]
+}

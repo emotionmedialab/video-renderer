@@ -1,0 +1,235 @@
+{
+ "composition": "LundbeckBex",
+ "chunk": 1,
+ "kit": [
+  "src/kit/lb1.tsx"
+ ],
+ "scenes": [
+  {
+   "n": 1,
+   "title": "plate splits into six tags (mid)",
+   "peakFrame": 97,
+   "world": "ink",
+   "hero": "six patient pawns (three short, three tall) with six different tags",
+   "supports": [
+    "No single diagnosis"
+   ],
+   "move": "fall-and-squash",
+   "big": true,
+   "note": "short pawns drop on 'children', tall on 'adults' (cascade); a 'One diagnosis' plate drops in on 'one' and on 'diagnosis.' breaks into six tags, each a different mark, that spring out over each pawn; camera pushes in on the split",
+   "camera": [
+    {
+     "cue": "one",
+     "after": 0
+    }
+   ],
+   "movers": [
+    {
+     "what": "short pawns fall",
+     "cue": "children",
+     "after": 0,
+     "durMs": 600
+    },
+    {
+     "what": "tall pawns fall",
+     "cue": "adults",
+     "after": 0,
+     "durMs": 600
+    },
+    {
+     "what": "plate drops",
+     "cue": "one",
+     "after": 0,
+     "durMs": 300
+    },
+    {
+     "what": "plate splits to tags",
+     "cue": "diagnosis.",
+     "after": 0,
+     "durMs": 600
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "title": "eighty beads pour into a tray (mid)",
+   "peakFrame": 194,
+   "world": "paper",
+   "hero": "tray of 80 beads (10 x 8)",
+   "supports": [
+    "80+ different genes"
+   ],
+   "move": "NEW: beads-pour-into-tray",
+   "big": true,
+   "note": "tray drops on 'known'; 80 beads fall row by row, the last lands on 'eighty'; the label pops on 'genes'; camera cranes down with the pour",
+   "camera": [
+    {
+     "cue": "known",
+     "after": 4670
+    }
+   ],
+   "movers": [
+    {
+     "what": "tray falls",
+     "cue": "known",
+     "after": 4670,
+     "durMs": 400
+    },
+    {
+     "what": "beads pour",
+     "cue": "more",
+     "after": 4670,
+     "durMs": 1400
+    },
+    {
+     "what": "label",
+     "cue": "genes",
+     "after": 4670,
+     "durMs": 130
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "title": "red band cinches the group (mid)",
+   "peakFrame": 327,
+   "world": "ink",
+   "hero": "the same 80-bead tray with a red band cinched round it",
+   "supports": [
+    "DEEs plate (+ 'Seizures and delayed development' on its face)"
+   ],
+   "move": "NEW: band-cinches-group",
+   "big": true,
+   "note": "tray carries over in the same seats; the red band drops from depth over the whole tray on 'group' and cinches (one overshoot); the long name prints on 'developmental' and retires as the DEEs plate drops on 'DEEs.'; second line prints on 'Seizures,'; camera pulls back as the band lands",
+   "camera": [
+    {
+     "cue": "group",
+     "after": 9713
+    }
+   ],
+   "movers": [
+    {
+     "what": "band drops and cinches",
+     "cue": "group",
+     "after": 9713,
+     "durMs": 700
+    },
+    {
+     "what": "long name line",
+     "cue": "developmental",
+     "after": 9713,
+     "durMs": 300
+    },
+    {
+     "what": "DEEs plate drops",
+     "cue": "DEEs.",
+     "after": 9713,
+     "durMs": 400
+    },
+    {
+     "what": "second line",
+     "cue": "Seizures,",
+     "after": 9713,
+     "durMs": 130
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "title": "bottle tips over: empty (mid)",
+   "peakFrame": 745,
+   "world": "paper",
+   "hero": "open pill bottle tipped over a seven-cell organiser: pills in two cells, the rest empty",
+   "supports": [
+    "No medicine approved across all DEEs"
+   ],
+   "move": "NEW: bottle-tips-few-cells",
+   "big": true,
+   "note": "a seven-cell pill organiser drops; the bottle drops beside it on 'medicine'; its ribbed cap pops off on 'approved'; on 'across' the open bottle swings over the organiser and three pills drop into only two cells; headline on 'all'; camera trucks with the swing",
+   "camera": [
+    {
+     "cue": "across",
+     "after": 21350
+    }
+   ],
+   "movers": [
+    {
+     "what": "bottle falls",
+     "cue": "medicine",
+     "after": 21350,
+     "durMs": 600
+    },
+    {
+     "what": "cap pops off",
+     "cue": "approved",
+     "after": 21350,
+     "durMs": 600
+    },
+    {
+     "what": "bottle swings over dish",
+     "cue": "to",
+     "after": 23500,
+     "durMs": 700
+    },
+    {
+     "what": "pills drop into two cells",
+     "cue": "across",
+     "after": 21350,
+     "durMs": 830
+    },
+    {
+     "what": "headline",
+     "cue": "all",
+     "after": 21350,
+     "durMs": 300
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "title": "tablet bursts through the Phase 3 screen (mid)",
+   "peakFrame": 957,
+   "world": "red",
+   "hero": "bexicaserin tablet standing in front of the torn Phase 3 frame",
+   "supports": [
+    "Phase 3 · Lundbeck · Denmark lintel",
+    "torn paper flaps on the posts"
+   ],
+   "move": "NEW: tablet-bursts-through-screen",
+   "big": true,
+   "note": "the Phase 3 frame (Lundbeck · Denmark on the lintel) drops on 'Lundbeck'; the tablet flies in from far depth to a far seat on 'pill,', name prints on 'bexicaserin,'; the paper rises on 'has', hiding it; on 'passed' the tablet bursts through toward the camera; the torn halves swing open and stay on the posts; no slab; camera dollies in with the burst",
+   "camera": [
+    {
+     "cue": "passed",
+     "after": 27080
+    }
+   ],
+   "movers": [
+    {
+     "what": "frame drops",
+     "cue": "Lundbeck",
+     "after": 27080,
+     "durMs": 500
+    },
+    {
+     "what": "tablet flies in from depth",
+     "cue": "its",
+     "after": 27080,
+     "durMs": 700
+    },
+    {
+     "what": "paper rises",
+     "cue": "has",
+     "after": 27080,
+     "durMs": 350
+    },
+    {
+     "what": "tablet bursts through",
+     "cue": "passed",
+     "after": 27080,
+     "durMs": 420
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,191 @@
+{
+ "composition": "LundbeckBex",
+ "chunk": 4,
+ "kit": [
+  "src/kit/lb4.tsx"
+ ],
+ "scenes": [
+  {
+   "n": 15,
+   "title": "flask slides away, till prints Bought",
+   "peakFrame": 2922,
+   "world": "red",
+   "hero": "ink till with a torn-off receipt standing out of its slot",
+   "supports": [
+    "Bought (receipt face)"
+   ],
+   "move": "NEW: receipt-tears-off",
+   "big": true,
+   "note": "a white lab flask lands; a till lands on 'did'; the flask stays upright and slides out of frame on 'discover' (gone); on 'this' a receipt prints up out of the till ('Bought') and tears off with one small hop on 'drug.'; camera cranes",
+   "camera": [
+    {
+     "cue": "not",
+     "after": 94000
+    }
+   ],
+   "movers": [
+    {
+     "what": "flask falls",
+     "cue": "Lundbeck",
+     "after": 93900,
+     "durMs": 300
+    },
+    {
+     "what": "till falls",
+     "cue": "did",
+     "after": 94000,
+     "durMs": 380
+    },
+    {
+     "what": "flask slides out of frame",
+     "cue": "discover",
+     "after": 94000,
+     "durMs": 700
+    },
+    {
+     "what": "receipt prints",
+     "cue": "this",
+     "after": 94000,
+     "durMs": 600
+    },
+    {
+     "what": "receipt tears off",
+     "cue": "drug.",
+     "after": 94000,
+     "durMs": 400
+    }
+   ]
+  },
+  {
+   "n": 16,
+   "title": "brick hovers, longboard rolls in under it",
+   "peakFrame": 3255,
+   "world": "ink",
+   "hero": "red longboard with the cash brick on its deck and the S5 tablet at the front",
+   "supports": [
+    "brick face: $60 a share · cash → about $2.6B (one line at a time)",
+    "Longboard (deck face)"
+   ],
+   "move": "fall-and-squash",
+   "big": true,
+   "note": "variant of fall-and-squash (the cash brick drops, hovers, then lands and squashes on the deck) + the longboard rolls in under it; header on 'October' retires; a cash brick drops on '$60' and hovers; the longboard rolls in under it on 'in … Longboard' (wheels turn, stop); on 'about $2.6' the brick lands on the deck; the tablet (S5 callback, voiced as bexicaserin) drops onto the deck front on 'bexicaserin'; the brick's '$60 a share · cash' line swaps to 'about $2.6B' as it lands; camera trucks with the board",
+   "camera": [
+    {
+     "cue": "Longboard",
+     "after": 98495
+    }
+   ],
+   "movers": [
+    {
+     "what": "header line",
+     "cue": "October",
+     "after": 98495,
+     "durMs": 300
+    },
+    {
+     "what": "brick drops, hovers",
+     "cue": "$60",
+     "after": 98495,
+     "durMs": 500
+    },
+    {
+     "what": "longboard rolls in",
+     "cue": "in",
+     "after": 102000,
+     "durMs": 800
+    },
+    {
+     "what": "brick lands on deck",
+     "cue": "about",
+     "after": 105000,
+     "durMs": 600
+    },
+    {
+     "what": "tablet drops",
+     "cue": "bexicaserin",
+     "after": 98495,
+     "durMs": 400
+    }
+   ]
+  },
+  {
+   "n": 17,
+   "title": "money bag weighs on a spring scale",
+   "peakFrame": 3426,
+   "world": "paper",
+   "hero": "spring scale (visible coil) with the money bag on its hook",
+   "supports": [
+    "reading: $1.5–2B / Lundbeck, 2024 estimate (scale window)"
+   ],
+   "move": "NEW: bag-weighs-on-scale",
+   "big": true,
+   "note": "the spring scale lowers from the top on 'At the time,'; on 'peak' a money bag flies out of depth onto its hook and the spring stretches (one overshoot, stops); the reading prints in the window on '$1.5'; camera cranes down",
+   "camera": [
+    {
+     "cue": "peak",
+     "after": 110386
+    }
+   ],
+   "movers": [
+    {
+     "what": "scale lowers",
+     "cue": "At",
+     "after": 110386,
+     "durMs": 500
+    },
+    {
+     "what": "bag flies onto hook, spring stretches",
+     "cue": "peak",
+     "after": 110386,
+     "durMs": 1000
+    },
+    {
+     "what": "reading",
+     "cue": "at",
+     "after": 113000,
+     "durMs": 330
+    }
+   ]
+  },
+  {
+   "n": 18,
+   "title": "22 figures drop into a US outline",
+   "peakFrame": 3588,
+   "world": "ink",
+   "hero": "22 person figures standing in a US outline (1 = 10,000 people)",
+   "supports": [
+    "About 220,000 people in the US",
+    "key plate: 1 figure = 10,000 people · Lundbeck estimate, 2024"
+   ],
+   "move": "NEW: figures-fill-us-outline",
+   "big": true,
+   "note": "22 person figures drop in from the west coast eastward, filling a US outline, the last lands on '220,000'; the line prints on '220,000'; the key plate drops on 'people'; camera pulls back",
+   "camera": [
+    {
+     "cue": "220,000",
+     "after": 115900
+    }
+   ],
+   "movers": [
+    {
+     "what": "figures drop west to east",
+     "cue": "estimated",
+     "after": 115800,
+     "durMs": 1360
+    },
+    {
+     "what": "header line",
+     "cue": "220,000",
+     "after": 115900,
+     "durMs": 300
+    },
+    {
+     "what": "key plate falls",
+     "cue": "people",
+     "after": 115900,
+     "durMs": 400
+    }
+   ]
+  }
+ ]
+}

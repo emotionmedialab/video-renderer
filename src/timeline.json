@@ -1,0 +1,3110 @@
+{
+  "durationMs": 181200,
+  "fps": 30,
+  "meta": {
+    "title": "Lundbeck's Bexicaserin Wins Phase 3 Across Rare Epilepsies",
+    "intro": "More than eighty genes. No shared seizure medicine. One trial across all of them.",
+    "cta": "The Catalyst Brief is free, once a week. Signal over noise."
+  },
+  "sections": [
+    {
+      "index": 0,
+      "title": "No shared medicine",
+      "startMs": 80
+    },
+    {
+      "index": 1,
+      "title": "The result",
+      "startMs": 35549
+    },
+    {
+      "index": 2,
+      "title": "The bet",
+      "startMs": 94000
+    },
+    {
+      "index": 3,
+      "title": "Our read",
+      "startMs": 122950
+    },
+    {
+      "index": 4,
+      "title": "The next date",
+      "startMs": 151650
+    }
+  ],
+  "beats": [
+    {
+      "index": 0,
+      "sectionIndex": 0,
+      "section": "No shared medicine",
+      "text": "The children and adults in this trial did not share one diagnosis. Among those with a known genetic cause, more than eighty different genes were involved.",
+      "cue": null,
+      "startMs": 80,
+      "endMs": 9713
+    },
+    {
+      "index": 1,
+      "sectionIndex": 0,
+      "section": "No shared medicine",
+      "text": "What they did share was a group of severe epilepsies called developmental and epileptic encephalopathies, or DEEs. Seizures, and delayed development.",
+      "cue": null,
+      "startMs": 9713,
+      "endMs": 21350
+    },
+    {
+      "index": 2,
+      "sectionIndex": 0,
+      "section": "No shared medicine",
+      "text": "Today, no seizure medicine is approved to treat seizures across all DEEs.",
+      "cue": null,
+      "startMs": 21350,
+      "endMs": 27080
+    },
+    {
+      "index": 3,
+      "sectionIndex": 0,
+      "section": "No shared medicine",
+      "text": "Now the Danish drugmaker Lundbeck says its pill, bexicaserin, has passed a phase three trial built across that whole group.",
+      "cue": null,
+      "startMs": 27080,
+      "endMs": 35549
+    },
+    {
+      "index": 4,
+      "sectionIndex": 1,
+      "section": "The result",
+      "text": "The trial is called DEEp OCEAN. It enrolled 367 patients, randomly assigned to bexicaserin or placebo, and neither patients nor doctors knew which. People with Dravet syndrome were left out. They have a trial of their own.",
+      "cue": null,
+      "startMs": 35549,
+      "endMs": 50560
+    },
+    {
+      "index": 5,
+      "sectionIndex": 1,
+      "section": "The result",
+      "text": "Over fifteen weeks, monthly countable motor seizures fell by 47% on the drug. On placebo, 4%.",
+      "cue": null,
+      "startMs": 50560,
+      "endMs": 58720
+    },
+    {
+      "index": 6,
+      "sectionIndex": 1,
+      "section": "The result",
+      "text": "That met the main goal, with a p-value below 0.0001. Every key secondary goal was met as well, and the effect held in Lennox-Gastaut syndrome and in the wider group of other DEEs.",
+      "cue": null,
+      "startMs": 58720,
+      "endMs": 72920
+    },
+    {
+      "index": 7,
+      "sectionIndex": 1,
+      "section": "The result",
+      "text": "The most common side effects were sleepiness, lower appetite, weight loss, constipation and upper respiratory infections. Most were mild to moderate.",
+      "cue": null,
+      "startMs": 72920,
+      "endMs": 83697
+    },
+    {
+      "index": 8,
+      "sectionIndex": 1,
+      "section": "The result",
+      "text": "Bexicaserin acts on a single serotonin receptor, called 5-HT2C. Lundbeck says it calms overexcited brain circuits from two directions at once.",
+      "cue": null,
+      "startMs": 83697,
+      "endMs": 94000
+    },
+    {
+      "index": 9,
+      "sectionIndex": 2,
+      "section": "The bet",
+      "text": "Lundbeck did not discover this drug. It bought it.",
+      "cue": null,
+      "startMs": 94000,
+      "endMs": 98495
+    },
+    {
+      "index": 10,
+      "sectionIndex": 2,
+      "section": "The bet",
+      "text": "In October 2024, Lundbeck agreed to pay $60 a share in cash for Longboard Pharmaceuticals, about $2.6 billion, with bexicaserin as the lead asset.",
+      "cue": null,
+      "startMs": 98495,
+      "endMs": 110386
+    },
+    {
+      "index": 11,
+      "sectionIndex": 2,
+      "section": "The bet",
+      "text": "At the time, it put the drug's global peak sales potential at $1.5 to $2 billion, and estimated that about 220,000 people in the US live with a DEE syndrome.",
+      "cue": null,
+      "startMs": 110386,
+      "endMs": 122950
+    },
+    {
+      "index": 12,
+      "sectionIndex": 3,
+      "section": "Our read",
+      "text": "In our view, the size of the effect is not the most interesting part. The width is.",
+      "cue": null,
+      "startMs": 122950,
+      "endMs": 127840
+    },
+    {
+      "index": 13,
+      "sectionIndex": 3,
+      "section": "Our read",
+      "text": "A trial that spans more than eighty genetic causes is a test of whether one drug can serve a group that has never had a shared treatment. If regulators accept that design, the label could be broad as well. That is still an if.",
+      "cue": null,
+      "startMs": 127840,
+      "endMs": 142639
+    },
+    {
+      "index": 14,
+      "sectionIndex": 3,
+      "section": "Our read",
+      "text": "And these are headline results. Full data come through scientific presentations in 2027, which is where the detail by subgroup should appear.",
+      "cue": null,
+      "startMs": 142639,
+      "endMs": 151650
+    },
+    {
+      "index": 15,
+      "sectionIndex": 4,
+      "section": "The next date",
+      "text": "Bexicaserin is not approved anywhere. Lundbeck plans a single US filing, built on two phase three trials.",
+      "cue": null,
+      "startMs": 151650,
+      "endMs": 159753
+    },
+    {
+      "index": 16,
+      "sectionIndex": 4,
+      "section": "The next date",
+      "text": "The second is DEEp SEA, in Dravet syndrome. It finished recruiting more than a hundred patients in September, with results expected in the first quarter of 2027.",
+      "cue": null,
+      "startMs": 159753,
+      "endMs": 169553
+    },
+    {
+      "index": 17,
+      "sectionIndex": 4,
+      "section": "The next date",
+      "text": "If both hold, the filing is planned for around mid-2027. Until then, the number to wait for is Dravet's.",
+      "cue": null,
+      "startMs": 169553,
+      "endMs": 177064
+    },
+    {
+      "index": 18,
+      "sectionIndex": 4,
+      "section": "The next date",
+      "text": "The Catalyst Brief is free, once a week. Signal over noise.",
+      "cue": null,
+      "startMs": 177064,
+      "endMs": 181200
+    }
+  ],
+  "words": [
+    {
+      "raw": "The",
+      "beat": 0,
+      "startMs": 80,
+      "endMs": 180
+    },
+    {
+      "raw": "children",
+      "beat": 0,
+      "startMs": 180,
+      "endMs": 680
+    },
+    {
+      "raw": "and",
+      "beat": 0,
+      "startMs": 680,
+      "endMs": 840
+    },
+    {
+      "raw": "adults",
+      "beat": 0,
+      "startMs": 840,
+      "endMs": 1190
+    },
+    {
+      "raw": "in",
+      "beat": 0,
+      "startMs": 1190,
+      "endMs": 1320
+    },
+    {
+      "raw": "this",
+      "beat": 0,
+      "startMs": 1320,
+      "endMs": 1550
+    },
+    {
+      "raw": "trial",
+      "beat": 0,
+      "startMs": 1550,
+      "endMs": 1970
+    },
+    {
+      "raw": "did",
+      "beat": 0,
+      "startMs": 1970,
+      "endMs": 2170
+    },
+    {
+      "raw": "not",
+      "beat": 0,
+      "startMs": 2170,
+      "endMs": 2440
+    },
+    {
+      "raw": "share",
+      "beat": 0,
+      "startMs": 2440,
+      "endMs": 2890
+    },
+    {
+      "raw": "one",
+      "beat": 0,
+      "startMs": 2890,
+      "endMs": 3150
+    },
+    {
+      "raw": "diagnosis.",
+      "beat": 0,
+      "startMs": 3150,
+      "endMs": 4320
+    },
+    {
+      "raw": "Among",
+      "beat": 0,
+      "startMs": 4471,
+      "endMs": 4670
+    },
+    {
+      "raw": "those",
+      "beat": 0,
+      "startMs": 4670,
+      "endMs": 5010
+    },
+    {
+      "raw": "with",
+      "beat": 0,
+      "startMs": 5010,
+      "endMs": 5300
+    },
+    {
+      "raw": "a",
+      "beat": 0,
+      "startMs": 5300,
+      "endMs": 5370
+    },
+    {
+      "raw": "known",
+      "beat": 0,
+      "startMs": 5370,
+      "endMs": 5720
+    },
+    {
+      "raw": "genetic",
+      "beat": 0,
+      "startMs": 5720,
+      "endMs": 6210
+    },
+    {
+      "raw": "cause,",
+      "beat": 0,
+      "startMs": 6210,
+      "endMs": 6870
+    },
+    {
+      "raw": "more",
+      "beat": 0,
+      "startMs": 6873,
+      "endMs": 6940
+    },
+    {
+      "raw": "than",
+      "beat": 0,
+      "startMs": 6940,
+      "endMs": 7160
+    },
+    {
+      "raw": "eighty",
+      "beat": 0,
+      "startMs": 7160,
+      "endMs": 7490
+    },
+    {
+      "raw": "different",
+      "beat": 0,
+      "startMs": 7490,
+      "endMs": 8000
+    },
+    {
+      "raw": "genes",
+      "beat": 0,
+      "startMs": 8000,
+      "endMs": 8310
+    },
+    {
+      "raw": "were",
+      "beat": 0,
+      "startMs": 8310,
+      "endMs": 8560
+    },
+    {
+      "raw": "involved.",
+      "beat": 0,
+      "startMs": 8560,
+      "endMs": 9520
+    },
+    {
+      "raw": "What",
+      "beat": 1,
+      "startMs": 9713,
+      "endMs": 9810
+    },
+    {
+      "raw": "they",
+      "beat": 1,
+      "startMs": 9810,
+      "endMs": 10130
+    },
+    {
+      "raw": "did",
+      "beat": 1,
+      "startMs": 10130,
+      "endMs": 10320
+    },
+    {
+      "raw": "share",
+      "beat": 1,
+      "startMs": 10320,
+      "endMs": 10670
+    },
+    {
+      "raw": "was",
+      "beat": 1,
+      "startMs": 10670,
+      "endMs": 10880
+    },
+    {
+      "raw": "a",
+      "beat": 1,
+      "startMs": 10880,
+      "endMs": 10950
+    },
+    {
+      "raw": "group",
+      "beat": 1,
+      "startMs": 10950,
+      "endMs": 11330
+    },
+    {
+      "raw": "of",
+      "beat": 1,
+      "startMs": 11330,
+      "endMs": 11450
+    },
+    {
+      "raw": "severe",
+      "beat": 1,
+      "startMs": 11450,
+      "endMs": 11920
+    },
+    {
+      "raw": "epilepsies",
+      "beat": 1,
+      "startMs": 11920,
+      "endMs": 12640
+    },
+    {
+      "raw": "called",
+      "beat": 1,
+      "startMs": 12640,
+      "endMs": 12960
+    },
+    {
+      "raw": "developmental",
+      "beat": 1,
+      "startMs": 12960,
+      "endMs": 13760
+    },
+    {
+      "raw": "and",
+      "beat": 1,
+      "startMs": 13760,
+      "endMs": 13920
+    },
+    {
+      "raw": "epileptic",
+      "beat": 1,
+      "startMs": 13920,
+      "endMs": 14640
+    },
+    {
+      "raw": "encephalopathies,",
+      "beat": 1,
+      "startMs": 14640,
+      "endMs": 16050
+    },
+    {
+      "raw": "or",
+      "beat": 1,
+      "startMs": 16050,
+      "endMs": 16400
+    },
+    {
+      "raw": "DEEs.",
+      "beat": 1,
+      "startMs": 16400,
+      "endMs": 18330
+    },
+    {
+      "raw": "Seizures,",
+      "beat": 1,
+      "startMs": 18331,
+      "endMs": 18980
+    },
+    {
+      "raw": "and",
+      "beat": 1,
+      "startMs": 18980,
+      "endMs": 19290
+    },
+    {
+      "raw": "delayed",
+      "beat": 1,
+      "startMs": 19290,
+      "endMs": 20020
+    },
+    {
+      "raw": "development.",
+      "beat": 1,
+      "startMs": 20020,
+      "endMs": 21200
+    },
+    {
+      "raw": "Today,",
+      "beat": 2,
+      "startMs": 21350,
+      "endMs": 21700
+    },
+    {
+      "raw": "no",
+      "beat": 2,
+      "startMs": 21700,
+      "endMs": 22040
+    },
+    {
+      "raw": "seizure",
+      "beat": 2,
+      "startMs": 22040,
+      "endMs": 22340
+    },
+    {
+      "raw": "medicine",
+      "beat": 2,
+      "startMs": 22340,
+      "endMs": 22920
+    },
+    {
+      "raw": "is",
+      "beat": 2,
+      "startMs": 22920,
+      "endMs": 23060
+    },
+    {
+      "raw": "approved",
+      "beat": 2,
+      "startMs": 23060,
+      "endMs": 23640
+    },
+    {
+      "raw": "to",
+      "beat": 2,
+      "startMs": 23640,
+      "endMs": 23820
+    },
+    {
+      "raw": "treat",
+      "beat": 2,
+      "startMs": 23820,
+      "endMs": 24140
+    },
+    {
+      "raw": "seizures",
+      "beat": 2,
+      "startMs": 24140,
+      "endMs": 24720
+    },
+    {
+      "raw": "across",
+      "beat": 2,
+      "startMs": 24720,
+      "endMs": 25250
+    },
+    {
+      "raw": "all",
+      "beat": 2,
+      "startMs": 25250,
+      "endMs": 25720
+    },
+    {
+      "raw": "DEEs.",
+      "beat": 2,
+      "startMs": 25720,
+      "endMs": 26960
+    },
+    {
+      "raw": "Now",
+      "beat": 3,
+      "startMs": 27080,
+      "endMs": 27330
+    },
+    {
+      "raw": "the",
+      "beat": 3,
+      "startMs": 27330,
+      "endMs": 27670
+    },
+    {
+      "raw": "Danish",
+      "beat": 3,
+      "startMs": 27670,
+      "endMs": 28000
+    },
+    {
+      "raw": "drugmaker",
+      "beat": 3,
+      "startMs": 28000,
+      "endMs": 28680
+    },
+    {
+      "raw": "Lundbeck",
+      "beat": 3,
+      "startMs": 28680,
+      "endMs": 29340
+    },
+    {
+      "raw": "says",
+      "beat": 3,
+      "startMs": 29340,
+      "endMs": 29670
+    },
+    {
+      "raw": "its",
+      "beat": 3,
+      "startMs": 29670,
+      "endMs": 29810
+    },
+    {
+      "raw": "pill,",
+      "beat": 3,
+      "startMs": 29810,
+      "endMs": 30320
+    },
+    {
+      "raw": "bexicaserin,",
+      "beat": 3,
+      "startMs": 30320,
+      "endMs": 31300
+    },
+    {
+      "raw": "has",
+      "beat": 3,
+      "startMs": 31300,
+      "endMs": 31700
+    },
+    {
+      "raw": "passed",
+      "beat": 3,
+      "startMs": 31700,
+      "endMs": 32000
+    },
+    {
+      "raw": "a",
+      "beat": 3,
+      "startMs": 32000,
+      "endMs": 32070
+    },
+    {
+      "raw": "phase",
+      "beat": 3,
+      "startMs": 32070,
+      "endMs": 32460
+    },
+    {
+      "raw": "three",
+      "beat": 3,
+      "startMs": 32460,
+      "endMs": 32760
+    },
+    {
+      "raw": "trial",
+      "beat": 3,
+      "startMs": 32760,
+      "endMs": 33080
+    },
+    {
+      "raw": "built",
+      "beat": 3,
+      "startMs": 33080,
+      "endMs": 33470
+    },
+    {
+      "raw": "across",
+      "beat": 3,
+      "startMs": 33470,
+      "endMs": 33940
+    },
+    {
+      "raw": "that",
+      "beat": 3,
+      "startMs": 33940,
+      "endMs": 34250
+    },
+    {
+      "raw": "whole",
+      "beat": 3,
+      "startMs": 34250,
+      "endMs": 34670
+    },
+    {
+      "raw": "group.",
+      "beat": 3,
+      "startMs": 34670,
+      "endMs": 35360
+    },
+    {
+      "raw": "The",
+      "beat": 4,
+      "startMs": 35549,
+      "endMs": 35610
+    },
+    {
+      "raw": "trial",
+      "beat": 4,
+      "startMs": 35610,
+      "endMs": 36030
+    },
+    {
+      "raw": "is",
+      "beat": 4,
+      "startMs": 36030,
+      "endMs": 36210
+    },
+    {
+      "raw": "called",
+      "beat": 4,
+      "startMs": 36210,
+      "endMs": 36740
+    },
+    {
+      "raw": "DEEp",
+      "beat": 4,
+      "startMs": 36740,
+      "endMs": 37050
+    },
+    {
+      "raw": "OCEAN.",
+      "beat": 4,
+      "startMs": 37050,
+      "endMs": 37960
+    },
+    {
+      "raw": "It",
+      "beat": 4,
+      "startMs": 38017,
+      "endMs": 38017
+    },
+    {
+      "raw": "enrolled",
+      "beat": 4,
+      "startMs": 38200,
+      "endMs": 38780
+    },
+    {
+      "raw": "367",
+      "beat": 4,
+      "startMs": 38780,
+      "endMs": 39710
+    },
+    {
+      "raw": "patients,",
+      "beat": 4,
+      "startMs": 39710,
+      "endMs": 40560
+    },
+    {
+      "raw": "randomly",
+      "beat": 4,
+      "startMs": 40560,
+      "endMs": 41160
+    },
+    {
+      "raw": "assigned",
+      "beat": 4,
+      "startMs": 41160,
+      "endMs": 41760
+    },
+    {
+      "raw": "to",
+      "beat": 4,
+      "startMs": 41760,
+      "endMs": 41910
+    },
+    {
+      "raw": "bexicaserin",
+      "beat": 4,
+      "startMs": 41910,
+      "endMs": 42730
+    },
+    {
+      "raw": "or",
+      "beat": 4,
+      "startMs": 42730,
+      "endMs": 42920
+    },
+    {
+      "raw": "placebo,",
+      "beat": 4,
+      "startMs": 42920,
+      "endMs": 43770
+    },
+    {
+      "raw": "and",
+      "beat": 4,
+      "startMs": 43774,
+      "endMs": 43780
+    },
+    {
+      "raw": "neither",
+      "beat": 4,
+      "startMs": 43780,
+      "endMs": 44230
+    },
+    {
+      "raw": "patients",
+      "beat": 4,
+      "startMs": 44230,
+      "endMs": 44700
+    },
+    {
+      "raw": "nor",
+      "beat": 4,
+      "startMs": 44700,
+      "endMs": 44880
+    },
+    {
+      "raw": "doctors",
+      "beat": 4,
+      "startMs": 44880,
+      "endMs": 45400
+    },
+    {
+      "raw": "knew",
+      "beat": 4,
+      "startMs": 45400,
+      "endMs": 45550
+    },
+    {
+      "raw": "which.",
+      "beat": 4,
+      "startMs": 45550,
+      "endMs": 46080
+    },
+    {
+      "raw": "People",
+      "beat": 4,
+      "startMs": 46080,
+      "endMs": 46810
+    },
+    {
+      "raw": "with",
+      "beat": 4,
+      "startMs": 46813,
+      "endMs": 46890
+    },
+    {
+      "raw": "Dravet",
+      "beat": 4,
+      "startMs": 46890,
+      "endMs": 47370
+    },
+    {
+      "raw": "syndrome",
+      "beat": 4,
+      "startMs": 47370,
+      "endMs": 48010
+    },
+    {
+      "raw": "were",
+      "beat": 4,
+      "startMs": 48010,
+      "endMs": 48340
+    },
+    {
+      "raw": "left",
+      "beat": 4,
+      "startMs": 48340,
+      "endMs": 48680
+    },
+    {
+      "raw": "out.",
+      "beat": 4,
+      "startMs": 48680,
+      "endMs": 49360
+    },
+    {
+      "raw": "They",
+      "beat": 4,
+      "startMs": 49360,
+      "endMs": 49400
+    },
+    {
+      "raw": "have",
+      "beat": 4,
+      "startMs": 49400,
+      "endMs": 49600
+    },
+    {
+      "raw": "a",
+      "beat": 4,
+      "startMs": 49600,
+      "endMs": 49650
+    },
+    {
+      "raw": "trial",
+      "beat": 4,
+      "startMs": 49650,
+      "endMs": 49900
+    },
+    {
+      "raw": "of",
+      "beat": 4,
+      "startMs": 49900,
+      "endMs": 50000
+    },
+    {
+      "raw": "their",
+      "beat": 4,
+      "startMs": 50000,
+      "endMs": 50250
+    },
+    {
+      "raw": "own.",
+      "beat": 4,
+      "startMs": 50250,
+      "endMs": 50560
+    },
+    {
+      "raw": "Over",
+      "beat": 5,
+      "startMs": 50560,
+      "endMs": 51390
+    },
+    {
+      "raw": "fifteen",
+      "beat": 5,
+      "startMs": 51399,
+      "endMs": 51970
+    },
+    {
+      "raw": "weeks,",
+      "beat": 5,
+      "startMs": 51970,
+      "endMs": 52880
+    },
+    {
+      "raw": "monthly",
+      "beat": 5,
+      "startMs": 52880,
+      "endMs": 53260
+    },
+    {
+      "raw": "countable",
+      "beat": 5,
+      "startMs": 53260,
+      "endMs": 53850
+    },
+    {
+      "raw": "motor",
+      "beat": 5,
+      "startMs": 53850,
+      "endMs": 54180
+    },
+    {
+      "raw": "seizures",
+      "beat": 5,
+      "startMs": 54180,
+      "endMs": 54720
+    },
+    {
+      "raw": "fell",
+      "beat": 5,
+      "startMs": 54720,
+      "endMs": 55100
+    },
+    {
+      "raw": "by",
+      "beat": 5,
+      "startMs": 55100,
+      "endMs": 55400
+    },
+    {
+      "raw": "47%",
+      "beat": 5,
+      "startMs": 55400,
+      "endMs": 56400
+    },
+    {
+      "raw": "on",
+      "beat": 5,
+      "startMs": 56400,
+      "endMs": 56480
+    },
+    {
+      "raw": "the",
+      "beat": 5,
+      "startMs": 56480,
+      "endMs": 56560
+    },
+    {
+      "raw": "drug.",
+      "beat": 5,
+      "startMs": 56560,
+      "endMs": 56880
+    },
+    {
+      "raw": "On",
+      "beat": 5,
+      "startMs": 57521,
+      "endMs": 57521
+    },
+    {
+      "raw": "placebo,",
+      "beat": 5,
+      "startMs": 57650,
+      "endMs": 58000
+    },
+    {
+      "raw": "4%.",
+      "beat": 5,
+      "startMs": 58000,
+      "endMs": 58720
+    },
+    {
+      "raw": "That",
+      "beat": 6,
+      "startMs": 58720,
+      "endMs": 59130
+    },
+    {
+      "raw": "met",
+      "beat": 6,
+      "startMs": 59130,
+      "endMs": 59260
+    },
+    {
+      "raw": "the",
+      "beat": 6,
+      "startMs": 59878,
+      "endMs": 59880
+    },
+    {
+      "raw": "main",
+      "beat": 6,
+      "startMs": 59880,
+      "endMs": 60170
+    },
+    {
+      "raw": "goal,",
+      "beat": 6,
+      "startMs": 60170,
+      "endMs": 60770
+    },
+    {
+      "raw": "with",
+      "beat": 6,
+      "startMs": 60770,
+      "endMs": 61170
+    },
+    {
+      "raw": "a",
+      "beat": 6,
+      "startMs": 61170,
+      "endMs": 61380
+    },
+    {
+      "raw": "p-value",
+      "beat": 6,
+      "startMs": 61380,
+      "endMs": 61990
+    },
+    {
+      "raw": "below",
+      "beat": 6,
+      "startMs": 61990,
+      "endMs": 62510
+    },
+    {
+      "raw": "0.0001.",
+      "beat": 6,
+      "startMs": 62510,
+      "endMs": 64480
+    },
+    {
+      "raw": "Every",
+      "beat": 6,
+      "startMs": 64480,
+      "endMs": 65130
+    },
+    {
+      "raw": "key",
+      "beat": 6,
+      "startMs": 65202,
+      "endMs": 65202
+    },
+    {
+      "raw": "secondary",
+      "beat": 6,
+      "startMs": 65350,
+      "endMs": 65860
+    },
+    {
+      "raw": "goal",
+      "beat": 6,
+      "startMs": 65860,
+      "endMs": 66180
+    },
+    {
+      "raw": "was",
+      "beat": 6,
+      "startMs": 66180,
+      "endMs": 66420
+    },
+    {
+      "raw": "met",
+      "beat": 6,
+      "startMs": 66420,
+      "endMs": 66660
+    },
+    {
+      "raw": "as",
+      "beat": 6,
+      "startMs": 66660,
+      "endMs": 66820
+    },
+    {
+      "raw": "well,",
+      "beat": 6,
+      "startMs": 66820,
+      "endMs": 67290
+    },
+    {
+      "raw": "and",
+      "beat": 6,
+      "startMs": 67290,
+      "endMs": 67540
+    },
+    {
+      "raw": "the",
+      "beat": 6,
+      "startMs": 67540,
+      "endMs": 68000
+    },
+    {
+      "raw": "effect",
+      "beat": 6,
+      "startMs": 68001,
+      "endMs": 68360
+    },
+    {
+      "raw": "held",
+      "beat": 6,
+      "startMs": 68360,
+      "endMs": 68640
+    },
+    {
+      "raw": "in",
+      "beat": 6,
+      "startMs": 68640,
+      "endMs": 68750
+    },
+    {
+      "raw": "Lennox-Gastaut",
+      "beat": 6,
+      "startMs": 68750,
+      "endMs": 69820
+    },
+    {
+      "raw": "syndrome",
+      "beat": 6,
+      "startMs": 69820,
+      "endMs": 70560
+    },
+    {
+      "raw": "and",
+      "beat": 6,
+      "startMs": 70560,
+      "endMs": 70780
+    },
+    {
+      "raw": "in",
+      "beat": 6,
+      "startMs": 70780,
+      "endMs": 70930
+    },
+    {
+      "raw": "the",
+      "beat": 6,
+      "startMs": 70930,
+      "endMs": 71150
+    },
+    {
+      "raw": "wider",
+      "beat": 6,
+      "startMs": 71150,
+      "endMs": 71510
+    },
+    {
+      "raw": "group",
+      "beat": 6,
+      "startMs": 71510,
+      "endMs": 71890
+    },
+    {
+      "raw": "of",
+      "beat": 6,
+      "startMs": 71890,
+      "endMs": 72040
+    },
+    {
+      "raw": "other",
+      "beat": 6,
+      "startMs": 72040,
+      "endMs": 72410
+    },
+    {
+      "raw": "DEEs.",
+      "beat": 6,
+      "startMs": 72410,
+      "endMs": 72920
+    },
+    {
+      "raw": "The",
+      "beat": 7,
+      "startMs": 72920,
+      "endMs": 73140
+    },
+    {
+      "raw": "most",
+      "beat": 7,
+      "startMs": 73700,
+      "endMs": 73700
+    },
+    {
+      "raw": "common",
+      "beat": 7,
+      "startMs": 73795,
+      "endMs": 73890
+    },
+    {
+      "raw": "side",
+      "beat": 7,
+      "startMs": 73890,
+      "endMs": 74190
+    },
+    {
+      "raw": "effects",
+      "beat": 7,
+      "startMs": 74190,
+      "endMs": 74760
+    },
+    {
+      "raw": "were",
+      "beat": 7,
+      "startMs": 74760,
+      "endMs": 75010
+    },
+    {
+      "raw": "sleepiness,",
+      "beat": 7,
+      "startMs": 75010,
+      "endMs": 76000
+    },
+    {
+      "raw": "lower",
+      "beat": 7,
+      "startMs": 76000,
+      "endMs": 76320
+    },
+    {
+      "raw": "appetite,",
+      "beat": 7,
+      "startMs": 76320,
+      "endMs": 77320
+    },
+    {
+      "raw": "weight",
+      "beat": 7,
+      "startMs": 77325,
+      "endMs": 77360
+    },
+    {
+      "raw": "loss,",
+      "beat": 7,
+      "startMs": 77550,
+      "endMs": 77750
+    },
+    {
+      "raw": "constipation",
+      "beat": 7,
+      "startMs": 77750,
+      "endMs": 78300
+    },
+    {
+      "raw": "and",
+      "beat": 7,
+      "startMs": 78300,
+      "endMs": 78650
+    },
+    {
+      "raw": "upper",
+      "beat": 7,
+      "startMs": 78650,
+      "endMs": 79220
+    },
+    {
+      "raw": "respiratory",
+      "beat": 7,
+      "startMs": 79220,
+      "endMs": 79940
+    },
+    {
+      "raw": "infections.",
+      "beat": 7,
+      "startMs": 79940,
+      "endMs": 80800
+    },
+    {
+      "raw": "Most",
+      "beat": 7,
+      "startMs": 81455,
+      "endMs": 81690
+    },
+    {
+      "raw": "were",
+      "beat": 7,
+      "startMs": 81690,
+      "endMs": 82020
+    },
+    {
+      "raw": "mild",
+      "beat": 7,
+      "startMs": 82020,
+      "endMs": 82430
+    },
+    {
+      "raw": "to",
+      "beat": 7,
+      "startMs": 82430,
+      "endMs": 82520
+    },
+    {
+      "raw": "moderate.",
+      "beat": 7,
+      "startMs": 82520,
+      "endMs": 83610
+    },
+    {
+      "raw": "Bexicaserin",
+      "beat": 8,
+      "startMs": 83697,
+      "endMs": 84340
+    },
+    {
+      "raw": "acts",
+      "beat": 8,
+      "startMs": 84340,
+      "endMs": 84690
+    },
+    {
+      "raw": "on",
+      "beat": 8,
+      "startMs": 84690,
+      "endMs": 84920
+    },
+    {
+      "raw": "a",
+      "beat": 8,
+      "startMs": 84920,
+      "endMs": 84920
+    },
+    {
+      "raw": "single",
+      "beat": 8,
+      "startMs": 85000,
+      "endMs": 85420
+    },
+    {
+      "raw": "serotonin",
+      "beat": 8,
+      "startMs": 85420,
+      "endMs": 86180
+    },
+    {
+      "raw": "receptor,",
+      "beat": 8,
+      "startMs": 86180,
+      "endMs": 87130
+    },
+    {
+      "raw": "called",
+      "beat": 8,
+      "startMs": 87130,
+      "endMs": 87650
+    },
+    {
+      "raw": "5-HT2C.",
+      "beat": 8,
+      "startMs": 87650,
+      "endMs": 88800
+    },
+    {
+      "raw": "Lundbeck",
+      "beat": 8,
+      "startMs": 88800,
+      "endMs": 89610
+    },
+    {
+      "raw": "says",
+      "beat": 8,
+      "startMs": 89610,
+      "endMs": 89940
+    },
+    {
+      "raw": "it",
+      "beat": 8,
+      "startMs": 89940,
+      "endMs": 90120
+    },
+    {
+      "raw": "calms",
+      "beat": 8,
+      "startMs": 90120,
+      "endMs": 90640
+    },
+    {
+      "raw": "overexcited",
+      "beat": 8,
+      "startMs": 90640,
+      "endMs": 91650
+    },
+    {
+      "raw": "brain",
+      "beat": 8,
+      "startMs": 91650,
+      "endMs": 92160
+    },
+    {
+      "raw": "circuits",
+      "beat": 8,
+      "startMs": 92160,
+      "endMs": 92630
+    },
+    {
+      "raw": "from",
+      "beat": 8,
+      "startMs": 92630,
+      "endMs": 92910
+    },
+    {
+      "raw": "two",
+      "beat": 8,
+      "startMs": 92910,
+      "endMs": 93030
+    },
+    {
+      "raw": "directions",
+      "beat": 8,
+      "startMs": 93030,
+      "endMs": 93620
+    },
+    {
+      "raw": "at",
+      "beat": 8,
+      "startMs": 93620,
+      "endMs": 93730
+    },
+    {
+      "raw": "once.",
+      "beat": 8,
+      "startMs": 93730,
+      "endMs": 94000
+    },
+    {
+      "raw": "Lundbeck",
+      "beat": 9,
+      "startMs": 94000,
+      "endMs": 95030
+    },
+    {
+      "raw": "did",
+      "beat": 9,
+      "startMs": 95035,
+      "endMs": 95050
+    },
+    {
+      "raw": "not",
+      "beat": 9,
+      "startMs": 95050,
+      "endMs": 95340
+    },
+    {
+      "raw": "discover",
+      "beat": 9,
+      "startMs": 95340,
+      "endMs": 96110
+    },
+    {
+      "raw": "this",
+      "beat": 9,
+      "startMs": 96110,
+      "endMs": 96480
+    },
+    {
+      "raw": "drug.",
+      "beat": 9,
+      "startMs": 96480,
+      "endMs": 97370
+    },
+    {
+      "raw": "It",
+      "beat": 9,
+      "startMs": 97375,
+      "endMs": 97375
+    },
+    {
+      "raw": "bought",
+      "beat": 9,
+      "startMs": 97550,
+      "endMs": 97800
+    },
+    {
+      "raw": "it.",
+      "beat": 9,
+      "startMs": 97800,
+      "endMs": 98320
+    },
+    {
+      "raw": "In",
+      "beat": 10,
+      "startMs": 98495,
+      "endMs": 98495
+    },
+    {
+      "raw": "October",
+      "beat": 10,
+      "startMs": 98700,
+      "endMs": 99030
+    },
+    {
+      "raw": "2024,",
+      "beat": 10,
+      "startMs": 99030,
+      "endMs": 100350
+    },
+    {
+      "raw": "Lundbeck",
+      "beat": 10,
+      "startMs": 100353,
+      "endMs": 100780
+    },
+    {
+      "raw": "agreed",
+      "beat": 10,
+      "startMs": 100780,
+      "endMs": 101240
+    },
+    {
+      "raw": "to",
+      "beat": 10,
+      "startMs": 101240,
+      "endMs": 101400
+    },
+    {
+      "raw": "pay",
+      "beat": 10,
+      "startMs": 101400,
+      "endMs": 101640
+    },
+    {
+      "raw": "$60",
+      "beat": 10,
+      "startMs": 101640,
+      "endMs": 102240
+    },
+    {
+      "raw": "a",
+      "beat": 10,
+      "startMs": 102240,
+      "endMs": 102320
+    },
+    {
+      "raw": "share",
+      "beat": 10,
+      "startMs": 102320,
+      "endMs": 102720
+    },
+    {
+      "raw": "in",
+      "beat": 10,
+      "startMs": 102720,
+      "endMs": 103070
+    },
+    {
+      "raw": "cash",
+      "beat": 10,
+      "startMs": 103070,
+      "endMs": 103360
+    },
+    {
+      "raw": "for",
+      "beat": 10,
+      "startMs": 103360,
+      "endMs": 103520
+    },
+    {
+      "raw": "Longboard",
+      "beat": 10,
+      "startMs": 103520,
+      "endMs": 104080
+    },
+    {
+      "raw": "Pharmaceuticals,",
+      "beat": 10,
+      "startMs": 104080,
+      "endMs": 105200
+    },
+    {
+      "raw": "about",
+      "beat": 10,
+      "startMs": 105336,
+      "endMs": 105650
+    },
+    {
+      "raw": "$2.6",
+      "beat": 10,
+      "startMs": 105650,
+      "endMs": 106400
+    },
+    {
+      "raw": "billion,",
+      "beat": 10,
+      "startMs": 106400,
+      "endMs": 107070
+    },
+    {
+      "raw": "with",
+      "beat": 10,
+      "startMs": 107070,
+      "endMs": 107550
+    },
+    {
+      "raw": "bexicaserin",
+      "beat": 10,
+      "startMs": 107684,
+      "endMs": 108250
+    },
+    {
+      "raw": "as",
+      "beat": 10,
+      "startMs": 108250,
+      "endMs": 108390
+    },
+    {
+      "raw": "the",
+      "beat": 10,
+      "startMs": 108390,
+      "endMs": 108630
+    },
+    {
+      "raw": "lead",
+      "beat": 10,
+      "startMs": 108630,
+      "endMs": 108950
+    },
+    {
+      "raw": "asset.",
+      "beat": 10,
+      "startMs": 108950,
+      "endMs": 109680
+    },
+    {
+      "raw": "At",
+      "beat": 11,
+      "startMs": 110386,
+      "endMs": 110386
+    },
+    {
+      "raw": "the",
+      "beat": 11,
+      "startMs": 110450,
+      "endMs": 110570
+    },
+    {
+      "raw": "time,",
+      "beat": 11,
+      "startMs": 110570,
+      "endMs": 110970
+    },
+    {
+      "raw": "it",
+      "beat": 11,
+      "startMs": 110970,
+      "endMs": 111260
+    },
+    {
+      "raw": "put",
+      "beat": 11,
+      "startMs": 111260,
+      "endMs": 111300
+    },
+    {
+      "raw": "the",
+      "beat": 11,
+      "startMs": 111300,
+      "endMs": 111500
+    },
+    {
+      "raw": "drug's",
+      "beat": 11,
+      "startMs": 111500,
+      "endMs": 111920
+    },
+    {
+      "raw": "global",
+      "beat": 11,
+      "startMs": 111920,
+      "endMs": 112300
+    },
+    {
+      "raw": "peak",
+      "beat": 11,
+      "startMs": 112300,
+      "endMs": 112610
+    },
+    {
+      "raw": "sales",
+      "beat": 11,
+      "startMs": 112610,
+      "endMs": 112910
+    },
+    {
+      "raw": "potential",
+      "beat": 11,
+      "startMs": 112910,
+      "endMs": 113520
+    },
+    {
+      "raw": "at",
+      "beat": 11,
+      "startMs": 113520,
+      "endMs": 113700
+    },
+    {
+      "raw": "$1.5",
+      "beat": 11,
+      "startMs": 113700,
+      "endMs": 114470
+    },
+    {
+      "raw": "to",
+      "beat": 11,
+      "startMs": 114470,
+      "endMs": 115020
+    },
+    {
+      "raw": "$2",
+      "beat": 11,
+      "startMs": 115020,
+      "endMs": 115210
+    },
+    {
+      "raw": "billion,",
+      "beat": 11,
+      "startMs": 115210,
+      "endMs": 115680
+    },
+    {
+      "raw": "and",
+      "beat": 11,
+      "startMs": 115680,
+      "endMs": 115900
+    },
+    {
+      "raw": "estimated",
+      "beat": 11,
+      "startMs": 115900,
+      "endMs": 116590
+    },
+    {
+      "raw": "that",
+      "beat": 11,
+      "startMs": 116590,
+      "endMs": 116880
+    },
+    {
+      "raw": "about",
+      "beat": 11,
+      "startMs": 116880,
+      "endMs": 117260
+    },
+    {
+      "raw": "220,000",
+      "beat": 11,
+      "startMs": 117260,
+      "endMs": 118790
+    },
+    {
+      "raw": "people",
+      "beat": 11,
+      "startMs": 118790,
+      "endMs": 119210
+    },
+    {
+      "raw": "in",
+      "beat": 11,
+      "startMs": 119210,
+      "endMs": 119420
+    },
+    {
+      "raw": "the",
+      "beat": 11,
+      "startMs": 119420,
+      "endMs": 119590
+    },
+    {
+      "raw": "US",
+      "beat": 11,
+      "startMs": 119590,
+      "endMs": 120170
+    },
+    {
+      "raw": "live",
+      "beat": 11,
+      "startMs": 120170,
+      "endMs": 120470
+    },
+    {
+      "raw": "with",
+      "beat": 11,
+      "startMs": 120470,
+      "endMs": 120770
+    },
+    {
+      "raw": "a",
+      "beat": 11,
+      "startMs": 120770,
+      "endMs": 120840
+    },
+    {
+      "raw": "DEE",
+      "beat": 11,
+      "startMs": 120840,
+      "endMs": 121060
+    },
+    {
+      "raw": "syndrome.",
+      "beat": 11,
+      "startMs": 121060,
+      "endMs": 122000
+    },
+    {
+      "raw": "In",
+      "beat": 12,
+      "startMs": 122950,
+      "endMs": 122950
+    },
+    {
+      "raw": "our",
+      "beat": 12,
+      "startMs": 123100,
+      "endMs": 123100
+    },
+    {
+      "raw": "view,",
+      "beat": 12,
+      "startMs": 123250,
+      "endMs": 123250
+    },
+    {
+      "raw": "the",
+      "beat": 12,
+      "startMs": 123750,
+      "endMs": 123750
+    },
+    {
+      "raw": "size",
+      "beat": 12,
+      "startMs": 123850,
+      "endMs": 123850
+    },
+    {
+      "raw": "of",
+      "beat": 12,
+      "startMs": 124000,
+      "endMs": 124000
+    },
+    {
+      "raw": "the",
+      "beat": 12,
+      "startMs": 124100,
+      "endMs": 124100
+    },
+    {
+      "raw": "effect",
+      "beat": 12,
+      "startMs": 124200,
+      "endMs": 124380
+    },
+    {
+      "raw": "is",
+      "beat": 12,
+      "startMs": 124380,
+      "endMs": 124550
+    },
+    {
+      "raw": "not",
+      "beat": 12,
+      "startMs": 124550,
+      "endMs": 124800
+    },
+    {
+      "raw": "the",
+      "beat": 12,
+      "startMs": 124800,
+      "endMs": 125050
+    },
+    {
+      "raw": "most",
+      "beat": 12,
+      "startMs": 125050,
+      "endMs": 125430
+    },
+    {
+      "raw": "interesting",
+      "beat": 12,
+      "startMs": 125430,
+      "endMs": 126300
+    },
+    {
+      "raw": "part.",
+      "beat": 12,
+      "startMs": 126300,
+      "endMs": 127040
+    },
+    {
+      "raw": "The",
+      "beat": 12,
+      "startMs": 127042,
+      "endMs": 127230
+    },
+    {
+      "raw": "width",
+      "beat": 12,
+      "startMs": 127230,
+      "endMs": 127700
+    },
+    {
+      "raw": "is.",
+      "beat": 12,
+      "startMs": 127700,
+      "endMs": 127840
+    },
+    {
+      "raw": "A",
+      "beat": 13,
+      "startMs": 127840,
+      "endMs": 127910
+    },
+    {
+      "raw": "trial",
+      "beat": 13,
+      "startMs": 127910,
+      "endMs": 128630
+    },
+    {
+      "raw": "that",
+      "beat": 13,
+      "startMs": 128631,
+      "endMs": 128680
+    },
+    {
+      "raw": "spans",
+      "beat": 13,
+      "startMs": 128680,
+      "endMs": 129110
+    },
+    {
+      "raw": "more",
+      "beat": 13,
+      "startMs": 129110,
+      "endMs": 129440
+    },
+    {
+      "raw": "than",
+      "beat": 13,
+      "startMs": 129440,
+      "endMs": 129780
+    },
+    {
+      "raw": "eighty",
+      "beat": 13,
+      "startMs": 129780,
+      "endMs": 130290
+    },
+    {
+      "raw": "genetic",
+      "beat": 13,
+      "startMs": 130290,
+      "endMs": 130880
+    },
+    {
+      "raw": "causes",
+      "beat": 13,
+      "startMs": 130880,
+      "endMs": 131550
+    },
+    {
+      "raw": "is",
+      "beat": 13,
+      "startMs": 131550,
+      "endMs": 131590
+    },
+    {
+      "raw": "a",
+      "beat": 13,
+      "startMs": 131590,
+      "endMs": 131680
+    },
+    {
+      "raw": "test",
+      "beat": 13,
+      "startMs": 131680,
+      "endMs": 132000
+    },
+    {
+      "raw": "of",
+      "beat": 13,
+      "startMs": 132000,
+      "endMs": 132080
+    },
+    {
+      "raw": "whether",
+      "beat": 13,
+      "startMs": 132080,
+      "endMs": 132480
+    },
+    {
+      "raw": "one",
+      "beat": 13,
+      "startMs": 132480,
+      "endMs": 132720
+    },
+    {
+      "raw": "drug",
+      "beat": 13,
+      "startMs": 132720,
+      "endMs": 133110
+    },
+    {
+      "raw": "can",
+      "beat": 13,
+      "startMs": 133110,
+      "endMs": 133360
+    },
+    {
+      "raw": "serve",
+      "beat": 13,
+      "startMs": 133360,
+      "endMs": 133600
+    },
+    {
+      "raw": "a",
+      "beat": 13,
+      "startMs": 133600,
+      "endMs": 133670
+    },
+    {
+      "raw": "group",
+      "beat": 13,
+      "startMs": 133670,
+      "endMs": 133920
+    },
+    {
+      "raw": "that",
+      "beat": 13,
+      "startMs": 133920,
+      "endMs": 134080
+    },
+    {
+      "raw": "has",
+      "beat": 13,
+      "startMs": 134080,
+      "endMs": 134290
+    },
+    {
+      "raw": "never",
+      "beat": 13,
+      "startMs": 134290,
+      "endMs": 134660
+    },
+    {
+      "raw": "had",
+      "beat": 13,
+      "startMs": 134660,
+      "endMs": 134860
+    },
+    {
+      "raw": "a",
+      "beat": 13,
+      "startMs": 134860,
+      "endMs": 134930
+    },
+    {
+      "raw": "shared",
+      "beat": 13,
+      "startMs": 134930,
+      "endMs": 135360
+    },
+    {
+      "raw": "treatment.",
+      "beat": 13,
+      "startMs": 135360,
+      "endMs": 136210
+    },
+    {
+      "raw": "If",
+      "beat": 13,
+      "startMs": 136496,
+      "endMs": 136496
+    },
+    {
+      "raw": "regulators",
+      "beat": 13,
+      "startMs": 136800,
+      "endMs": 137060
+    },
+    {
+      "raw": "accept",
+      "beat": 13,
+      "startMs": 137060,
+      "endMs": 137490
+    },
+    {
+      "raw": "that",
+      "beat": 13,
+      "startMs": 137490,
+      "endMs": 137770
+    },
+    {
+      "raw": "design,",
+      "beat": 13,
+      "startMs": 137770,
+      "endMs": 138560
+    },
+    {
+      "raw": "the",
+      "beat": 13,
+      "startMs": 138570,
+      "endMs": 138570
+    },
+    {
+      "raw": "label",
+      "beat": 13,
+      "startMs": 138650,
+      "endMs": 138910
+    },
+    {
+      "raw": "could",
+      "beat": 13,
+      "startMs": 138910,
+      "endMs": 139260
+    },
+    {
+      "raw": "be",
+      "beat": 13,
+      "startMs": 139260,
+      "endMs": 139470
+    },
+    {
+      "raw": "broad",
+      "beat": 13,
+      "startMs": 139470,
+      "endMs": 139760
+    },
+    {
+      "raw": "as",
+      "beat": 13,
+      "startMs": 139760,
+      "endMs": 139840
+    },
+    {
+      "raw": "well.",
+      "beat": 13,
+      "startMs": 139840,
+      "endMs": 140570
+    },
+    {
+      "raw": "That",
+      "beat": 13,
+      "startMs": 140570,
+      "endMs": 140990
+    },
+    {
+      "raw": "is",
+      "beat": 13,
+      "startMs": 140990,
+      "endMs": 141230
+    },
+    {
+      "raw": "still",
+      "beat": 13,
+      "startMs": 141230,
+      "endMs": 141730
+    },
+    {
+      "raw": "an",
+      "beat": 13,
+      "startMs": 141730,
+      "endMs": 141940
+    },
+    {
+      "raw": "if.",
+      "beat": 13,
+      "startMs": 141940,
+      "endMs": 142630
+    },
+    {
+      "raw": "And",
+      "beat": 14,
+      "startMs": 142639,
+      "endMs": 142640
+    },
+    {
+      "raw": "these",
+      "beat": 14,
+      "startMs": 142640,
+      "endMs": 142910
+    },
+    {
+      "raw": "are",
+      "beat": 14,
+      "startMs": 142910,
+      "endMs": 143070
+    },
+    {
+      "raw": "headline",
+      "beat": 14,
+      "startMs": 143070,
+      "endMs": 143510
+    },
+    {
+      "raw": "results.",
+      "beat": 14,
+      "startMs": 143510,
+      "endMs": 144100
+    },
+    {
+      "raw": "Full",
+      "beat": 14,
+      "startMs": 144100,
+      "endMs": 144880
+    },
+    {
+      "raw": "data",
+      "beat": 14,
+      "startMs": 144880,
+      "endMs": 145280
+    },
+    {
+      "raw": "come",
+      "beat": 14,
+      "startMs": 145280,
+      "endMs": 145440
+    },
+    {
+      "raw": "through",
+      "beat": 14,
+      "startMs": 145440,
+      "endMs": 145680
+    },
+    {
+      "raw": "scientific",
+      "beat": 14,
+      "startMs": 145680,
+      "endMs": 146320
+    },
+    {
+      "raw": "presentations",
+      "beat": 14,
+      "startMs": 146320,
+      "endMs": 147130
+    },
+    {
+      "raw": "in",
+      "beat": 14,
+      "startMs": 147130,
+      "endMs": 147250
+    },
+    {
+      "raw": "2027,",
+      "beat": 14,
+      "startMs": 147250,
+      "endMs": 148110
+    },
+    {
+      "raw": "which",
+      "beat": 14,
+      "startMs": 148110,
+      "endMs": 148540
+    },
+    {
+      "raw": "is",
+      "beat": 14,
+      "startMs": 148654,
+      "endMs": 148654
+    },
+    {
+      "raw": "where",
+      "beat": 14,
+      "startMs": 148764,
+      "endMs": 148850
+    },
+    {
+      "raw": "the",
+      "beat": 14,
+      "startMs": 148850,
+      "endMs": 149030
+    },
+    {
+      "raw": "detail",
+      "beat": 14,
+      "startMs": 149030,
+      "endMs": 149400
+    },
+    {
+      "raw": "by",
+      "beat": 14,
+      "startMs": 149400,
+      "endMs": 149520
+    },
+    {
+      "raw": "subgroup",
+      "beat": 14,
+      "startMs": 149520,
+      "endMs": 150010
+    },
+    {
+      "raw": "should",
+      "beat": 14,
+      "startMs": 150010,
+      "endMs": 150380
+    },
+    {
+      "raw": "appear.",
+      "beat": 14,
+      "startMs": 150380,
+      "endMs": 151040
+    },
+    {
+      "raw": "Bexicaserin",
+      "beat": 15,
+      "startMs": 151650,
+      "endMs": 152100
+    },
+    {
+      "raw": "is",
+      "beat": 15,
+      "startMs": 152100,
+      "endMs": 152370
+    },
+    {
+      "raw": "not",
+      "beat": 15,
+      "startMs": 152370,
+      "endMs": 152710
+    },
+    {
+      "raw": "approved",
+      "beat": 15,
+      "startMs": 152710,
+      "endMs": 153520
+    },
+    {
+      "raw": "anywhere.",
+      "beat": 15,
+      "startMs": 153520,
+      "endMs": 154820
+    },
+    {
+      "raw": "Lundbeck",
+      "beat": 15,
+      "startMs": 154823,
+      "endMs": 155400
+    },
+    {
+      "raw": "plans",
+      "beat": 15,
+      "startMs": 155400,
+      "endMs": 155760
+    },
+    {
+      "raw": "a",
+      "beat": 15,
+      "startMs": 155760,
+      "endMs": 155840
+    },
+    {
+      "raw": "single",
+      "beat": 15,
+      "startMs": 155840,
+      "endMs": 156240
+    },
+    {
+      "raw": "US",
+      "beat": 15,
+      "startMs": 156240,
+      "endMs": 156720
+    },
+    {
+      "raw": "filing,",
+      "beat": 15,
+      "startMs": 156720,
+      "endMs": 157280
+    },
+    {
+      "raw": "built",
+      "beat": 15,
+      "startMs": 157280,
+      "endMs": 157700
+    },
+    {
+      "raw": "on",
+      "beat": 15,
+      "startMs": 157700,
+      "endMs": 157870
+    },
+    {
+      "raw": "two",
+      "beat": 15,
+      "startMs": 157870,
+      "endMs": 158230
+    },
+    {
+      "raw": "phase",
+      "beat": 15,
+      "startMs": 158230,
+      "endMs": 158550
+    },
+    {
+      "raw": "three",
+      "beat": 15,
+      "startMs": 158550,
+      "endMs": 158790
+    },
+    {
+      "raw": "trials.",
+      "beat": 15,
+      "startMs": 158790,
+      "endMs": 159750
+    },
+    {
+      "raw": "The",
+      "beat": 16,
+      "startMs": 159753,
+      "endMs": 159880
+    },
+    {
+      "raw": "second",
+      "beat": 16,
+      "startMs": 159880,
+      "endMs": 160440
+    },
+    {
+      "raw": "is",
+      "beat": 16,
+      "startMs": 160440,
+      "endMs": 160650
+    },
+    {
+      "raw": "DEEp",
+      "beat": 16,
+      "startMs": 160650,
+      "endMs": 161360
+    },
+    {
+      "raw": "SEA,",
+      "beat": 16,
+      "startMs": 161360,
+      "endMs": 161360
+    },
+    {
+      "raw": "in",
+      "beat": 16,
+      "startMs": 161360,
+      "endMs": 161360
+    },
+    {
+      "raw": "Dravet",
+      "beat": 16,
+      "startMs": 161360,
+      "endMs": 161830
+    },
+    {
+      "raw": "syndrome.",
+      "beat": 16,
+      "startMs": 161830,
+      "endMs": 162840
+    },
+    {
+      "raw": "It",
+      "beat": 16,
+      "startMs": 162846,
+      "endMs": 162880
+    },
+    {
+      "raw": "finished",
+      "beat": 16,
+      "startMs": 162880,
+      "endMs": 163200
+    },
+    {
+      "raw": "recruiting",
+      "beat": 16,
+      "startMs": 163200,
+      "endMs": 163680
+    },
+    {
+      "raw": "more",
+      "beat": 16,
+      "startMs": 163680,
+      "endMs": 163900
+    },
+    {
+      "raw": "than",
+      "beat": 16,
+      "startMs": 163900,
+      "endMs": 164120
+    },
+    {
+      "raw": "a",
+      "beat": 16,
+      "startMs": 164120,
+      "endMs": 164210
+    },
+    {
+      "raw": "hundred",
+      "beat": 16,
+      "startMs": 164210,
+      "endMs": 164600
+    },
+    {
+      "raw": "patients",
+      "beat": 16,
+      "startMs": 164600,
+      "endMs": 165010
+    },
+    {
+      "raw": "in",
+      "beat": 16,
+      "startMs": 165010,
+      "endMs": 165120
+    },
+    {
+      "raw": "September,",
+      "beat": 16,
+      "startMs": 165120,
+      "endMs": 165950
+    },
+    {
+      "raw": "with",
+      "beat": 16,
+      "startMs": 165950,
+      "endMs": 165960
+    },
+    {
+      "raw": "results",
+      "beat": 16,
+      "startMs": 165960,
+      "endMs": 166350
+    },
+    {
+      "raw": "expected",
+      "beat": 16,
+      "startMs": 166350,
+      "endMs": 166800
+    },
+    {
+      "raw": "in",
+      "beat": 16,
+      "startMs": 166800,
+      "endMs": 166910
+    },
+    {
+      "raw": "the",
+      "beat": 16,
+      "startMs": 166910,
+      "endMs": 167080
+    },
+    {
+      "raw": "first",
+      "beat": 16,
+      "startMs": 167080,
+      "endMs": 167360
+    },
+    {
+      "raw": "quarter",
+      "beat": 16,
+      "startMs": 167360,
+      "endMs": 167840
+    },
+    {
+      "raw": "of",
+      "beat": 16,
+      "startMs": 167840,
+      "endMs": 168120
+    },
+    {
+      "raw": "2027.",
+      "beat": 16,
+      "startMs": 168120,
+      "endMs": 169440
+    },
+    {
+      "raw": "If",
+      "beat": 17,
+      "startMs": 169553,
+      "endMs": 169580
+    },
+    {
+      "raw": "both",
+      "beat": 17,
+      "startMs": 169580,
+      "endMs": 169870
+    },
+    {
+      "raw": "hold,",
+      "beat": 17,
+      "startMs": 169870,
+      "endMs": 170300
+    },
+    {
+      "raw": "the",
+      "beat": 17,
+      "startMs": 170300,
+      "endMs": 170630
+    },
+    {
+      "raw": "filing",
+      "beat": 17,
+      "startMs": 170630,
+      "endMs": 170960
+    },
+    {
+      "raw": "is",
+      "beat": 17,
+      "startMs": 170960,
+      "endMs": 171100
+    },
+    {
+      "raw": "planned",
+      "beat": 17,
+      "startMs": 171100,
+      "endMs": 171690
+    },
+    {
+      "raw": "for",
+      "beat": 17,
+      "startMs": 171690,
+      "endMs": 171840
+    },
+    {
+      "raw": "around",
+      "beat": 17,
+      "startMs": 171840,
+      "endMs": 172280
+    },
+    {
+      "raw": "mid-2027.",
+      "beat": 17,
+      "startMs": 172280,
+      "endMs": 173860
+    },
+    {
+      "raw": "Until",
+      "beat": 17,
+      "startMs": 173862,
+      "endMs": 174080
+    },
+    {
+      "raw": "then,",
+      "beat": 17,
+      "startMs": 174080,
+      "endMs": 174470
+    },
+    {
+      "raw": "the",
+      "beat": 17,
+      "startMs": 174470,
+      "endMs": 174710
+    },
+    {
+      "raw": "number",
+      "beat": 17,
+      "startMs": 174710,
+      "endMs": 174880
+    },
+    {
+      "raw": "to",
+      "beat": 17,
+      "startMs": 174880,
+      "endMs": 175040
+    },
+    {
+      "raw": "wait",
+      "beat": 17,
+      "startMs": 175040,
+      "endMs": 175280
+    },
+    {
+      "raw": "for",
+      "beat": 17,
+      "startMs": 175280,
+      "endMs": 175750
+    },
+    {
+      "raw": "is",
+      "beat": 17,
+      "startMs": 175750,
+      "endMs": 175840
+    },
+    {
+      "raw": "Dravet's.",
+      "beat": 17,
+      "startMs": 175840,
+      "endMs": 176960
+    },
+    {
+      "raw": "The",
+      "beat": 18,
+      "startMs": 177064,
+      "endMs": 177080
+    },
+    {
+      "raw": "Catalyst",
+      "beat": 18,
+      "startMs": 177080,
+      "endMs": 177690
+    },
+    {
+      "raw": "Brief",
+      "beat": 18,
+      "startMs": 177690,
+      "endMs": 178090
+    },
+    {
+      "raw": "is",
+      "beat": 18,
+      "startMs": 178090,
+      "endMs": 178280
+    },
+    {
+      "raw": "free,",
+      "beat": 18,
+      "startMs": 178280,
+      "endMs": 178800
+    },
+    {
+      "raw": "once",
+      "beat": 18,
+      "startMs": 178800,
+      "endMs": 179130
+    },
+    {
+      "raw": "a",
+      "beat": 18,
+      "startMs": 179130,
+      "endMs": 179210
+    },
+    {
+      "raw": "week.",
+      "beat": 18,
+      "startMs": 179210,
+      "endMs": 179960
+    },
+    {
+      "raw": "Signal",
+      "beat": 18,
+      "startMs": 179960,
+      "endMs": 180340
+    },
+    {
+      "raw": "over",
+      "beat": 18,
+      "startMs": 180340,
+      "endMs": 180690
+    },
+    {
+      "raw": "noise.",
+      "beat": 18,
+      "startMs": 180690,
+      "endMs": 181200
+    }
+  ],
+  "captions": [
+    {
+      "text": "The children and adults in this trial did",
+      "startMs": 80,
+      "endMs": 2170
+    },
+    {
+      "text": "not share one diagnosis.",
+      "startMs": 2170,
+      "endMs": 4471
+    },
+    {
+      "text": "Among those with a known genetic cause, more",
+      "startMs": 4471,
+      "endMs": 6940
+    },
+    {
+      "text": "than eighty different genes were involved.",
+      "startMs": 6940,
+      "endMs": 9713
+    },
+    {
+      "text": "What they did share was a group of severe",
+      "startMs": 9713,
+      "endMs": 11920
+    },
+    {
+      "text": "epilepsies called developmental and epileptic",
+      "startMs": 11920,
+      "endMs": 14640
+    },
+    {
+      "text": "encephalopathies, or DEEs.",
+      "startMs": 14640,
+      "endMs": 18331
+    },
+    {
+      "text": "Seizures, and delayed development.",
+      "startMs": 18331,
+      "endMs": 21350
+    },
+    {
+      "text": "Today, no seizure medicine is approved to",
+      "startMs": 21350,
+      "endMs": 23820
+    },
+    {
+      "text": "treat seizures across all DEEs.",
+      "startMs": 23820,
+      "endMs": 27080
+    },
+    {
+      "text": "Now the Danish drugmaker Lundbeck says its",
+      "startMs": 27080,
+      "endMs": 29810
+    },
+    {
+      "text": "pill, bexicaserin, has passed a phase three",
+      "startMs": 29810,
+      "endMs": 32760
+    },
+    {
+      "text": "trial built across that whole group.",
+      "startMs": 32760,
+      "endMs": 35549
+    },
+    {
+      "text": "The trial is called DEEp OCEAN.",
+      "startMs": 35549,
+      "endMs": 38017
+    },
+    {
+      "text": "It enrolled 367 patients, randomly assigned",
+      "startMs": 38017,
+      "endMs": 41760
+    },
+    {
+      "text": "to bexicaserin or placebo, and neither patients",
+      "startMs": 41760,
+      "endMs": 44700
+    },
+    {
+      "text": "nor doctors knew which.",
+      "startMs": 44700,
+      "endMs": 46080
+    },
+    {
+      "text": "People with Dravet syndrome were left out.",
+      "startMs": 46080,
+      "endMs": 49360
+    },
+    {
+      "text": "They have a trial of their own.",
+      "startMs": 49360,
+      "endMs": 50560
+    },
+    {
+      "text": "Over fifteen weeks, monthly countable motor",
+      "startMs": 50560,
+      "endMs": 54180
+    },
+    {
+      "text": "seizures fell by 47% on the drug.",
+      "startMs": 54180,
+      "endMs": 57521
+    },
+    {
+      "text": "On placebo, 4%.",
+      "startMs": 57521,
+      "endMs": 58720
+    },
+    {
+      "text": "That met the main goal, with a p-value below 0.0001.",
+      "startMs": 58720,
+      "endMs": 64480
+    },
+    {
+      "text": "Every key secondary goal was met as well,",
+      "startMs": 64480,
+      "endMs": 67290
+    },
+    {
+      "text": "and the effect held in Lennox-Gastaut syndrome",
+      "startMs": 67290,
+      "endMs": 70560
+    },
+    {
+      "text": "and in the wider group of other DEEs.",
+      "startMs": 70560,
+      "endMs": 72920
+    },
+    {
+      "text": "The most common side effects were sleepiness,",
+      "startMs": 72920,
+      "endMs": 76000
+    },
+    {
+      "text": "lower appetite, weight loss, constipation",
+      "startMs": 76000,
+      "endMs": 78300
+    },
+    {
+      "text": "and upper respiratory infections.",
+      "startMs": 78300,
+      "endMs": 81455
+    },
+    {
+      "text": "Most were mild to moderate.",
+      "startMs": 81455,
+      "endMs": 83697
+    },
+    {
+      "text": "Bexicaserin acts on a single serotonin receptor,",
+      "startMs": 83697,
+      "endMs": 87130
+    },
+    {
+      "text": "called 5-HT2C.",
+      "startMs": 87130,
+      "endMs": 88800
+    },
+    {
+      "text": "Lundbeck says it calms overexcited brain circuits",
+      "startMs": 88800,
+      "endMs": 92630
+    },
+    {
+      "text": "from two directions at once.",
+      "startMs": 92630,
+      "endMs": 94000
+    },
+    {
+      "text": "Lundbeck did not discover this drug.",
+      "startMs": 94000,
+      "endMs": 97375
+    },
+    {
+      "text": "It bought it.",
+      "startMs": 97375,
+      "endMs": 98495
+    },
+    {
+      "text": "In October 2024, Lundbeck agreed to pay $60",
+      "startMs": 98495,
+      "endMs": 102240
+    },
+    {
+      "text": "a share in cash for Longboard Pharmaceuticals,",
+      "startMs": 102240,
+      "endMs": 105336
+    },
+    {
+      "text": "about $2.6 billion, with bexicaserin as the lead asset.",
+      "startMs": 105336,
+      "endMs": 110386
+    },
+    {
+      "text": "At the time, it put the drug's global peak",
+      "startMs": 110386,
+      "endMs": 112610
+    },
+    {
+      "text": "sales potential at $1.5 to $2 billion, and",
+      "startMs": 112610,
+      "endMs": 115900
+    },
+    {
+      "text": "estimated that about 220,000 people in the",
+      "startMs": 115900,
+      "endMs": 119590
+    },
+    {
+      "text": "US live with a DEE syndrome.",
+      "startMs": 119590,
+      "endMs": 122950
+    },
+    {
+      "text": "In our view, the size of the effect is not",
+      "startMs": 122950,
+      "endMs": 124800
+    },
+    {
+      "text": "the most interesting part.",
+      "startMs": 124800,
+      "endMs": 127042
+    },
+    {
+      "text": "The width is.",
+      "startMs": 127042,
+      "endMs": 127840
+    },
+    {
+      "text": "A trial that spans more than eighty genetic",
+      "startMs": 127840,
+      "endMs": 130880
+    },
+    {
+      "text": "causes is a test of whether one drug can serve",
+      "startMs": 130880,
+      "endMs": 133600
+    },
+    {
+      "text": "a group that has never had a shared treatment.",
+      "startMs": 133600,
+      "endMs": 136496
+    },
+    {
+      "text": "If regulators accept that design, the label",
+      "startMs": 136496,
+      "endMs": 138910
+    },
+    {
+      "text": "could be broad as well.",
+      "startMs": 138910,
+      "endMs": 140570
+    },
+    {
+      "text": "That is still an if.",
+      "startMs": 140570,
+      "endMs": 142639
+    },
+    {
+      "text": "And these are headline results.",
+      "startMs": 142639,
+      "endMs": 144100
+    },
+    {
+      "text": "Full data come through scientific presentations",
+      "startMs": 144100,
+      "endMs": 147130
+    },
+    {
+      "text": "in 2027, which is where the detail by subgroup",
+      "startMs": 147130,
+      "endMs": 150010
+    },
+    {
+      "text": "should appear.",
+      "startMs": 150010,
+      "endMs": 151650
+    },
+    {
+      "text": "Bexicaserin is not approved anywhere.",
+      "startMs": 151650,
+      "endMs": 154823
+    },
+    {
+      "text": "Lundbeck plans a single US filing, built on",
+      "startMs": 154823,
+      "endMs": 157870
+    },
+    {
+      "text": "two phase three trials.",
+      "startMs": 157870,
+      "endMs": 159753
+    },
+    {
+      "text": "The second is DEEp SEA, in Dravet syndrome.",
+      "startMs": 159753,
+      "endMs": 162846
+    },
+    {
+      "text": "It finished recruiting more than a hundred",
+      "startMs": 162846,
+      "endMs": 164600
+    },
+    {
+      "text": "patients in September, with results expected",
+      "startMs": 164600,
+      "endMs": 166800
+    },
+    {
+      "text": "in the first quarter of 2027.",
+      "startMs": 166800,
+      "endMs": 169553
+    },
+    {
+      "text": "If both hold, the filing is planned for around mid-2027.",
+      "startMs": 169553,
+      "endMs": 173862
+    },
+    {
+      "text": "Until then, the number to wait for is Dravet's.",
+      "startMs": 173862,
+      "endMs": 177064
+    },
+    {
+      "text": "The Catalyst Brief is free, once a week.",
+      "startMs": 177064,
+      "endMs": 179960
+    },
+    {
+      "text": "Signal over noise.",
+      "startMs": 179960,
+      "endMs": 181600
+    }
+  ]
+}

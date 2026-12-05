@@ -1,0 +1,274 @@
+{
+ "composition": "LundbeckBex",
+ "chunk": 3,
+ "kit": [
+  "src/kit/lb3.tsx"
+ ],
+ "scenes": [
+  {
+   "n": 10,
+   "title": "puck hits the target centre (mid)",
+   "peakFrame": 1791,
+   "world": "paper",
+   "hero": "front-on round target on a stand with the red puck stopped dead in its centre ring",
+   "supports": [
+    "Main goal (stand base face)",
+    "p < 0.0001 plate"
+   ],
+   "move": "NEW: puck-hits-target-centre",
+   "big": true,
+   "note": "the target drops in by 'met'; the red puck flies out of depth and stops dead in the centre ring on 'goal,' (the target face takes one small thump); 'Main goal' prints on the stand base on 'main'; the p-value plate drops at the left onto '0.0001.'; camera trucks with the puck",
+   "camera": [
+    {
+     "cue": "goal,",
+     "after": 58720
+    }
+   ],
+   "movers": [
+    {
+     "what": "goal falls",
+     "cue": "That",
+     "after": 58720,
+     "durMs": 400
+    },
+    {
+     "what": "puck slides into goal",
+     "cue": "met",
+     "after": 58720,
+     "durMs": 1040
+    },
+    {
+     "what": "crossbar label",
+     "cue": "main",
+     "after": 58720,
+     "durMs": 130
+    },
+    {
+     "what": "p plate falls",
+     "cue": "below",
+     "after": 58720,
+     "durMs": 520
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "title": "beam held up by two piers (mid)",
+   "peakFrame": 2048,
+   "world": "ink",
+   "hero": "red beam resting on two white piers",
+   "supports": [
+    "Lennox-Gastaut (pier face)",
+    "Other DEEs (pier face)"
+   ],
+   "move": "NEW: beam-spans-two-piers",
+   "big": true,
+   "note": "header line on 'Every' retires; the red beam (the effect) flies in from depth on 'effect' and hovers; both piers fly in together under it on 'held'; each pier's name prints on its word ('Lennox-Gastaut', 'wider'); on 'group' the beam settles flush onto both; camera pulls back",
+   "camera": [
+    {
+     "cue": "effect",
+     "after": 64480
+    }
+   ],
+   "movers": [
+    {
+     "what": "header line",
+     "cue": "Every",
+     "after": 64480,
+     "durMs": 300
+    },
+    {
+     "what": "beam flies in, hovers",
+     "cue": "effect",
+     "after": 64480,
+     "durMs": 560
+    },
+    {
+     "what": "both piers fly in together",
+     "cue": "held",
+     "after": 64480,
+     "durMs": 450
+    },
+    {
+     "what": "Lennox-Gastaut label",
+     "cue": "Lennox-Gastaut",
+     "after": 64480,
+     "durMs": 130
+    },
+    {
+     "what": "Other DEEs label",
+     "cue": "wider",
+     "after": 64480,
+     "durMs": 130
+    },
+    {
+     "what": "beam settles onto piers",
+     "cue": "group",
+     "after": 64480,
+     "durMs": 300
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "title": "leaflet unfolds the side effects (mid)",
+   "peakFrame": 2234,
+   "world": "red",
+   "hero": "unfolded leaflet: three side-effect rows (one list)",
+   "supports": [
+    "Most mild to moderate (stamp docked on the leaflet edge)"
+   ],
+   "move": "NEW: leaflet-unfolds",
+   "big": true,
+   "note": "the folded leaflet flies in from depth on 'most'; it opens in one concertina motion on 'effects'; rows print on their words (sleepiness · lower appetite + weight loss · constipation + upper respiratory infections); the stamp drops onto the leaflet bottom edge on 'mild'; camera cranes down with the unfold",
+   "camera": [
+    {
+     "cue": "effects",
+     "after": 72920
+    }
+   ],
+   "movers": [
+    {
+     "what": "leaflet flies in",
+     "cue": "most",
+     "after": 72920,
+     "durMs": 500
+    },
+    {
+     "what": "leaflet unfolds",
+     "cue": "effects",
+     "after": 72920,
+     "durMs": 560
+    },
+    {
+     "what": "row 1",
+     "cue": "sleepiness,",
+     "after": 72920,
+     "durMs": 130
+    },
+    {
+     "what": "row 2",
+     "cue": "lower",
+     "after": 72920,
+     "durMs": 130
+    },
+    {
+     "what": "row 2b",
+     "cue": "weight",
+     "after": 72920,
+     "durMs": 130
+    },
+    {
+     "what": "row 3",
+     "cue": "constipation",
+     "after": 72920,
+     "durMs": 130
+    },
+    {
+     "what": "row 3b",
+     "cue": "upper",
+     "after": 72920,
+     "durMs": 130
+    },
+    {
+     "what": "plate falls",
+     "cue": "Most",
+     "after": 81000,
+     "durMs": 565
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "title": "key turns in one lock (mid)",
+   "peakFrame": 2544,
+   "world": "paper",
+   "hero": "five identical locks on a membrane strip, the red key turned in the middle one (ink)",
+   "supports": [
+    "Serotonin receptors (strip face)",
+    "5-HT2C (lock face)"
+   ],
+   "move": "arms-dock",
+   "big": true,
+   "note": "variant of arms-dock (a molecule meets its one target): five identical locks on a strip drop in; the red key flies out of depth into the middle lock on 'single'; it turns on 'receptor,' and that lock goes ink; '5-HT2C' prints on its face on 'called'; camera pushes in on the lock",
+   "camera": [
+    {
+     "cue": "single",
+     "after": 83697
+    }
+   ],
+   "movers": [
+    {
+     "what": "sockets drop",
+     "cue": "Bexicaserin",
+     "after": 83600,
+     "durMs": 300
+    },
+    {
+     "what": "key flies in",
+     "cue": "acts",
+     "after": 83697,
+     "durMs": 660
+    },
+    {
+     "what": "key turns, lock goes ink",
+     "cue": "receptor,",
+     "after": 83697,
+     "durMs": 300
+    },
+    {
+     "what": "5-HT2C label",
+     "cue": "called",
+     "after": 83697,
+     "durMs": 130
+    }
+   ]
+  },
+  {
+   "n": 14,
+   "title": "linked faders over neuron footage (mid)",
+   "peakFrame": 2787,
+   "world": "ink",
+   "hero": "linked console: red excite knob down, white calm knob up",
+   "supports": [
+    "Lundbeck says: less excitation, more calm (base face)",
+    "neuron footage (scrim)"
+   ],
+   "move": "NEW: linked-faders-cross",
+   "big": true,
+   "note": "neuron footage under the ink scrim; the console flies in from depth; 'Lundbeck says' prints on 'says'; on 'overexcited' the excite knob snaps up into the red zone (calm drops on the same cable); on 'from' the pair reverses in one move; camera trucks back to centre",
+   "camera": [
+    {
+     "cue": "from",
+     "after": 88800
+    }
+   ],
+   "movers": [
+    {
+     "what": "console flies in",
+     "cue": "Lundbeck",
+     "after": 88700,
+     "durMs": 450
+    },
+    {
+     "what": "Lundbeck says",
+     "cue": "says",
+     "after": 88800,
+     "durMs": 130
+    },
+    {
+     "what": "excite snaps up",
+     "cue": "overexcited",
+     "after": 88800,
+     "durMs": 300
+    },
+    {
+     "what": "pair reverses",
+     "cue": "from",
+     "after": 88800,
+     "durMs": 600
+    }
+   ]
+  }
+ ]
+}

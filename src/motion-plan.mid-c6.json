@@ -1,0 +1,135 @@
+{
+ "composition": "LundbeckBex",
+ "chunk": 6,
+ "kit": [
+  "src/kit/lb6.tsx"
+ ],
+ "scenes": [
+  {
+   "n": 23,
+   "title": "trials rise under the planned filing (mid)",
+   "peakFrame": 4741,
+   "world": "red",
+   "hero": "dashed-outline US filing (planned) on two stacked trials",
+   "supports": [
+    "DEEp OCEAN (bottom trial)",
+    "DEEp SEA (top trial)"
+   ],
+   "move": "NEW: foundation-rises",
+   "big": true,
+   "note": "on 'approved' an empty dashed outline traces itself round with 'Not approved anywhere' on its face; on 'plans' the face becomes 'US filing · Planned'; on 'two' both trials rise as one stack and settle just short of it (gap + shadow: pending); names print on 'phase'; camera cranes",
+   "camera": [
+    {
+     "cue": "single",
+     "after": 151650
+    }
+   ],
+   "movers": [
+    {
+     "what": "outline traces",
+     "cue": "approved",
+     "after": 151650,
+     "durMs": 700
+    },
+    {
+     "what": "face swaps to US filing",
+     "cue": "plans",
+     "after": 151650,
+     "durMs": 260
+    },
+    {
+     "what": "trials rise",
+     "cue": "two",
+     "after": 151650,
+     "durMs": 700
+    }
+   ]
+  },
+  {
+   "n": 24,
+   "title": "Dravet pad returns, counter hits 100+, date lands (mid)",
+   "peakFrame": 4914,
+   "world": "ink",
+   "hero": "S8's Dravet pad (DEEp SEA) with its pawn",
+   "supports": [
+    "counter 100+ / Enrolled · Sept 2026 (retires on 'expected')",
+    "Results expected Q1 2027 (red plate)"
+   ],
+   "move": "fall-and-squash",
+   "big": true,
+   "note": "callback S8: the Dravet pad drops in with its red pawn ('Dravet syndrome' on its face), 'DEEp SEA' prints on 'DEEp'; a counter tile flies in on 'finished' and counts up to 100+ by 'hundred', 'Enrolled · Sept 2026' on 'September'; it retires as the red moves from the pawn to the 'Results expected Q1 2027' plate that flies in from depth on 'expected' and hovers (pending); camera trucks",
+   "camera": [
+    {
+     "cue": "recruiting",
+     "after": 159753
+    }
+   ],
+   "movers": [
+    {
+     "what": "pad + pawn drop",
+     "cue": "The second",
+     "after": 159752,
+     "durMs": 380
+    },
+    {
+     "what": "counter flies in",
+     "cue": "finished",
+     "after": 159753,
+     "durMs": 500
+    },
+    {
+     "what": "counter counts up",
+     "cue": "recruiting",
+     "after": 159753,
+     "durMs": 1100
+    },
+    {
+     "what": "date plate flies in + hovers, counter retires",
+     "cue": "expected",
+     "after": 159753,
+     "durMs": 420
+    }
+   ]
+  },
+  {
+   "n": 25,
+   "title": "Dravet's readout window opens empty (mid)",
+   "peakFrame": 5249,
+   "world": "red",
+   "hero": "the S23 stack: planned filing on two trials",
+   "supports": [
+    "−47% seizures readout (DEEp OCEAN)",
+    "empty readout window (DEEp SEA · Dravet syndrome)"
+   ],
+   "move": "NEW: blank-readout-opens",
+   "big": true,
+   "note": "callback S23 seats (filing still an outline with a gap: planned); on 'hold' both trials dip and push back; on 'mid-2027' the filing reads 'Planned · around mid-2027'; on 'number' readout windows slide open: OCEAN '−47% seizures' (S9), Dravet's window open and empty; camera pushes in",
+   "camera": [
+    {
+     "cue": "number",
+     "after": 169553
+    }
+   ],
+   "movers": [
+    {
+     "what": "trials brace",
+     "cue": "hold,",
+     "after": 169553,
+     "durMs": 420
+    },
+    {
+     "what": "date prints",
+     "cue": "mid-2027.",
+     "after": 169553,
+     "durMs": 130
+    },
+    {
+     "what": "readouts open",
+     "cue": "number",
+     "after": 169553,
+     "durMs": 450
+    }
+   ]
+  }
+ ]
+}

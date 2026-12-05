@@ -1,0 +1,884 @@
+[
+ {
+  "label": "S1 plate splits into six tags",
+  "phrase": "children",
+  "after": 0,
+  "expect": 180,
+  "blockFrom": 0
+ },
+ {
+  "label": "S1 plate splits into six tags",
+  "phrase": "adults",
+  "after": 0,
+  "expect": 840,
+  "blockFrom": 0
+ },
+ {
+  "label": "S1 plate splits into six tags",
+  "phrase": "one",
+  "after": 0,
+  "expect": 2890,
+  "blockFrom": 0
+ },
+ {
+  "label": "S1 plate splits into six tags",
+  "phrase": "diagnosis.",
+  "after": 0,
+  "expect": 3150,
+  "blockFrom": 0
+ },
+ {
+  "label": "S1 plate splits into six tags",
+  "phrase": "one",
+  "after": 0,
+  "expect": 2890,
+  "blockFrom": 0
+ },
+ {
+  "label": "S2 eighty beads pour into a tray",
+  "phrase": "known",
+  "after": 4670,
+  "expect": 5370,
+  "blockFrom": 4670
+ },
+ {
+  "label": "S2 eighty beads pour into a tray",
+  "phrase": "more",
+  "after": 4670,
+  "expect": 6873,
+  "blockFrom": 4670
+ },
+ {
+  "label": "S2 eighty beads pour into a tray",
+  "phrase": "genes",
+  "after": 4670,
+  "expect": 8000,
+  "blockFrom": 4670
+ },
+ {
+  "label": "S2 eighty beads pour into a tray",
+  "phrase": "known",
+  "after": 4670,
+  "expect": 5370,
+  "blockFrom": 4670
+ },
+ {
+  "label": "S3 red band cinches the group",
+  "phrase": "group",
+  "after": 9713,
+  "expect": 10950,
+  "blockFrom": 9713
+ },
+ {
+  "label": "S3 red band cinches the group",
+  "phrase": "developmental",
+  "after": 9713,
+  "expect": 12960,
+  "blockFrom": 9713
+ },
+ {
+  "label": "S3 red band cinches the group",
+  "phrase": "DEEs.",
+  "after": 9713,
+  "expect": 16400,
+  "blockFrom": 9713
+ },
+ {
+  "label": "S3 red band cinches the group",
+  "phrase": "Seizures,",
+  "after": 9713,
+  "expect": 18331,
+  "blockFrom": 9713
+ },
+ {
+  "label": "S3 red band cinches the group",
+  "phrase": "group",
+  "after": 9713,
+  "expect": 10950,
+  "blockFrom": 9713
+ },
+ {
+  "label": "S4 bottle tips over: empty",
+  "phrase": "medicine",
+  "after": 21350,
+  "expect": 22340,
+  "blockFrom": 21350
+ },
+ {
+  "label": "S4 bottle tips over: empty",
+  "phrase": "approved",
+  "after": 21350,
+  "expect": 23060,
+  "blockFrom": 21350
+ },
+ {
+  "label": "S4 bottle tips over: empty",
+  "phrase": "to",
+  "after": 23500,
+  "expect": 23640,
+  "blockFrom": 23500
+ },
+ {
+  "label": "S4 bottle tips over: empty",
+  "phrase": "across",
+  "after": 21350,
+  "expect": 24720,
+  "blockFrom": 21350
+ },
+ {
+  "label": "S4 bottle tips over: empty",
+  "phrase": "all",
+  "after": 21350,
+  "expect": 25250,
+  "blockFrom": 21350
+ },
+ {
+  "label": "S4 bottle tips over: empty",
+  "phrase": "across",
+  "after": 21350,
+  "expect": 24720,
+  "blockFrom": 21350
+ },
+ {
+  "label": "S5 tablet bursts through the Phase 3 screen",
+  "phrase": "Lundbeck",
+  "after": 27080,
+  "expect": 28680,
+  "blockFrom": 27080
+ },
+ {
+  "label": "S5 tablet bursts through the Phase 3 screen",
+  "phrase": "its",
+  "after": 27080,
+  "expect": 29670,
+  "blockFrom": 27080
+ },
+ {
+  "label": "S5 tablet bursts through the Phase 3 screen",
+  "phrase": "has",
+  "after": 27080,
+  "expect": 31300,
+  "blockFrom": 27080
+ },
+ {
+  "label": "S5 tablet bursts through the Phase 3 screen",
+  "phrase": "passed",
+  "after": 27080,
+  "expect": 31700,
+  "blockFrom": 27080
+ },
+ {
+  "label": "S5 tablet bursts through the Phase 3 screen",
+  "phrase": "passed",
+  "after": 27080,
+  "expect": 31700,
+  "blockFrom": 27080
+ },
+ {
+  "label": "S6 367 dots surface in the basin",
+  "phrase": "called",
+  "after": 35549,
+  "expect": 36210,
+  "blockFrom": 35549
+ },
+ {
+  "label": "S6 367 dots surface in the basin",
+  "phrase": "enrolled",
+  "after": 35549,
+  "expect": 38200,
+  "blockFrom": 35549
+ },
+ {
+  "label": "S6 367 dots surface in the basin",
+  "phrase": "patients,",
+  "after": 35549,
+  "expect": 39710,
+  "blockFrom": 35549
+ },
+ {
+  "label": "S6 367 dots surface in the basin",
+  "phrase": "enrolled",
+  "after": 35549,
+  "expect": 38200,
+  "blockFrom": 35549
+ },
+ {
+  "label": "S7 cups drop and shuffle",
+  "phrase": "bexicaserin",
+  "after": 40560,
+  "expect": 41910,
+  "blockFrom": 40560
+ },
+ {
+  "label": "S7 cups drop and shuffle",
+  "phrase": "or",
+  "after": 40560,
+  "expect": 42730,
+  "blockFrom": 40560
+ },
+ {
+  "label": "S7 cups drop and shuffle",
+  "phrase": "placebo,",
+  "after": 40560,
+  "expect": 42920,
+  "blockFrom": 40560
+ },
+ {
+  "label": "S7 cups drop and shuffle",
+  "phrase": "neither",
+  "after": 40560,
+  "expect": 43780,
+  "blockFrom": 40560
+ },
+ {
+  "label": "S7 cups drop and shuffle",
+  "phrase": "doctors",
+  "after": 40560,
+  "expect": 44880,
+  "blockFrom": 40560
+ },
+ {
+  "label": "S7 cups drop and shuffle",
+  "phrase": "neither",
+  "after": 40560,
+  "expect": 43780,
+  "blockFrom": 40560
+ },
+ {
+  "label": "S8 Dravet pawn hops to its own pad",
+  "phrase": "Dravet",
+  "after": 46080,
+  "expect": 46890,
+  "blockFrom": 46080
+ },
+ {
+  "label": "S8 Dravet pawn hops to its own pad",
+  "phrase": "syndrome",
+  "after": 46080,
+  "expect": 47370,
+  "blockFrom": 46080
+ },
+ {
+  "label": "S8 Dravet pawn hops to its own pad",
+  "phrase": "were",
+  "after": 46080,
+  "expect": 48010,
+  "blockFrom": 46080
+ },
+ {
+  "label": "S8 Dravet pawn hops to its own pad",
+  "phrase": "left",
+  "after": 46080,
+  "expect": 48340,
+  "blockFrom": 46080
+ },
+ {
+  "label": "S9 slices fall out of the columns",
+  "phrase": "fifteen",
+  "after": 50560,
+  "expect": 51399,
+  "blockFrom": 50560
+ },
+ {
+  "label": "S9 slices fall out of the columns",
+  "phrase": "monthly",
+  "after": 50560,
+  "expect": 52880,
+  "blockFrom": 50560
+ },
+ {
+  "label": "S9 slices fall out of the columns",
+  "phrase": "fell",
+  "after": 50560,
+  "expect": 54720,
+  "blockFrom": 50560
+ },
+ {
+  "label": "S9 slices fall out of the columns",
+  "phrase": "On",
+  "after": 56500,
+  "expect": 57521,
+  "blockFrom": 56500
+ },
+ {
+  "label": "S9 slices fall out of the columns",
+  "phrase": "fell",
+  "after": 50560,
+  "expect": 54720,
+  "blockFrom": 50560
+ },
+ {
+  "label": "S10 puck hits the target centre",
+  "phrase": "That",
+  "after": 58720,
+  "expect": 58720,
+  "blockFrom": 58720
+ },
+ {
+  "label": "S10 puck hits the target centre",
+  "phrase": "met",
+  "after": 58720,
+  "expect": 59130,
+  "blockFrom": 58720
+ },
+ {
+  "label": "S10 puck hits the target centre",
+  "phrase": "main",
+  "after": 58720,
+  "expect": 59880,
+  "blockFrom": 58720
+ },
+ {
+  "label": "S10 puck hits the target centre",
+  "phrase": "below",
+  "after": 58720,
+  "expect": 61990,
+  "blockFrom": 58720
+ },
+ {
+  "label": "S10 puck hits the target centre",
+  "phrase": "goal,",
+  "after": 58720,
+  "expect": 60170,
+  "blockFrom": 58720
+ },
+ {
+  "label": "S11 beam held up by two piers",
+  "phrase": "Every",
+  "after": 64480,
+  "expect": 64480,
+  "blockFrom": 64480
+ },
+ {
+  "label": "S11 beam held up by two piers",
+  "phrase": "effect",
+  "after": 64480,
+  "expect": 68001,
+  "blockFrom": 64480
+ },
+ {
+  "label": "S11 beam held up by two piers",
+  "phrase": "held",
+  "after": 64480,
+  "expect": 68360,
+  "blockFrom": 64480
+ },
+ {
+  "label": "S11 beam held up by two piers",
+  "phrase": "Lennox-Gastaut",
+  "after": 64480,
+  "expect": 68750,
+  "blockFrom": 64480
+ },
+ {
+  "label": "S11 beam held up by two piers",
+  "phrase": "wider",
+  "after": 64480,
+  "expect": 71150,
+  "blockFrom": 64480
+ },
+ {
+  "label": "S11 beam held up by two piers",
+  "phrase": "group",
+  "after": 64480,
+  "expect": 71510,
+  "blockFrom": 64480
+ },
+ {
+  "label": "S11 beam held up by two piers",
+  "phrase": "effect",
+  "after": 64480,
+  "expect": 68001,
+  "blockFrom": 64480
+ },
+ {
+  "label": "S12 leaflet unfolds the side effects",
+  "phrase": "most",
+  "after": 72920,
+  "expect": 73700,
+  "blockFrom": 72920
+ },
+ {
+  "label": "S12 leaflet unfolds the side effects",
+  "phrase": "effects",
+  "after": 72920,
+  "expect": 74190,
+  "blockFrom": 72920
+ },
+ {
+  "label": "S12 leaflet unfolds the side effects",
+  "phrase": "sleepiness,",
+  "after": 72920,
+  "expect": 75010,
+  "blockFrom": 72920
+ },
+ {
+  "label": "S12 leaflet unfolds the side effects",
+  "phrase": "lower",
+  "after": 72920,
+  "expect": 76000,
+  "blockFrom": 72920
+ },
+ {
+  "label": "S12 leaflet unfolds the side effects",
+  "phrase": "weight",
+  "after": 72920,
+  "expect": 77325,
+  "blockFrom": 72920
+ },
+ {
+  "label": "S12 leaflet unfolds the side effects",
+  "phrase": "constipation",
+  "after": 72920,
+  "expect": 77750,
+  "blockFrom": 72920
+ },
+ {
+  "label": "S12 leaflet unfolds the side effects",
+  "phrase": "upper",
+  "after": 72920,
+  "expect": 78650,
+  "blockFrom": 72920
+ },
+ {
+  "label": "S12 leaflet unfolds the side effects",
+  "phrase": "Most",
+  "after": 81000,
+  "expect": 81455,
+  "blockFrom": 81000
+ },
+ {
+  "label": "S12 leaflet unfolds the side effects",
+  "phrase": "effects",
+  "after": 72920,
+  "expect": 74190,
+  "blockFrom": 72920
+ },
+ {
+  "label": "S13 key turns in one lock",
+  "phrase": "Bexicaserin",
+  "after": 83600,
+  "expect": 83697,
+  "blockFrom": 83600
+ },
+ {
+  "label": "S13 key turns in one lock",
+  "phrase": "acts",
+  "after": 83697,
+  "expect": 84340,
+  "blockFrom": 83697
+ },
+ {
+  "label": "S13 key turns in one lock",
+  "phrase": "receptor,",
+  "after": 83697,
+  "expect": 86180,
+  "blockFrom": 83697
+ },
+ {
+  "label": "S13 key turns in one lock",
+  "phrase": "called",
+  "after": 83697,
+  "expect": 87130,
+  "blockFrom": 83697
+ },
+ {
+  "label": "S13 key turns in one lock",
+  "phrase": "single",
+  "after": 83697,
+  "expect": 85000,
+  "blockFrom": 83697
+ },
+ {
+  "label": "S14 linked faders over neuron footage",
+  "phrase": "Lundbeck",
+  "after": 88700,
+  "expect": 88800,
+  "blockFrom": 88700
+ },
+ {
+  "label": "S14 linked faders over neuron footage",
+  "phrase": "says",
+  "after": 88800,
+  "expect": 89610,
+  "blockFrom": 88800
+ },
+ {
+  "label": "S14 linked faders over neuron footage",
+  "phrase": "overexcited",
+  "after": 88800,
+  "expect": 90640,
+  "blockFrom": 88800
+ },
+ {
+  "label": "S14 linked faders over neuron footage",
+  "phrase": "from",
+  "after": 88800,
+  "expect": 92630,
+  "blockFrom": 88800
+ },
+ {
+  "label": "S14 linked faders over neuron footage",
+  "phrase": "from",
+  "after": 88800,
+  "expect": 92630,
+  "blockFrom": 88800
+ },
+ {
+  "label": "S15 flask slides away, till prints Bought",
+  "phrase": "Lundbeck",
+  "after": 93900,
+  "expect": 94000,
+  "blockFrom": 93900
+ },
+ {
+  "label": "S15 flask slides away, till prints Bought",
+  "phrase": "did",
+  "after": 94000,
+  "expect": 95035,
+  "blockFrom": 94000
+ },
+ {
+  "label": "S15 flask slides away, till prints Bought",
+  "phrase": "discover",
+  "after": 94000,
+  "expect": 95340,
+  "blockFrom": 94000
+ },
+ {
+  "label": "S15 flask slides away, till prints Bought",
+  "phrase": "this",
+  "after": 94000,
+  "expect": 96110,
+  "blockFrom": 94000
+ },
+ {
+  "label": "S15 flask slides away, till prints Bought",
+  "phrase": "drug.",
+  "after": 94000,
+  "expect": 96480,
+  "blockFrom": 94000
+ },
+ {
+  "label": "S15 flask slides away, till prints Bought",
+  "phrase": "not",
+  "after": 94000,
+  "expect": 95050,
+  "blockFrom": 94000
+ },
+ {
+  "label": "S16 brick hovers, longboard rolls in under it",
+  "phrase": "October",
+  "after": 98495,
+  "expect": 98700,
+  "blockFrom": 98495
+ },
+ {
+  "label": "S16 brick hovers, longboard rolls in under it",
+  "phrase": "$60",
+  "after": 98495,
+  "expect": 101640,
+  "blockFrom": 98495
+ },
+ {
+  "label": "S16 brick hovers, longboard rolls in under it",
+  "phrase": "in",
+  "after": 102000,
+  "expect": 102720,
+  "blockFrom": 102000
+ },
+ {
+  "label": "S16 brick hovers, longboard rolls in under it",
+  "phrase": "about",
+  "after": 105000,
+  "expect": 105336,
+  "blockFrom": 105000
+ },
+ {
+  "label": "S16 brick hovers, longboard rolls in under it",
+  "phrase": "bexicaserin",
+  "after": 98495,
+  "expect": 107684,
+  "blockFrom": 98495
+ },
+ {
+  "label": "S16 brick hovers, longboard rolls in under it",
+  "phrase": "Longboard",
+  "after": 98495,
+  "expect": 103520,
+  "blockFrom": 98495
+ },
+ {
+  "label": "S17 money bag weighs on a spring scale",
+  "phrase": "At",
+  "after": 110386,
+  "expect": 110386,
+  "blockFrom": 110386
+ },
+ {
+  "label": "S17 money bag weighs on a spring scale",
+  "phrase": "peak",
+  "after": 110386,
+  "expect": 112300,
+  "blockFrom": 110386
+ },
+ {
+  "label": "S17 money bag weighs on a spring scale",
+  "phrase": "at",
+  "after": 113000,
+  "expect": 113520,
+  "blockFrom": 113000
+ },
+ {
+  "label": "S17 money bag weighs on a spring scale",
+  "phrase": "peak",
+  "after": 110386,
+  "expect": 112300,
+  "blockFrom": 110386
+ },
+ {
+  "label": "S18 22 figures drop into a US outline",
+  "phrase": "estimated",
+  "after": 115800,
+  "expect": 115900,
+  "blockFrom": 115800
+ },
+ {
+  "label": "S18 22 figures drop into a US outline",
+  "phrase": "220,000",
+  "after": 115900,
+  "expect": 117260,
+  "blockFrom": 115900
+ },
+ {
+  "label": "S18 22 figures drop into a US outline",
+  "phrase": "people",
+  "after": 115900,
+  "expect": 118790,
+  "blockFrom": 115900
+ },
+ {
+  "label": "S18 22 figures drop into a US outline",
+  "phrase": "220,000",
+  "after": 115900,
+  "expect": 117260,
+  "blockFrom": 115900
+ },
+ {
+  "label": "S19 width slab stretches under the size column",
+  "phrase": "the",
+  "after": 123700,
+  "expect": 123750,
+  "blockFrom": 123700
+ },
+ {
+  "label": "S19 width slab stretches under the size column",
+  "phrase": "The",
+  "after": 126900,
+  "expect": 127042,
+  "blockFrom": 126900
+ },
+ {
+  "label": "S19 width slab stretches under the size column",
+  "phrase": "The",
+  "after": 126900,
+  "expect": 127042,
+  "blockFrom": 126900
+ },
+ {
+  "label": "S20 tray returns, tablet hovers over it",
+  "phrase": "spans",
+  "after": 128600,
+  "expect": 128680,
+  "blockFrom": 128600
+ },
+ {
+  "label": "S20 tray returns, tablet hovers over it",
+  "phrase": "than",
+  "after": 128680,
+  "expect": 129440,
+  "blockFrom": 128680
+ },
+ {
+  "label": "S20 tray returns, tablet hovers over it",
+  "phrase": "test",
+  "after": 128680,
+  "expect": 131680,
+  "blockFrom": 128680
+ },
+ {
+  "label": "S20 tray returns, tablet hovers over it",
+  "phrase": "drug",
+  "after": 128680,
+  "expect": 132720,
+  "blockFrom": 128680
+ },
+ {
+  "label": "S20 tray returns, tablet hovers over it",
+  "phrase": "test",
+  "after": 128680,
+  "expect": 131680,
+  "blockFrom": 128680
+ },
+ {
+  "label": "S21 label unrolls into a shut gate",
+  "phrase": "accept",
+  "after": 136496,
+  "expect": 137060,
+  "blockFrom": 136496
+ },
+ {
+  "label": "S21 label unrolls into a shut gate",
+  "phrase": "label",
+  "after": 136496,
+  "expect": 138650,
+  "blockFrom": 136496
+ },
+ {
+  "label": "S21 label unrolls into a shut gate",
+  "phrase": "be",
+  "after": 139259,
+  "expect": 139260,
+  "blockFrom": 139259
+ },
+ {
+  "label": "S21 label unrolls into a shut gate",
+  "phrase": "still",
+  "after": 136496,
+  "expect": 141230,
+  "blockFrom": 136496
+ },
+ {
+  "label": "S21 label unrolls into a shut gate",
+  "phrase": "be",
+  "after": 139259,
+  "expect": 139260,
+  "blockFrom": 139259
+ },
+ {
+  "label": "S22 sealed envelope comes to rest just above the 2027 lectern",
+  "phrase": "headline",
+  "after": 142639,
+  "expect": 143070,
+  "blockFrom": 142639
+ },
+ {
+  "label": "S22 sealed envelope comes to rest just above the 2027 lectern",
+  "phrase": "Full",
+  "after": 142639,
+  "expect": 144100,
+  "blockFrom": 142639
+ },
+ {
+  "label": "S22 sealed envelope comes to rest just above the 2027 lectern",
+  "phrase": "presentations",
+  "after": 142639,
+  "expect": 146320,
+  "blockFrom": 142639
+ },
+ {
+  "label": "S22 sealed envelope comes to rest just above the 2027 lectern",
+  "phrase": "subgroup",
+  "after": 142639,
+  "expect": 149520,
+  "blockFrom": 142639
+ },
+ {
+  "label": "S22 sealed envelope comes to rest just above the 2027 lectern",
+  "phrase": "2027,",
+  "after": 142639,
+  "expect": 147250,
+  "blockFrom": 142639
+ },
+ {
+  "label": "S23 trials rise under the planned filing",
+  "phrase": "approved",
+  "after": 151650,
+  "expect": 152710,
+  "blockFrom": 151650
+ },
+ {
+  "label": "S23 trials rise under the planned filing",
+  "phrase": "plans",
+  "after": 151650,
+  "expect": 155400,
+  "blockFrom": 151650
+ },
+ {
+  "label": "S23 trials rise under the planned filing",
+  "phrase": "two",
+  "after": 151650,
+  "expect": 157870,
+  "blockFrom": 151650
+ },
+ {
+  "label": "S23 trials rise under the planned filing",
+  "phrase": "single",
+  "after": 151650,
+  "expect": 155840,
+  "blockFrom": 151650
+ },
+ {
+  "label": "S24 Dravet pad returns, gauge fills, date lands",
+  "phrase": "The second",
+  "after": 159752,
+  "expect": 159753,
+  "blockFrom": 159752
+ },
+ {
+  "label": "S24 Dravet pad returns, gauge fills, date lands",
+  "phrase": "finished",
+  "after": 159753,
+  "expect": 162880,
+  "blockFrom": 159753
+ },
+ {
+  "label": "S24 Dravet pad returns, gauge fills, date lands",
+  "phrase": "recruiting",
+  "after": 159753,
+  "expect": 163200,
+  "blockFrom": 159753
+ },
+ {
+  "label": "S24 Dravet pad returns, gauge fills, date lands",
+  "phrase": "expected",
+  "after": 159753,
+  "expect": 166350,
+  "blockFrom": 159753
+ },
+ {
+  "label": "S24 Dravet pad returns, gauge fills, date lands",
+  "phrase": "recruiting",
+  "after": 159753,
+  "expect": 163200,
+  "blockFrom": 159753
+ },
+ {
+  "label": "S25 Dravet's readout window opens empty",
+  "phrase": "hold,",
+  "after": 169553,
+  "expect": 169870,
+  "blockFrom": 169553
+ },
+ {
+  "label": "S25 Dravet's readout window opens empty",
+  "phrase": "mid-2027.",
+  "after": 169553,
+  "expect": 172280,
+  "blockFrom": 169553
+ },
+ {
+  "label": "S25 Dravet's readout window opens empty",
+  "phrase": "number",
+  "after": 169553,
+  "expect": 174710,
+  "blockFrom": 169553
+ },
+ {
+  "label": "S25 Dravet's readout window opens empty",
+  "phrase": "number",
+  "after": 169553,
+  "expect": 174710,
+  "blockFrom": 169553
+ }
+]

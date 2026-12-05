@@ -1,0 +1,186 @@
+{
+ "composition": "LundbeckBex",
+ "chunk": 2,
+ "kit": [
+  "src/kit/lb2.tsx"
+ ],
+ "scenes": [
+  {
+   "n": 6,
+   "title": "367 dots surface in the basin",
+   "peakFrame": 1203,
+   "world": "ink",
+   "hero": "round deep-blue DEEp OCEAN basin holding 367 dots in a packed disc",
+   "supports": [
+    "DEEp OCEAN plate (top rim)",
+    "367 patients (bottom rim)"
+   ],
+   "move": "NEW: dots-surface-from-depth",
+   "big": true,
+   "note": "the basin rises on 'called', the name plate prints on 'DEEp'; 367 dots surface from deep z in a ring wave from the centre into a packed disc, the last one arrives on '367'; label on 'patients,'; camera cranes down",
+   "camera": [
+    {
+     "cue": "enrolled",
+     "after": 35549
+    }
+   ],
+   "movers": [
+    {
+     "what": "basin rises",
+     "cue": "called",
+     "after": 35549,
+     "durMs": 500
+    },
+    {
+     "what": "dots surface (wave)",
+     "cue": "enrolled",
+     "after": 35549,
+     "durMs": 1300
+    },
+    {
+     "what": "367 patients",
+     "cue": "patients,",
+     "after": 35549,
+     "durMs": 130
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "title": "cups drop and shuffle",
+   "peakFrame": 1360,
+   "world": "paper",
+   "hero": "two identical tapered ink cups on two blank pads",
+   "supports": [
+    "Double-blind"
+   ],
+   "move": "NEW: cups-shuffle",
+   "big": true,
+   "note": "a tablet drops on each pad as its name prints ('bexicaserin', 'placebo,'); cups drop over both (pinned 550ms before 'neither') and the names go blank; the cups swap twice along arcs (one in front, one behind) on 'neither'; 'Double-blind' swings in on 'nor'; camera trucks with the swap",
+   "camera": [
+    {
+     "cue": "neither",
+     "after": 40560
+    }
+   ],
+   "movers": [
+    {
+     "what": "drug pad + tablet",
+     "cue": "bexicaserin",
+     "after": 40560,
+     "durMs": 500
+    },
+    {
+     "what": "placebo pad + tablet",
+     "cue": "or",
+     "after": 40560,
+     "durMs": 300
+    },
+    {
+     "what": "cups drop (pinned neither-550)",
+     "cue": "placebo,",
+     "after": 40560,
+     "durMs": 760
+    },
+    {
+     "what": "cups swap twice",
+     "cue": "neither",
+     "after": 40560,
+     "durMs": 900
+    },
+    {
+     "what": "plate",
+     "cue": "doctors",
+     "after": 40560,
+     "durMs": 300
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "title": "Dravet pawn hops to its own pad",
+   "peakFrame": 1491,
+   "world": "ink",
+   "hero": "the red Dravet pawn on its own pad, apart from the S1 row on a DEEp OCEAN base",
+   "supports": [
+    "DEEp OCEAN base under the row",
+    "pad face: Dravet syndrome / Own trial"
+   ],
+   "move": "NEW: pawn-hops-to-own-pad",
+   "big": true,
+   "note": "the S1 pawn row is back on a base printed DEEp OCEAN; one pawn turns red on 'Dravet' with a small chip; its own pad (Dravet syndrome / Own trial) drops at the right on 'syndrome'; on 'left' the red pawn hops out along an arc onto the pad (squash); chip retires; camera trucks with the hop",
+   "camera": [
+    {
+     "cue": "left",
+     "after": 46080
+    }
+   ],
+   "movers": [
+    {
+     "what": "pawn turns red + chip",
+     "cue": "Dravet",
+     "after": 46080,
+     "durMs": 200
+    },
+    {
+     "what": "pad falls",
+     "cue": "syndrome",
+     "after": 46080,
+     "durMs": 500
+    },
+    {
+     "what": "pawn hops",
+     "cue": "were",
+     "after": 46080,
+     "durMs": 650
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "title": "slices fall out of the columns",
+   "peakFrame": 1749,
+   "world": "red",
+   "hero": "two white seizure columns, each missing its top slice",
+   "supports": [
+    "Seizures on bexicaserin −47% (on its face)",
+    "Seizures on placebo −4% (on its face)"
+   ],
+   "move": "slice-falls-out",
+   "big": true,
+   "note": "header on 'fifteen' retires; columns rise on 'monthly'; the top 47% of the drug column cracks off on 'fell', tips LEFT and falls out of frame (placebo slice tips right) ('−47%' prints on the rest on '47%'); the placebo column's top 4% falls, pinned 600ms after 'drug.' (leads '4%'); camera pushes in on the drug column",
+   "camera": [
+    {
+     "cue": "fell",
+     "after": 50560
+    }
+   ],
+   "movers": [
+    {
+     "what": "header",
+     "cue": "fifteen",
+     "after": 50560,
+     "durMs": 300
+    },
+    {
+     "what": "columns rise",
+     "cue": "monthly",
+     "after": 50560,
+     "durMs": 500
+    },
+    {
+     "what": "drug slice falls",
+     "cue": "fell",
+     "after": 50560,
+     "durMs": 900
+    },
+    {
+     "what": "placebo slice falls",
+     "cue": "On",
+     "after": 56500,
+     "durMs": 900
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+[
+  {
+    "index": 0,
+    "title": "No shared medicine",
+    "firstBeat": 0
+  },
+  {
+    "index": 1,
+    "title": "The result",
+    "firstBeat": 4
+  },
+  {
+    "index": 2,
+    "title": "The bet",
+    "firstBeat": 9
+  },
+  {
+    "index": 3,
+    "title": "Our read",
+    "firstBeat": 12
+  },
+  {
+    "index": 4,
+    "title": "The next date",
+    "firstBeat": 15
+  }
+]
