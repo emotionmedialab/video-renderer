@@ -1,0 +1,837 @@
+{
+  "durationMs": 49600,
+  "fps": 30,
+  "meta": {
+    "title": "Biogen's litifilimab misses twice in systemic lupus, wins in skin",
+    "intro": "",
+    "cta": "Get the full read in this week's Catalyst Brief. Subscribe free… signal over noise."
+  },
+  "sections": [
+    {
+      "index": 0,
+      "title": "The miss",
+      "startMs": 130
+    },
+    {
+      "index": 1,
+      "title": "The win",
+      "startMs": 22981
+    },
+    {
+      "index": 2,
+      "title": "What's left",
+      "startMs": 33003
+    }
+  ],
+  "beats": [
+    {
+      "index": 0,
+      "sectionIndex": 0,
+      "section": "The miss",
+      "text": "Over 1,100 patients… Two Phase 3 trials… Both missed.",
+      "cue": null,
+      "startMs": 130,
+      "endMs": 6527
+    },
+    {
+      "index": 1,
+      "sectionIndex": 0,
+      "section": "The miss",
+      "text": "On December 3rd, Biogen read out three Phase 3 lupus studies for litifilimab. TOPAZ 1 and TOPAZ 2, both in systemic lupus, both missed the week 52 primary endpoint. Placebo ran hotter than it did in the Phase 2 LILAC study.",
+      "cue": null,
+      "startMs": 6527,
+      "endMs": 22981
+    },
+    {
+      "index": 2,
+      "sectionIndex": 1,
+      "section": "The win",
+      "text": "AMETHYST, the cutaneous lupus trial, hit its week 24 primary endpoint with high statistical significance. Secondaries met. Safety favored the drug.",
+      "cue": null,
+      "startMs": 22981,
+      "endMs": 33003
+    },
+    {
+      "index": 3,
+      "sectionIndex": 2,
+      "section": "What's left",
+      "text": "Biogen's Breakthrough Therapy designation in cutaneous lupus is now the center of gravity. The bigger systemic prize slipped out of view.",
+      "cue": null,
+      "startMs": 33003,
+      "endMs": 41511
+    },
+    {
+      "index": 4,
+      "sectionIndex": 2,
+      "section": "What's left",
+      "text": "The commercial case shrank overnight.",
+      "cue": null,
+      "startMs": 41511,
+      "endMs": 44160
+    },
+    {
+      "index": 5,
+      "sectionIndex": 2,
+      "section": "What's left",
+      "text": "Get the full read in this week's Catalyst Brief. Subscribe free… signal over noise.",
+      "cue": null,
+      "startMs": 44160,
+      "endMs": 49600
+    }
+  ],
+  "words": [
+    {
+      "raw": "Over",
+      "beat": 0,
+      "startMs": 130,
+      "endMs": 470
+    },
+    {
+      "raw": "1,100",
+      "beat": 0,
+      "startMs": 470,
+      "endMs": 2060
+    },
+    {
+      "raw": "patients…",
+      "beat": 0,
+      "startMs": 2060,
+      "endMs": 3150
+    },
+    {
+      "raw": "Two",
+      "beat": 0,
+      "startMs": 3150,
+      "endMs": 3500
+    },
+    {
+      "raw": "Phase",
+      "beat": 0,
+      "startMs": 3500,
+      "endMs": 3920
+    },
+    {
+      "raw": "3",
+      "beat": 0,
+      "startMs": 3920,
+      "endMs": 4170
+    },
+    {
+      "raw": "trials…",
+      "beat": 0,
+      "startMs": 4170,
+      "endMs": 5130
+    },
+    {
+      "raw": "Both",
+      "beat": 0,
+      "startMs": 5133,
+      "endMs": 5380
+    },
+    {
+      "raw": "missed.",
+      "beat": 0,
+      "startMs": 5380,
+      "endMs": 6320
+    },
+    {
+      "raw": "On",
+      "beat": 1,
+      "startMs": 6527,
+      "endMs": 6527
+    },
+    {
+      "raw": "December",
+      "beat": 1,
+      "startMs": 6650,
+      "endMs": 7180
+    },
+    {
+      "raw": "3rd,",
+      "beat": 1,
+      "startMs": 7180,
+      "endMs": 7740
+    },
+    {
+      "raw": "Biogen",
+      "beat": 1,
+      "startMs": 7740,
+      "endMs": 8040
+    },
+    {
+      "raw": "read",
+      "beat": 1,
+      "startMs": 8040,
+      "endMs": 8340
+    },
+    {
+      "raw": "out",
+      "beat": 1,
+      "startMs": 8340,
+      "endMs": 8560
+    },
+    {
+      "raw": "three",
+      "beat": 1,
+      "startMs": 8560,
+      "endMs": 8930
+    },
+    {
+      "raw": "Phase",
+      "beat": 1,
+      "startMs": 8930,
+      "endMs": 9300
+    },
+    {
+      "raw": "3",
+      "beat": 1,
+      "startMs": 9300,
+      "endMs": 9590
+    },
+    {
+      "raw": "lupus",
+      "beat": 1,
+      "startMs": 9590,
+      "endMs": 9890
+    },
+    {
+      "raw": "studies",
+      "beat": 1,
+      "startMs": 9890,
+      "endMs": 10480
+    },
+    {
+      "raw": "for",
+      "beat": 1,
+      "startMs": 10480,
+      "endMs": 10730
+    },
+    {
+      "raw": "litifilimab.",
+      "beat": 1,
+      "startMs": 10730,
+      "endMs": 11920
+    },
+    {
+      "raw": "TOPAZ",
+      "beat": 1,
+      "startMs": 12049,
+      "endMs": 12400
+    },
+    {
+      "raw": "1",
+      "beat": 1,
+      "startMs": 12400,
+      "endMs": 12650
+    },
+    {
+      "raw": "and",
+      "beat": 1,
+      "startMs": 12650,
+      "endMs": 12930
+    },
+    {
+      "raw": "TOPAZ",
+      "beat": 1,
+      "startMs": 12930,
+      "endMs": 13300
+    },
+    {
+      "raw": "2,",
+      "beat": 1,
+      "startMs": 13300,
+      "endMs": 13840
+    },
+    {
+      "raw": "both",
+      "beat": 1,
+      "startMs": 13840,
+      "endMs": 14210
+    },
+    {
+      "raw": "in",
+      "beat": 1,
+      "startMs": 14210,
+      "endMs": 14470
+    },
+    {
+      "raw": "systemic",
+      "beat": 1,
+      "startMs": 14470,
+      "endMs": 15130
+    },
+    {
+      "raw": "lupus,",
+      "beat": 1,
+      "startMs": 15130,
+      "endMs": 15840
+    },
+    {
+      "raw": "both",
+      "beat": 1,
+      "startMs": 15843,
+      "endMs": 16130
+    },
+    {
+      "raw": "missed",
+      "beat": 1,
+      "startMs": 16130,
+      "endMs": 16560
+    },
+    {
+      "raw": "the",
+      "beat": 1,
+      "startMs": 16560,
+      "endMs": 16790
+    },
+    {
+      "raw": "week",
+      "beat": 1,
+      "startMs": 16790,
+      "endMs": 17120
+    },
+    {
+      "raw": "52",
+      "beat": 1,
+      "startMs": 17120,
+      "endMs": 17520
+    },
+    {
+      "raw": "primary",
+      "beat": 1,
+      "startMs": 17520,
+      "endMs": 18080
+    },
+    {
+      "raw": "endpoint.",
+      "beat": 1,
+      "startMs": 18080,
+      "endMs": 18880
+    },
+    {
+      "raw": "Placebo",
+      "beat": 1,
+      "startMs": 19024,
+      "endMs": 19430
+    },
+    {
+      "raw": "ran",
+      "beat": 1,
+      "startMs": 19430,
+      "endMs": 19650
+    },
+    {
+      "raw": "hotter",
+      "beat": 1,
+      "startMs": 19650,
+      "endMs": 20120
+    },
+    {
+      "raw": "than",
+      "beat": 1,
+      "startMs": 20120,
+      "endMs": 20430
+    },
+    {
+      "raw": "it",
+      "beat": 1,
+      "startMs": 20430,
+      "endMs": 20580
+    },
+    {
+      "raw": "did",
+      "beat": 1,
+      "startMs": 20580,
+      "endMs": 20810
+    },
+    {
+      "raw": "in",
+      "beat": 1,
+      "startMs": 20810,
+      "endMs": 20960
+    },
+    {
+      "raw": "the",
+      "beat": 1,
+      "startMs": 20960,
+      "endMs": 21190
+    },
+    {
+      "raw": "Phase",
+      "beat": 1,
+      "startMs": 21190,
+      "endMs": 21580
+    },
+    {
+      "raw": "2",
+      "beat": 1,
+      "startMs": 21580,
+      "endMs": 21810
+    },
+    {
+      "raw": "LILAC",
+      "beat": 1,
+      "startMs": 21810,
+      "endMs": 22210
+    },
+    {
+      "raw": "study.",
+      "beat": 1,
+      "startMs": 22210,
+      "endMs": 22980
+    },
+    {
+      "raw": "AMETHYST,",
+      "beat": 2,
+      "startMs": 22981,
+      "endMs": 23600
+    },
+    {
+      "raw": "the",
+      "beat": 2,
+      "startMs": 23600,
+      "endMs": 23810
+    },
+    {
+      "raw": "cutaneous",
+      "beat": 2,
+      "startMs": 23810,
+      "endMs": 24400
+    },
+    {
+      "raw": "lupus",
+      "beat": 2,
+      "startMs": 24400,
+      "endMs": 24800
+    },
+    {
+      "raw": "trial,",
+      "beat": 2,
+      "startMs": 24800,
+      "endMs": 25280
+    },
+    {
+      "raw": "hit",
+      "beat": 2,
+      "startMs": 25440,
+      "endMs": 25480
+    },
+    {
+      "raw": "its",
+      "beat": 2,
+      "startMs": 25600,
+      "endMs": 25670
+    },
+    {
+      "raw": "week",
+      "beat": 2,
+      "startMs": 25670,
+      "endMs": 26000
+    },
+    {
+      "raw": "24",
+      "beat": 2,
+      "startMs": 26000,
+      "endMs": 26390
+    },
+    {
+      "raw": "primary",
+      "beat": 2,
+      "startMs": 26390,
+      "endMs": 26840
+    },
+    {
+      "raw": "endpoint",
+      "beat": 2,
+      "startMs": 26840,
+      "endMs": 27380
+    },
+    {
+      "raw": "with",
+      "beat": 2,
+      "startMs": 27380,
+      "endMs": 27660
+    },
+    {
+      "raw": "high",
+      "beat": 2,
+      "startMs": 27660,
+      "endMs": 27930
+    },
+    {
+      "raw": "statistical",
+      "beat": 2,
+      "startMs": 27930,
+      "endMs": 28680
+    },
+    {
+      "raw": "significance.",
+      "beat": 2,
+      "startMs": 28680,
+      "endMs": 29820
+    },
+    {
+      "raw": "Secondaries",
+      "beat": 2,
+      "startMs": 29820,
+      "endMs": 30390
+    },
+    {
+      "raw": "met.",
+      "beat": 2,
+      "startMs": 30390,
+      "endMs": 31040
+    },
+    {
+      "raw": "Safety",
+      "beat": 2,
+      "startMs": 31093,
+      "endMs": 31510
+    },
+    {
+      "raw": "favored",
+      "beat": 2,
+      "startMs": 31510,
+      "endMs": 32060
+    },
+    {
+      "raw": "the",
+      "beat": 2,
+      "startMs": 32060,
+      "endMs": 32300
+    },
+    {
+      "raw": "drug.",
+      "beat": 2,
+      "startMs": 32300,
+      "endMs": 33000
+    },
+    {
+      "raw": "Biogen's",
+      "beat": 3,
+      "startMs": 33003,
+      "endMs": 33350
+    },
+    {
+      "raw": "Breakthrough",
+      "beat": 3,
+      "startMs": 33350,
+      "endMs": 34080
+    },
+    {
+      "raw": "Therapy",
+      "beat": 3,
+      "startMs": 34080,
+      "endMs": 34480
+    },
+    {
+      "raw": "designation",
+      "beat": 3,
+      "startMs": 34480,
+      "endMs": 35120
+    },
+    {
+      "raw": "in",
+      "beat": 3,
+      "startMs": 35120,
+      "endMs": 35280
+    },
+    {
+      "raw": "cutaneous",
+      "beat": 3,
+      "startMs": 35280,
+      "endMs": 35990
+    },
+    {
+      "raw": "lupus",
+      "beat": 3,
+      "startMs": 35990,
+      "endMs": 36490
+    },
+    {
+      "raw": "is",
+      "beat": 3,
+      "startMs": 36490,
+      "endMs": 36640
+    },
+    {
+      "raw": "now",
+      "beat": 3,
+      "startMs": 36640,
+      "endMs": 36880
+    },
+    {
+      "raw": "the",
+      "beat": 3,
+      "startMs": 36880,
+      "endMs": 37090
+    },
+    {
+      "raw": "center",
+      "beat": 3,
+      "startMs": 37090,
+      "endMs": 37520
+    },
+    {
+      "raw": "of",
+      "beat": 3,
+      "startMs": 37520,
+      "endMs": 37660
+    },
+    {
+      "raw": "gravity.",
+      "beat": 3,
+      "startMs": 37660,
+      "endMs": 38580
+    },
+    {
+      "raw": "The",
+      "beat": 3,
+      "startMs": 38596,
+      "endMs": 38600
+    },
+    {
+      "raw": "bigger",
+      "beat": 3,
+      "startMs": 38720,
+      "endMs": 39010
+    },
+    {
+      "raw": "systemic",
+      "beat": 3,
+      "startMs": 39010,
+      "endMs": 39650
+    },
+    {
+      "raw": "prize",
+      "beat": 3,
+      "startMs": 39650,
+      "endMs": 39940
+    },
+    {
+      "raw": "slipped",
+      "beat": 3,
+      "startMs": 39940,
+      "endMs": 40440
+    },
+    {
+      "raw": "out",
+      "beat": 3,
+      "startMs": 40440,
+      "endMs": 40650
+    },
+    {
+      "raw": "of",
+      "beat": 3,
+      "startMs": 40650,
+      "endMs": 40790
+    },
+    {
+      "raw": "view.",
+      "beat": 3,
+      "startMs": 40790,
+      "endMs": 41500
+    },
+    {
+      "raw": "The",
+      "beat": 4,
+      "startMs": 41511,
+      "endMs": 41520
+    },
+    {
+      "raw": "commercial",
+      "beat": 4,
+      "startMs": 41640,
+      "endMs": 42000
+    },
+    {
+      "raw": "case",
+      "beat": 4,
+      "startMs": 42000,
+      "endMs": 42560
+    },
+    {
+      "raw": "shrank",
+      "beat": 4,
+      "startMs": 42560,
+      "endMs": 43030
+    },
+    {
+      "raw": "overnight.",
+      "beat": 4,
+      "startMs": 43030,
+      "endMs": 44150
+    },
+    {
+      "raw": "Get",
+      "beat": 5,
+      "startMs": 44160,
+      "endMs": 44190
+    },
+    {
+      "raw": "the",
+      "beat": 5,
+      "startMs": 44290,
+      "endMs": 44380
+    },
+    {
+      "raw": "full",
+      "beat": 5,
+      "startMs": 44380,
+      "endMs": 44630
+    },
+    {
+      "raw": "read",
+      "beat": 5,
+      "startMs": 44630,
+      "endMs": 44880
+    },
+    {
+      "raw": "in",
+      "beat": 5,
+      "startMs": 44880,
+      "endMs": 45000
+    },
+    {
+      "raw": "this",
+      "beat": 5,
+      "startMs": 45000,
+      "endMs": 45250
+    },
+    {
+      "raw": "week's",
+      "beat": 5,
+      "startMs": 45250,
+      "endMs": 45700
+    },
+    {
+      "raw": "Catalyst",
+      "beat": 5,
+      "startMs": 45700,
+      "endMs": 46240
+    },
+    {
+      "raw": "Brief.",
+      "beat": 5,
+      "startMs": 46240,
+      "endMs": 46990
+    },
+    {
+      "raw": "Subscribe",
+      "beat": 5,
+      "startMs": 46990,
+      "endMs": 47620
+    },
+    {
+      "raw": "free…",
+      "beat": 5,
+      "startMs": 47620,
+      "endMs": 48220
+    },
+    {
+      "raw": "signal",
+      "beat": 5,
+      "startMs": 48220,
+      "endMs": 48640
+    },
+    {
+      "raw": "over",
+      "beat": 5,
+      "startMs": 48640,
+      "endMs": 49060
+    },
+    {
+      "raw": "noise.",
+      "beat": 5,
+      "startMs": 49060,
+      "endMs": 49600
+    }
+  ],
+  "captions": [
+    {
+      "text": "Over 1,100 patients… Two Phase 3 trials… Both missed.",
+      "startMs": 130,
+      "endMs": 6527
+    },
+    {
+      "text": "On December 3rd, Biogen read out three Phase",
+      "startMs": 6527,
+      "endMs": 9300
+    },
+    {
+      "text": "3 lupus studies for litifilimab.",
+      "startMs": 9300,
+      "endMs": 12049
+    },
+    {
+      "text": "TOPAZ 1 and TOPAZ 2, both in systemic lupus,",
+      "startMs": 12049,
+      "endMs": 15843
+    },
+    {
+      "text": "both missed the week 52 primary endpoint.",
+      "startMs": 15843,
+      "endMs": 19024
+    },
+    {
+      "text": "Placebo ran hotter than it did in the Phase",
+      "startMs": 19024,
+      "endMs": 21580
+    },
+    {
+      "text": "2 LILAC study.",
+      "startMs": 21580,
+      "endMs": 22981
+    },
+    {
+      "text": "AMETHYST, the cutaneous lupus trial, hit its",
+      "startMs": 22981,
+      "endMs": 25670
+    },
+    {
+      "text": "week 24 primary endpoint with high statistical",
+      "startMs": 25670,
+      "endMs": 28680
+    },
+    {
+      "text": "significance. Secondaries met.",
+      "startMs": 28680,
+      "endMs": 31093
+    },
+    {
+      "text": "Safety favored the drug.",
+      "startMs": 31093,
+      "endMs": 33003
+    },
+    {
+      "text": "Biogen's Breakthrough Therapy designation",
+      "startMs": 33003,
+      "endMs": 35120
+    },
+    {
+      "text": "in cutaneous lupus is now the center of gravity.",
+      "startMs": 35120,
+      "endMs": 38596
+    },
+    {
+      "text": "The bigger systemic prize slipped out of view.",
+      "startMs": 38596,
+      "endMs": 41511
+    },
+    {
+      "text": "The commercial case shrank overnight.",
+      "startMs": 41511,
+      "endMs": 44160
+    },
+    {
+      "text": "Get the full read in this week's Catalyst Brief.",
+      "startMs": 44160,
+      "endMs": 46990
+    },
+    {
+      "text": "Subscribe free… signal over noise.",
+      "startMs": 46990,
+      "endMs": 50000
+    }
+  ]
+}

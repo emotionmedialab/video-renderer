@@ -1,0 +1,547 @@
+[
+  {
+    "text": "Over",
+    "start": 130,
+    "end": 470
+  },
+  {
+    "text": "1,100",
+    "start": 470,
+    "end": 2060
+  },
+  {
+    "text": "patients.",
+    "start": 2060,
+    "end": 3250
+  },
+  {
+    "text": "Two",
+    "start": 3250,
+    "end": 3500
+  },
+  {
+    "text": "phase",
+    "start": 3500,
+    "end": 3920
+  },
+  {
+    "text": "3",
+    "start": 3920,
+    "end": 4170
+  },
+  {
+    "text": "trials.",
+    "start": 4170,
+    "end": 5130
+  },
+  {
+    "text": "Both",
+    "start": 5130,
+    "end": 5380
+  },
+  {
+    "text": "missed.",
+    "start": 5380,
+    "end": 6320
+  },
+  {
+    "text": "On",
+    "start": 6320,
+    "end": 6520
+  },
+  {
+    "text": "December",
+    "start": 6520,
+    "end": 7180
+  },
+  {
+    "text": "3rd,",
+    "start": 7180,
+    "end": 7740
+  },
+  {
+    "text": "Biogen",
+    "start": 7740,
+    "end": 8040
+  },
+  {
+    "text": "read",
+    "start": 8040,
+    "end": 8340
+  },
+  {
+    "text": "out",
+    "start": 8340,
+    "end": 8560
+  },
+  {
+    "text": "three",
+    "start": 8560,
+    "end": 8930
+  },
+  {
+    "text": "phase",
+    "start": 8930,
+    "end": 9300
+  },
+  {
+    "text": "3",
+    "start": 9300,
+    "end": 9590
+  },
+  {
+    "text": "lupus",
+    "start": 9590,
+    "end": 9890
+  },
+  {
+    "text": "studies",
+    "start": 9890,
+    "end": 10480
+  },
+  {
+    "text": "for",
+    "start": 10480,
+    "end": 10730
+  },
+  {
+    "text": "lidofilumab.",
+    "start": 10730,
+    "end": 11920
+  },
+  {
+    "text": "TOPAZ-1",
+    "start": 11920,
+    "end": 12690
+  },
+  {
+    "text": "and",
+    "start": 12690,
+    "end": 12950
+  },
+  {
+    "text": "TOPAZ-2,",
+    "start": 12950,
+    "end": 13890
+  },
+  {
+    "text": "both",
+    "start": 13890,
+    "end": 14230
+  },
+  {
+    "text": "in",
+    "start": 14230,
+    "end": 14470
+  },
+  {
+    "text": "systemic",
+    "start": 14470,
+    "end": 15130
+  },
+  {
+    "text": "lupus,",
+    "start": 15130,
+    "end": 15840
+  },
+  {
+    "text": "both",
+    "start": 15840,
+    "end": 16060
+  },
+  {
+    "text": "missed",
+    "start": 16060,
+    "end": 16520
+  },
+  {
+    "text": "the",
+    "start": 16520,
+    "end": 16750
+  },
+  {
+    "text": "week",
+    "start": 16750,
+    "end": 17120
+  },
+  {
+    "text": "52",
+    "start": 17120,
+    "end": 17510
+  },
+  {
+    "text": "primary",
+    "start": 17510,
+    "end": 18080
+  },
+  {
+    "text": "endpoint.",
+    "start": 18080,
+    "end": 18800
+  },
+  {
+    "text": "Placebo",
+    "start": 18800,
+    "end": 19340
+  },
+  {
+    "text": "ran",
+    "start": 19340,
+    "end": 19570
+  },
+  {
+    "text": "hotter",
+    "start": 19570,
+    "end": 20060
+  },
+  {
+    "text": "than",
+    "start": 20060,
+    "end": 20350
+  },
+  {
+    "text": "it",
+    "start": 20350,
+    "end": 20500
+  },
+  {
+    "text": "did",
+    "start": 20500,
+    "end": 20730
+  },
+  {
+    "text": "in",
+    "start": 20730,
+    "end": 20880
+  },
+  {
+    "text": "the",
+    "start": 20880,
+    "end": 21120
+  },
+  {
+    "text": "phase",
+    "start": 21120,
+    "end": 21500
+  },
+  {
+    "text": "2",
+    "start": 21500,
+    "end": 21730
+  },
+  {
+    "text": "lilac",
+    "start": 21730,
+    "end": 22110
+  },
+  {
+    "text": "study.",
+    "start": 22110,
+    "end": 22800
+  },
+  {
+    "text": "Amethyst,",
+    "start": 22800,
+    "end": 23500
+  },
+  {
+    "text": "the",
+    "start": 23500,
+    "end": 23800
+  },
+  {
+    "text": "cutaneous",
+    "start": 23800,
+    "end": 24340
+  },
+  {
+    "text": "lupus",
+    "start": 24340,
+    "end": 24690
+  },
+  {
+    "text": "trial,",
+    "start": 24690,
+    "end": 25200
+  },
+  {
+    "text": "hit",
+    "start": 25200,
+    "end": 25440
+  },
+  {
+    "text": "its",
+    "start": 25440,
+    "end": 25680
+  },
+  {
+    "text": "week",
+    "start": 25680,
+    "end": 26000
+  },
+  {
+    "text": "24",
+    "start": 26000,
+    "end": 26480
+  },
+  {
+    "text": "primary",
+    "start": 26480,
+    "end": 27040
+  },
+  {
+    "text": "endpoint",
+    "start": 27040,
+    "end": 27520
+  },
+  {
+    "text": "with",
+    "start": 27520,
+    "end": 27910
+  },
+  {
+    "text": "high",
+    "start": 27910,
+    "end": 28000
+  },
+  {
+    "text": "statistical",
+    "start": 28000,
+    "end": 28770
+  },
+  {
+    "text": "significance.",
+    "start": 28770,
+    "end": 29840
+  },
+  {
+    "text": "Secondaries",
+    "start": 29840,
+    "end": 30590
+  },
+  {
+    "text": "met.",
+    "start": 30590,
+    "end": 31110
+  },
+  {
+    "text": "Safety",
+    "start": 31110,
+    "end": 31480
+  },
+  {
+    "text": "favored",
+    "start": 31480,
+    "end": 31930
+  },
+  {
+    "text": "the",
+    "start": 31930,
+    "end": 32160
+  },
+  {
+    "text": "drug.",
+    "start": 32160,
+    "end": 32880
+  },
+  {
+    "text": "Biogen's",
+    "start": 32880,
+    "end": 33400
+  },
+  {
+    "text": "breakthrough",
+    "start": 33400,
+    "end": 34210
+  },
+  {
+    "text": "therapy",
+    "start": 34210,
+    "end": 34630
+  },
+  {
+    "text": "designation",
+    "start": 34630,
+    "end": 35350
+  },
+  {
+    "text": "in",
+    "start": 35350,
+    "end": 35470
+  },
+  {
+    "text": "cutaneous",
+    "start": 35470,
+    "end": 36050
+  },
+  {
+    "text": "lupus",
+    "start": 36050,
+    "end": 36490
+  },
+  {
+    "text": "is",
+    "start": 36490,
+    "end": 36640
+  },
+  {
+    "text": "now",
+    "start": 36640,
+    "end": 36840
+  },
+  {
+    "text": "the",
+    "start": 36840,
+    "end": 37040
+  },
+  {
+    "text": "center",
+    "start": 37040,
+    "end": 37450
+  },
+  {
+    "text": "of",
+    "start": 37450,
+    "end": 37600
+  },
+  {
+    "text": "gravity.",
+    "start": 37600,
+    "end": 38400
+  },
+  {
+    "text": "The",
+    "start": 38400,
+    "end": 38610
+  },
+  {
+    "text": "bigger",
+    "start": 38610,
+    "end": 39030
+  },
+  {
+    "text": "systemic",
+    "start": 39030,
+    "end": 39650
+  },
+  {
+    "text": "prize",
+    "start": 39650,
+    "end": 39940
+  },
+  {
+    "text": "slipped",
+    "start": 39940,
+    "end": 40430
+  },
+  {
+    "text": "out",
+    "start": 40430,
+    "end": 40640
+  },
+  {
+    "text": "of",
+    "start": 40640,
+    "end": 40770
+  },
+  {
+    "text": "view.",
+    "start": 40770,
+    "end": 41490
+  },
+  {
+    "text": "The",
+    "start": 41490,
+    "end": 41520
+  },
+  {
+    "text": "commercial",
+    "start": 41520,
+    "end": 42190
+  },
+  {
+    "text": "case",
+    "start": 42190,
+    "end": 42540
+  },
+  {
+    "text": "shrank",
+    "start": 42540,
+    "end": 42980
+  },
+  {
+    "text": "overnight.",
+    "start": 42980,
+    "end": 44000
+  },
+  {
+    "text": "Get",
+    "start": 44000,
+    "end": 44200
+  },
+  {
+    "text": "the",
+    "start": 44200,
+    "end": 44400
+  },
+  {
+    "text": "full",
+    "start": 44400,
+    "end": 44660
+  },
+  {
+    "text": "read",
+    "start": 44660,
+    "end": 44920
+  },
+  {
+    "text": "in",
+    "start": 44920,
+    "end": 45050
+  },
+  {
+    "text": "this",
+    "start": 45050,
+    "end": 45310
+  },
+  {
+    "text": "week's",
+    "start": 45310,
+    "end": 45700
+  },
+  {
+    "text": "Catalyst",
+    "start": 45700,
+    "end": 46230
+  },
+  {
+    "text": "Brief.",
+    "start": 46230,
+    "end": 46990
+  },
+  {
+    "text": "Subscribe",
+    "start": 46990,
+    "end": 47620
+  },
+  {
+    "text": "free.",
+    "start": 47620,
+    "end": 48220
+  },
+  {
+    "text": "Signal",
+    "start": 48220,
+    "end": 48760
+  },
+  {
+    "text": "over",
+    "start": 48760,
+    "end": 49060
+  },
+  {
+    "text": "noise.",
+    "start": 49060,
+    "end": 49520
+  }
+]

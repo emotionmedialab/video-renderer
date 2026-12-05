@@ -1,0 +1,278 @@
+{
+ "composition": "BiogenLitifilimab",
+ "compFile": "src/BiogenLitifilimab.tsx",
+ "chunk": 1,
+ "kit": [
+  "src/kit/bg1.tsx"
+ ],
+ "scenes": [
+  {
+   "n": 1,
+   "title": "S1 mid-split",
+   "peakFrame": 100,
+   "world": "red",
+   "hero": "two dot blocks (549 / 561), lying flat",
+   "supports": [
+    "1,100+ patients",
+    "Both missed."
+   ],
+   "move": "NEW: crowd-splits-then-tips",
+   "note": "1,110 dots fly in through depth and assemble by 'patients'; on 'Two' the block splits at the 549th dot; in the pause before 'Both' both blocks tip back flat on their hinges (camera pushes in with the fall); 'Both missed.' drops on 'Both'",
+   "camera": [
+    {
+     "ms": 4650
+    }
+   ],
+   "movers": [
+    {
+     "what": "dots assemble",
+     "ms": 0,
+     "durMs": 900
+    },
+    {
+     "what": "1,100+ lands",
+     "ms": 560,
+     "durMs": 400
+    },
+    {
+     "what": "block splits",
+     "cue": "Two",
+     "after": 2500,
+     "durMs": 500
+    },
+    {
+     "what": "blocks tip back + push-in",
+     "ms": 4650,
+     "durMs": 640
+    },
+    {
+     "what": "Both missed. drops",
+     "cue": "Both",
+     "after": 4900,
+     "durMs": 400
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "title": "S1 mid-tip",
+   "peakFrame": 145,
+   "world": "red",
+   "hero": "two dot blocks (549 / 561), lying flat",
+   "supports": [
+    "1,100+ patients",
+    "Both missed."
+   ],
+   "move": "NEW: crowd-splits-then-tips",
+   "note": "1,110 dots fly in through depth and assemble by 'patients'; on 'Two' the block splits at the 549th dot; in the pause before 'Both' both blocks tip back flat on their hinges (camera pushes in with the fall); 'Both missed.' drops on 'Both'",
+   "camera": [
+    {
+     "ms": 4650
+    }
+   ],
+   "movers": [
+    {
+     "what": "dots assemble",
+     "ms": 0,
+     "durMs": 900
+    },
+    {
+     "what": "1,100+ lands",
+     "ms": 560,
+     "durMs": 400
+    },
+    {
+     "what": "block splits",
+     "cue": "Two",
+     "after": 2500,
+     "durMs": 500
+    },
+    {
+     "what": "blocks tip back + push-in",
+     "ms": 4650,
+     "durMs": 640
+    },
+    {
+     "what": "Both missed. drops",
+     "cue": "Both",
+     "after": 4900,
+     "durMs": 400
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "title": "S2 mid-cascade",
+   "peakFrame": 250,
+   "world": "paper",
+   "hero": "three stacked result cards, TOPAZ-1 / TOPAZ-2 face up, third face-down",
+   "supports": [
+    "Dec 3, 2026 · litifilimab",
+    "Systemic lupus (on both faces)"
+   ],
+   "move": "fall-and-squash",
+   "note": "date prints on 'December'; three face-down cards cascade down and squash, landing on 'three' (camera cranes with them); drug name prints on 'litifilimab'; card 1 flips on 'TOPAZ 1', card 2 on 'TOPAZ 2'; 'Systemic lupus' prints on both faces on 'both in'",
+   "camera": [
+    {
+     "ms": 8180
+    }
+   ],
+   "movers": [
+    {
+     "what": "date prints",
+     "cue": "December",
+     "after": 6500,
+     "durMs": 380
+    },
+    {
+     "what": "cards cascade",
+     "ms": 8180,
+     "durMs": 900
+    },
+    {
+     "what": "drug prints",
+     "cue": "litifilimab",
+     "after": 6500,
+     "durMs": 380
+    },
+    {
+     "what": "card 1 flips",
+     "cue": "TOPAZ 1",
+     "after": 11000,
+     "durMs": 600
+    },
+    {
+     "what": "card 2 flips",
+     "cue": "TOPAZ 2",
+     "after": 12500,
+     "durMs": 600
+    },
+    {
+     "what": "Systemic lupus prints",
+     "cue": "both in",
+     "after": 13300,
+     "durMs": 380
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "title": "S2 mid-flip",
+   "peakFrame": 368,
+   "world": "paper",
+   "hero": "three stacked result cards, TOPAZ-1 / TOPAZ-2 face up, third face-down",
+   "supports": [
+    "Dec 3, 2026 · litifilimab",
+    "Systemic lupus (on both faces)"
+   ],
+   "move": "fall-and-squash",
+   "note": "date prints on 'December'; three face-down cards cascade down and squash, landing on 'three' (camera cranes with them); drug name prints on 'litifilimab'; card 1 flips on 'TOPAZ 1', card 2 on 'TOPAZ 2'; 'Systemic lupus' prints on both faces on 'both in'",
+   "camera": [
+    {
+     "ms": 8180
+    }
+   ],
+   "movers": [
+    {
+     "what": "date prints",
+     "cue": "December",
+     "after": 6500,
+     "durMs": 380
+    },
+    {
+     "what": "cards cascade",
+     "ms": 8180,
+     "durMs": 900
+    },
+    {
+     "what": "drug prints",
+     "cue": "litifilimab",
+     "after": 6500,
+     "durMs": 380
+    },
+    {
+     "what": "card 1 flips",
+     "cue": "TOPAZ 1",
+     "after": 11000,
+     "durMs": 600
+    },
+    {
+     "what": "card 2 flips",
+     "cue": "TOPAZ 2",
+     "after": 12500,
+     "durMs": 600
+    },
+    {
+     "what": "Systemic lupus prints",
+     "cue": "both in",
+     "after": 13300,
+     "durMs": 380
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "title": "S3 balls at peak",
+   "peakFrame": 498,
+   "world": "ink",
+   "hero": "the red bar on its posts, two balls back on the floor",
+   "supports": [
+    "Week 52 primary endpoint"
+   ],
+   "move": "NEW: balls-fall-short-of-bar",
+   "note": "syringes footage under a scrim; on 'missed' TOPAZ-1 and TOPAZ-2 arc up toward the high bar and fall back short with a bounce (camera pushes in); the bar's label prints on 'primary'; the rig retires in the pause",
+   "camera": [
+    {
+     "cue": "missed",
+     "after": 15600
+    }
+   ],
+   "movers": [
+    {
+     "what": "balls arc and fall back",
+     "cue": "missed",
+     "after": 15600,
+     "durMs": 1200
+    },
+    {
+     "what": "label prints",
+     "cue": "primary",
+     "after": 16500,
+     "durMs": 380
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "title": "S4 mid-climb",
+   "peakFrame": 596,
+   "world": "ink",
+   "hero": "the red bar on its posts, two balls back on the floor",
+   "supports": [
+    "Week 52 primary endpoint"
+   ],
+   "move": "NEW: balls-fall-short-of-bar",
+   "note": "syringes footage under a scrim; on 'missed' TOPAZ-1 and TOPAZ-2 arc up toward the high bar and fall back short with a bounce (camera pushes in); the bar's label prints on 'primary'; the rig retires in the pause",
+   "camera": [
+    {
+     "cue": "missed",
+     "after": 15600
+    }
+   ],
+   "movers": [
+    {
+     "what": "balls arc and fall back",
+     "cue": "missed",
+     "after": 15600,
+     "durMs": 1200
+    },
+    {
+     "what": "label prints",
+     "cue": "primary",
+     "after": 16500,
+     "durMs": 380
+    }
+   ]
+  }
+ ]
+}

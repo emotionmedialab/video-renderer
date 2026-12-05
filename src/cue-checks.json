@@ -1,0 +1,184 @@
+[
+ {
+  "label": "S1 split",
+  "phrase": "Two",
+  "after": 0,
+  "expect": 3150,
+  "blockFrom": 0
+ },
+ {
+  "label": "S1 Both missed",
+  "phrase": "Both",
+  "after": 0,
+  "expect": 5133,
+  "blockFrom": 0
+ },
+ {
+  "label": "S1 patients",
+  "phrase": "patients",
+  "after": 0,
+  "expect": 2060,
+  "blockFrom": 0
+ },
+ {
+  "label": "S2 date",
+  "phrase": "December",
+  "after": 6500,
+  "expect": 6650,
+  "blockFrom": 6500
+ },
+ {
+  "label": "S2 cascade",
+  "phrase": "three",
+  "after": 6500,
+  "expect": 8560,
+  "blockFrom": 6500
+ },
+ {
+  "label": "S2 drug",
+  "phrase": "litifilimab",
+  "after": 6500,
+  "expect": 10730,
+  "blockFrom": 6500
+ },
+ {
+  "label": "S2 flip 1",
+  "phrase": "TOPAZ 1",
+  "after": 6500,
+  "expect": 12049,
+  "blockFrom": 6500
+ },
+ {
+  "label": "S2 flip 2",
+  "phrase": "TOPAZ 2",
+  "after": 6500,
+  "expect": 12930,
+  "blockFrom": 6500
+ },
+ {
+  "label": "S2 SLE",
+  "phrase": "both in",
+  "after": 6500,
+  "expect": 13840,
+  "blockFrom": 6500
+ },
+ {
+  "label": "S3 missed",
+  "phrase": "missed",
+  "after": 15560,
+  "expect": 16130,
+  "blockFrom": 15560
+ },
+ {
+  "label": "S3 primary",
+  "phrase": "primary",
+  "after": 15560,
+  "expect": 17520,
+  "blockFrom": 15560
+ },
+ {
+  "label": "S3 placebo",
+  "phrase": "Placebo",
+  "after": 15560,
+  "expect": 19024,
+  "blockFrom": 15560
+ },
+ {
+  "label": "S3 hotter",
+  "phrase": "hotter",
+  "after": 15560,
+  "expect": 19650,
+  "blockFrom": 15560
+ },
+ {
+  "label": "S3 than",
+  "phrase": "than",
+  "after": 15560,
+  "expect": 20120,
+  "blockFrom": 15560
+ },
+ {
+  "label": "S3 52",
+  "phrase": "52",
+  "after": 15560,
+  "expect": 17120,
+  "blockFrom": 15560
+ },
+ {
+  "label": "S5 flip",
+  "phrase": "AMETHYST",
+  "after": 22420,
+  "expect": 22981,
+  "blockFrom": 22420
+ },
+ {
+  "label": "S5 cutaneous",
+  "phrase": "cutaneous",
+  "after": 22420,
+  "expect": 23810,
+  "blockFrom": 22420
+ },
+ {
+  "label": "S5 hit",
+  "phrase": "hit",
+  "after": 22420,
+  "expect": 25440,
+  "blockFrom": 22420
+ },
+ {
+  "label": "S5 primary",
+  "phrase": "primary",
+  "after": 22420,
+  "expect": 26390,
+  "blockFrom": 22420
+ },
+ {
+  "label": "S5 p",
+  "phrase": "high statistical",
+  "after": 22420,
+  "expect": 27660,
+  "blockFrom": 22420
+ },
+ {
+  "label": "S6 shield",
+  "phrase": "Safety",
+  "after": 30750,
+  "expect": 31093,
+  "blockFrom": 30750
+ },
+ {
+  "label": "S8 commercial",
+  "phrase": "commercial",
+  "after": 41050,
+  "expect": 41640,
+  "blockFrom": 41050
+ },
+ {
+  "label": "CTA logo",
+  "phrase": "Get the",
+  "after": 43700,
+  "expect": 44160,
+  "blockFrom": 43700
+ },
+ {
+  "label": "CTA sub",
+  "phrase": "this week's",
+  "after": 43700,
+  "expect": 45000,
+  "blockFrom": 43700
+ },
+ {
+  "label": "CTA button",
+  "phrase": "Subscribe free",
+  "after": 43700,
+  "expect": 46990,
+  "blockFrom": 43700
+ },
+ {
+  "label": "CTA tail",
+  "phrase": "signal over",
+  "after": 43700,
+  "expect": 48220,
+  "blockFrom": 43700
+ }
+]

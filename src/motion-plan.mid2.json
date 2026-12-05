@@ -1,0 +1,288 @@
+{
+ "composition": "BiogenLitifilimab",
+ "compFile": "src/BiogenLitifilimab.tsx",
+ "chunk": 2,
+ "kit": [
+  "src/kit/bg2.tsx"
+ ],
+ "scenes": [
+  {
+   "n": 1,
+   "title": "S5 card mid-flip",
+   "peakFrame": 697,
+   "world": "paper",
+   "hero": "the S3 bar rig with the AMETHYST ball resting ON the bar, two small balls beside it",
+   "supports": [
+    "AMETHYST / Cutaneous lupus card (S2 seat)",
+    "Week 24 primary endpoint (slab face)"
+   ],
+   "move": "NEW: card-flips-ball-lands-on-bar",
+   "note": "the S2 cards are back on their seats; card 3 flips to AMETHYST on 'AMETHYST', 'Cutaneous lupus' prints; the TOPAZ cards fall away; the S3 rig rises from depth above card 3; the ball drops in from above-left in front of the rig and lands ON the bar on 'hit' (K2: the TOPAZ balls fell short); the slab prints on 'primary'; 'p = 0.0001' prints on the ball on 'high statistical' (camera pushes in); two small balls hop onto the bar leading 'Secondaries'",
+   "camera": [
+    {
+     "cue": "high statistical",
+     "after": 22420
+    }
+   ],
+   "movers": [
+    {
+     "what": "card 3 flips",
+     "cue": "AMETHYST",
+     "after": 22420,
+     "durMs": 600
+    },
+    {
+     "what": "Cutaneous lupus prints",
+     "cue": "cutaneous",
+     "after": 22420,
+     "durMs": 380
+    },
+    {
+     "what": "TOPAZ cards fall away",
+     "ms": 24250,
+     "durMs": 460
+    },
+    {
+     "what": "rig rises",
+     "ms": 24600,
+     "durMs": 500
+    },
+    {
+     "what": "ball drops onto the bar",
+     "ms": 24920,
+     "durMs": 520
+    },
+    {
+     "what": "slab prints",
+     "cue": "primary",
+     "after": 25500,
+     "durMs": 380
+    },
+    {
+     "what": "p prints + push-in",
+     "cue": "high statistical",
+     "after": 22420,
+     "durMs": 700
+    },
+    {
+     "what": "secondaries hop",
+     "ms": 29380,
+     "durMs": 500
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "title": "S5 ball mid-drop",
+   "peakFrame": 760,
+   "world": "paper",
+   "hero": "the S3 bar rig with the AMETHYST ball resting ON the bar, two small balls beside it",
+   "supports": [
+    "AMETHYST / Cutaneous lupus card (S2 seat)",
+    "Week 24 primary endpoint (slab face)"
+   ],
+   "move": "NEW: card-flips-ball-lands-on-bar",
+   "note": "the S2 cards are back on their seats; card 3 flips to AMETHYST on 'AMETHYST', 'Cutaneous lupus' prints; the TOPAZ cards fall away; the S3 rig rises from depth above card 3; the ball drops in from above-left in front of the rig and lands ON the bar on 'hit' (K2: the TOPAZ balls fell short); the slab prints on 'primary'; 'p = 0.0001' prints on the ball on 'high statistical' (camera pushes in); two small balls hop onto the bar leading 'Secondaries'",
+   "camera": [
+    {
+     "cue": "high statistical",
+     "after": 22420
+    }
+   ],
+   "movers": [
+    {
+     "what": "card 3 flips",
+     "cue": "AMETHYST",
+     "after": 22420,
+     "durMs": 600
+    },
+    {
+     "what": "Cutaneous lupus prints",
+     "cue": "cutaneous",
+     "after": 22420,
+     "durMs": 380
+    },
+    {
+     "what": "TOPAZ cards fall away",
+     "ms": 24250,
+     "durMs": 460
+    },
+    {
+     "what": "rig rises",
+     "ms": 24600,
+     "durMs": 500
+    },
+    {
+     "what": "ball drops onto the bar",
+     "ms": 24920,
+     "durMs": 520
+    },
+    {
+     "what": "slab prints",
+     "cue": "primary",
+     "after": 25500,
+     "durMs": 380
+    },
+    {
+     "what": "p prints + push-in",
+     "cue": "high statistical",
+     "after": 22420,
+     "durMs": 700
+    },
+    {
+     "what": "secondaries hop",
+     "ms": 29380,
+     "durMs": 500
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "title": "S6 shield mid-hinge",
+   "peakFrame": 934,
+   "world": "ink",
+   "hero": "the litifilimab vial with the shield standing in front of its base",
+   "supports": [
+    "Fewer adverse events than placebo (shield face)"
+   ],
+   "move": "NEW: shield-hinges-up",
+   "note": "the vial rises from depth with the world; on 'Safety' a shield hinges up from flat below it (camera cranes with it), its face reading 'Fewer adverse events than placebo'",
+   "camera": [
+    {
+     "cue": "Safety",
+     "after": 30750
+    }
+   ],
+   "movers": [
+    {
+     "what": "vial rises",
+     "ms": 30750,
+     "durMs": 400
+    },
+    {
+     "what": "shield hinges up + crane",
+     "cue": "Safety",
+     "after": 30750,
+     "durMs": 600
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "title": "S5 slab mid-flip (Secondaries met)",
+   "peakFrame": 884,
+   "world": "red",
+   "hero": "Cutaneous lupus block with the Breakthrough Therapy medallion standing on it",
+   "supports": [
+    "Systemic lupus block (until it leaves)"
+   ],
+   "move": "fall-and-squash",
+   "note": "both blocks rise from depth with the section wipe; the FDA Breakthrough Therapy medallion drops onto the cutaneous block, landing on 'Breakthrough'; camera pushes in on it on 'center'; on 'prize' the systemic block slides back into depth and up, and leaves",
+   "camera": [
+    {
+     "cue": "center",
+     "after": 32560
+    }
+   ],
+   "movers": [
+    {
+     "what": "blocks rise",
+     "ms": 32600,
+     "durMs": 500
+    },
+    {
+     "what": "medallion drops",
+     "ms": 33010,
+     "durMs": 600
+    },
+    {
+     "what": "push-in",
+     "cue": "center",
+     "after": 32560,
+     "durMs": 800
+    },
+    {
+     "what": "systemic block slides away",
+     "ms": 39650,
+     "durMs": 900
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "title": "S7 block mid-slide",
+   "peakFrame": 1200,
+   "world": "red",
+   "hero": "Cutaneous lupus block with the Breakthrough Therapy medallion standing on it",
+   "supports": [
+    "Systemic lupus block (until it leaves)"
+   ],
+   "move": "fall-and-squash",
+   "note": "both blocks rise from depth with the section wipe; the FDA Breakthrough Therapy medallion drops onto the cutaneous block, landing on 'Breakthrough'; camera pushes in on it on 'center'; on 'prize' the systemic block slides back into depth and up, and leaves",
+   "camera": [
+    {
+     "cue": "center",
+     "after": 32560
+    }
+   ],
+   "movers": [
+    {
+     "what": "blocks rise",
+     "ms": 32600,
+     "durMs": 500
+    },
+    {
+     "what": "medallion drops",
+     "ms": 33010,
+     "durMs": 600
+    },
+    {
+     "what": "push-in",
+     "cue": "center",
+     "after": 32560,
+     "durMs": 800
+    },
+    {
+     "what": "systemic block slides away",
+     "ms": 39650,
+     "durMs": 900
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "title": "S8 block leaving the tube",
+   "peakFrame": 1272,
+   "world": "ink",
+   "hero": "the shrunken coin on its plinth",
+   "supports": [
+    "Commercial case (plinth face)"
+   ],
+   "move": "NEW: coin-shrinks",
+   "note": "coin and plinth rise from below with the wipe (camera cranes with them); 'Commercial case' prints on the plinth on 'commercial'; on 'case' the coin shrinks to under half, settled by 'shrank'",
+   "camera": [
+    {
+     "ms": 41110
+    }
+   ],
+   "movers": [
+    {
+     "what": "coin rises + crane",
+     "ms": 41100,
+     "durMs": 500
+    },
+    {
+     "what": "label prints",
+     "cue": "commercial",
+     "after": 41050,
+     "durMs": 380
+    },
+    {
+     "what": "coin shrinks",
+     "ms": 42000,
+     "durMs": 600
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,17 @@
+[
+  {
+    "index": 0,
+    "title": "The miss",
+    "firstBeat": 0
+  },
+  {
+    "index": 1,
+    "title": "The win",
+    "firstBeat": 2
+  },
+  {
+    "index": 2,
+    "title": "What's left",
+    "firstBeat": 3
+  }
+]
