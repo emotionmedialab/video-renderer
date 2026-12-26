@@ -1,0 +1,954 @@
+[
+ {
+  "label": "s1 five",
+  "phrase": "$5 billion",
+  "after": 0,
+  "expect": 510,
+  "blockFrom": 0
+ },
+ {
+  "label": "s1 small",
+  "phrase": "small print",
+  "after": 0,
+  "expect": 3910,
+  "blockFrom": 0
+ },
+ {
+  "label": "s1 not",
+  "phrase": "not adjusted",
+  "after": 0,
+  "expect": 5462,
+  "blockFrom": 0
+ },
+ {
+  "label": "s1 risk",
+  "phrase": "risk. For",
+  "after": 0,
+  "expect": 6920,
+  "blockFrom": 0
+ },
+ {
+  "label": "s2 one",
+  "phrase": "one cancer",
+  "after": 7090,
+  "expect": 7980,
+  "blockFrom": 7090
+ },
+ {
+  "label": "s2 phrase",
+  "phrase": "phrase turned",
+  "after": 7090,
+  "expect": 9510,
+  "blockFrom": 7090
+ },
+ {
+  "label": "s2 matter",
+  "phrase": "matter more",
+  "after": 7090,
+  "expect": 10340,
+  "blockFrom": 7090
+ },
+ {
+  "label": "s2 number",
+  "phrase": "number. The",
+  "after": 7090,
+  "expect": 11530,
+  "blockFrom": 7090
+ },
+ {
+  "label": "s3 drug",
+  "phrase": "drug is",
+  "after": 11710,
+  "expect": 12510,
+  "blockFrom": 11710
+ },
+ {
+  "label": "s3 vol",
+  "phrase": "volrustomig. In",
+  "after": 11710,
+  "expect": 13140,
+  "blockFrom": 11710
+ },
+ {
+  "label": "s4 july",
+  "phrase": "July, AstraZeneca's",
+  "after": 14070,
+  "expect": 14780,
+  "blockFrom": 14070
+ },
+ {
+  "label": "s4 still",
+  "phrase": "still had",
+  "after": 14070,
+  "expect": 16880,
+  "blockFrom": 14070
+ },
+ {
+  "label": "s4 tier",
+  "phrase": "tier, above",
+  "after": 14070,
+  "expect": 18340,
+  "blockFrom": 14070
+ },
+ {
+  "label": "s4 five",
+  "phrase": "$5 billion",
+  "after": 14070,
+  "expect": 19270,
+  "blockFrom": 14070
+ },
+ {
+  "label": "s5 dec",
+  "phrase": "December 22nd,",
+  "after": 21320,
+  "expect": 21960,
+  "blockFrom": 21320
+ },
+ {
+  "label": "s5 closed",
+  "phrase": "closed the",
+  "after": 21320,
+  "expect": 24080,
+  "blockFrom": 21320
+ },
+ {
+  "label": "s5 whole",
+  "phrase": "whole program.",
+  "after": 21320,
+  "expect": 24900,
+  "blockFrom": 21320
+ },
+ {
+  "label": "s6 one",
+  "phrase": "one antibody",
+  "after": 25400,
+  "expect": 27040,
+  "blockFrom": 25400
+ },
+ {
+  "label": "s6 two",
+  "phrase": "two jobs.",
+  "after": 25400,
+  "expect": 28800,
+  "blockFrom": 25400
+ },
+ {
+  "label": "s6 pd1",
+  "phrase": "PD-1 and",
+  "after": 25400,
+  "expect": 30890,
+  "blockFrom": 25400
+ },
+ {
+  "label": "s6 ctla",
+  "phrase": "CTLA-4, two",
+  "after": 25400,
+  "expect": 31970,
+  "blockFrom": 25400
+ },
+ {
+  "label": "s6 brakes",
+  "phrase": "brakes on",
+  "after": 25400,
+  "expect": 33480,
+  "blockFrom": 25400
+ },
+ {
+  "label": "s6 cells",
+  "phrase": "T cells.",
+  "after": 25400,
+  "expect": 35000,
+  "blockFrom": 25400
+ },
+ {
+  "label": "s7 drugs",
+  "phrase": "drugs against",
+  "after": 35730,
+  "expect": 37390,
+  "blockFrom": 35730
+ },
+ {
+  "label": "s7 both",
+  "phrase": "both. But",
+  "after": 35730,
+  "expect": 38270,
+  "blockFrom": 35730
+ },
+ {
+  "label": "s8 higher",
+  "phrase": "higher doses,",
+  "after": 38520,
+  "expect": 39230,
+  "blockFrom": 38520
+ },
+ {
+  "label": "s8 blocking",
+  "phrase": "blocking CTLA-4",
+  "after": 38520,
+  "expect": 40360,
+  "blockFrom": 38520
+ },
+ {
+  "label": "s8 hard",
+  "phrase": "hard on",
+  "after": 38520,
+  "expect": 42230,
+  "blockFrom": 38520
+ },
+ {
+  "label": "s8 pat",
+  "phrase": "patients. The",
+  "after": 38520,
+  "expect": 42630,
+  "blockFrom": 38520
+ },
+ {
+  "label": "s9 hope",
+  "phrase": "hope was",
+  "after": 43190,
+  "expect": 43850,
+  "blockFrom": 43190
+ },
+ {
+  "label": "s9 push",
+  "phrase": "push harder",
+  "after": 43190,
+  "expect": 44450,
+  "blockFrom": 43190
+ },
+ {
+  "label": "s9 side",
+  "phrase": "side effects",
+  "after": 43190,
+  "expect": 45730,
+  "blockFrom": 43190
+ },
+ {
+  "label": "s9 live",
+  "phrase": "live with.",
+  "after": 43190,
+  "expect": 47110,
+  "blockFrom": 43190
+ },
+ {
+  "label": "s10 four",
+  "phrase": "Four late-stage",
+  "after": 47320,
+  "expect": 47886,
+  "blockFrom": 47320
+ },
+ {
+  "label": "s10 trials",
+  "phrase": "trials followed.",
+  "after": 47320,
+  "expect": 49240,
+  "blockFrom": 47320
+ },
+ {
+  "label": "s10 lung",
+  "phrase": "Lung cancer",
+  "after": 47320,
+  "expect": 50594,
+  "blockFrom": 47320
+ },
+ {
+  "label": "s10 fell",
+  "phrase": "fell first.",
+  "after": 47320,
+  "expect": 51250,
+  "blockFrom": 47320
+ },
+ {
+  "label": "s11 aug",
+  "phrase": "August, an",
+  "after": 52140,
+  "expect": 52830,
+  "blockFrom": 52140
+ },
+ {
+  "label": "s11 comm",
+  "phrase": "committee looked",
+  "after": 52140,
+  "expect": 54020,
+  "blockFrom": 52140
+ },
+ {
+  "label": "s11 tumors",
+  "phrase": "tumors lacked",
+  "after": 52140,
+  "expect": 55710,
+  "blockFrom": 52140
+ },
+ {
+  "label": "s11 lacked",
+  "phrase": "lacked a",
+  "after": 52140,
+  "expect": 56050,
+  "blockFrom": 52140
+ },
+ {
+  "label": "s11 pdl1",
+  "phrase": "PD-L1. It",
+  "after": 52140,
+  "expect": 57200,
+  "blockFrom": 52140
+ },
+ {
+  "label": "s12 vol",
+  "phrase": "volrustomig plus",
+  "after": 58440,
+  "expect": 59900,
+  "blockFrom": 58440
+ },
+ {
+  "label": "s12 unl",
+  "phrase": "unlikely to",
+  "after": 58440,
+  "expect": 62140,
+  "blockFrom": 58440
+ },
+ {
+  "label": "s12 key",
+  "phrase": "Keytruda plus",
+  "after": 58440,
+  "expect": 63270,
+  "blockFrom": 58440
+ },
+ {
+  "label": "s12 hold",
+  "phrase": "holding off",
+  "after": 58440,
+  "expect": 65810,
+  "blockFrom": 58440
+ },
+ {
+  "label": "s12 ext",
+  "phrase": "extending life.",
+  "after": 58440,
+  "expect": 67800,
+  "blockFrom": 58440
+ },
+ {
+  "label": "s13 head",
+  "phrase": "head and",
+  "after": 68190,
+  "expect": 69780,
+  "blockFrom": 68190
+ },
+ {
+  "label": "s13 no",
+  "phrase": "no rival",
+  "after": 68190,
+  "expect": 72480,
+  "blockFrom": 68190
+ },
+ {
+  "label": "s13 beat",
+  "phrase": "beat. After",
+  "after": 68190,
+  "expect": 73610,
+  "blockFrom": 68190
+ },
+ {
+  "label": "s14 chemo",
+  "phrase": "chemoradiation, patients",
+  "after": 73640,
+  "expect": 74720,
+  "blockFrom": 73640
+ },
+ {
+  "label": "s14 got",
+  "phrase": "got either",
+  "after": 73640,
+  "expect": 76500,
+  "blockFrom": 73640
+ },
+ {
+  "label": "s14 vol",
+  "phrase": "volrustomig or",
+  "after": 73640,
+  "expect": 77130,
+  "blockFrom": 73640
+ },
+ {
+  "label": "s14 obs",
+  "phrase": "observation. AstraZeneca",
+  "after": 73640,
+  "expect": 78050,
+  "blockFrom": 73640
+ },
+ {
+  "label": "s15 planned",
+  "phrase": "planned futility",
+  "after": 78690,
+  "expect": 80230,
+  "blockFrom": 78690
+ },
+ {
+  "label": "s15 check",
+  "phrase": "check in",
+  "after": 78690,
+  "expect": 81250,
+  "blockFrom": 78690
+ },
+ {
+  "label": "s15 helped",
+  "phrase": "helped decide",
+  "after": 78690,
+  "expect": 82340,
+  "blockFrom": 78690
+ },
+ {
+  "label": "s15 fate",
+  "phrase": "fate. It",
+  "after": 78690,
+  "expect": 84130,
+  "blockFrom": 78690
+ },
+ {
+  "label": "s15 hasnt",
+  "phrase": "hasn't said",
+  "after": 78690,
+  "expect": 84900,
+  "blockFrom": 78690
+ },
+ {
+  "label": "s15 found",
+  "phrase": "found. The",
+  "after": 78690,
+  "expect": 86416,
+  "blockFrom": 78690
+ },
+ {
+  "label": "s16 cerv",
+  "phrase": "cervical cancer",
+  "after": 86440,
+  "expect": 87250,
+  "blockFrom": 86440
+ },
+ {
+  "label": "s16 meso",
+  "phrase": "mesothelioma trials",
+  "after": 86440,
+  "expect": 88490,
+  "blockFrom": 86440
+ },
+ {
+  "label": "s16 ending",
+  "phrase": "ending too.",
+  "after": 86440,
+  "expect": 89970,
+  "blockFrom": 86440
+ },
+ {
+  "label": "s17 back",
+  "phrase": "back to",
+  "after": 90310,
+  "expect": 91080,
+  "blockFrom": 90310
+ },
+ {
+  "label": "s17 y22",
+  "phrase": "2022, and",
+  "after": 90310,
+  "expect": 91560,
+  "blockFrom": 90310
+ },
+ {
+  "label": "s17 promise",
+  "phrase": "promise and",
+  "after": 90310,
+  "expect": 94050,
+  "blockFrom": 90310
+ },
+ {
+  "label": "s17 problem",
+  "phrase": "problem. In",
+  "after": 90310,
+  "expect": 95090,
+  "blockFrom": 90310
+ },
+ {
+  "label": "s17 small",
+  "phrase": "small lung",
+  "after": 90310,
+  "expect": 96210,
+  "blockFrom": 90310
+ },
+ {
+  "label": "s17 onc",
+  "phrase": "OncLive, tumors",
+  "after": 90310,
+  "expect": 98510,
+  "blockFrom": 90310
+ },
+ {
+  "label": "s18 resp",
+  "phrase": "responded in",
+  "after": 98980,
+  "expect": 99500,
+  "blockFrom": 98980
+ },
+ {
+  "label": "s18 five",
+  "phrase": "5 of",
+  "after": 98980,
+  "expect": 100480,
+  "blockFrom": 98980
+ },
+ {
+  "label": "s18 vol",
+  "phrase": "volrustomig, against",
+  "after": 98980,
+  "expect": 103340,
+  "blockFrom": 98980
+ },
+ {
+  "label": "s18 three",
+  "phrase": "3 of",
+  "after": 98980,
+  "expect": 104870,
+  "blockFrom": 98980
+ },
+ {
+  "label": "s18 every",
+  "phrase": "Everyone also",
+  "after": 98980,
+  "expect": 107093,
+  "blockFrom": 98980
+ },
+ {
+  "label": "s18 chemo",
+  "phrase": "chemotherapy. But",
+  "after": 98980,
+  "expect": 108320,
+  "blockFrom": 98980
+ },
+ {
+  "label": "s19 high",
+  "phrase": "high dose,",
+  "after": 109040,
+  "expect": 110410,
+  "blockFrom": 109040
+ },
+ {
+  "label": "s19 n14",
+  "phrase": "14 of",
+  "after": 109040,
+  "expect": 111280,
+  "blockFrom": 109040
+ },
+ {
+  "label": "s19 n20",
+  "phrase": "20 patients",
+  "after": 109040,
+  "expect": 112020,
+  "blockFrom": 109040
+ },
+ {
+  "label": "s19 stopped",
+  "phrase": "stopped treatment.",
+  "after": 109040,
+  "expect": 113450,
+  "blockFrom": 109040
+ },
+ {
+  "label": "s20 trial",
+  "phrase": "trial used",
+  "after": 114380,
+  "expect": 116360,
+  "blockFrom": 114380
+ },
+ {
+  "label": "s20 half",
+  "phrase": "half that",
+  "after": 114380,
+  "expect": 117150,
+  "blockFrom": 114380
+ },
+ {
+  "label": "s20 n895",
+  "phrase": "895 people.",
+  "after": 114380,
+  "expect": 119060,
+  "blockFrom": 114380
+ },
+ {
+  "label": "s21 five",
+  "phrase": "5 against",
+  "after": 119980,
+  "expect": 121760,
+  "blockFrom": 119980
+ },
+ {
+  "label": "s21 three",
+  "phrase": "3 is",
+  "after": 119980,
+  "expect": 122610,
+  "blockFrom": 119980
+ },
+ {
+  "label": "s21 good",
+  "phrase": "good reason",
+  "after": 119980,
+  "expect": 123110,
+  "blockFrom": 119980
+ },
+ {
+  "label": "s21 run",
+  "phrase": "run a",
+  "after": 119980,
+  "expect": 124130,
+  "blockFrom": 119980
+ },
+ {
+  "label": "s21 never",
+  "phrase": "never a",
+  "after": 119980,
+  "expect": 125610,
+  "blockFrom": 119980
+ },
+ {
+  "label": "s21 expect",
+  "phrase": "expect a",
+  "after": 119980,
+  "expect": 127120,
+  "blockFrom": 119980
+ },
+ {
+  "label": "s22 fore",
+  "phrase": "forecast didn't",
+  "after": 127640,
+  "expect": 128640,
+  "blockFrom": 127640
+ },
+ {
+  "label": "s22 figure",
+  "phrase": "figure that",
+  "after": 127640,
+  "expect": 131030,
+  "blockFrom": 127640
+ },
+ {
+  "label": "s22 earn",
+  "phrase": "earn if",
+  "after": 127640,
+  "expect": 134540,
+  "blockFrom": 127640
+ },
+ {
+  "label": "s22 right",
+  "phrase": "right. It",
+  "after": 127640,
+  "expect": 135510,
+  "blockFrom": 127640
+ },
+ {
+  "label": "s22 leaves",
+  "phrase": "leaves out",
+  "after": 127640,
+  "expect": 136230,
+  "blockFrom": 127640
+ },
+ {
+  "label": "s22 dont",
+  "phrase": "don't. This",
+  "after": 127640,
+  "expect": 137670,
+  "blockFrom": 127640
+ },
+ {
+  "label": "s23 dated",
+  "phrase": "dated from",
+  "after": 137930,
+  "expect": 138770,
+  "blockFrom": 137930
+ },
+ {
+  "label": "s23 may",
+  "phrase": "May 2024.",
+  "after": 137930,
+  "expect": 139590,
+  "blockFrom": 137930
+ },
+ {
+  "label": "s23 sep",
+  "phrase": "September it",
+  "after": 137930,
+  "expect": 141290,
+  "blockFrom": 137930
+ },
+ {
+  "label": "s23 cut",
+  "phrase": "cut to",
+  "after": 137930,
+  "expect": 142350,
+  "blockFrom": 137930
+ },
+ {
+  "label": "s23 three",
+  "phrase": "3 and",
+  "after": 137930,
+  "expect": 143140,
+  "blockFrom": 137930
+ },
+ {
+  "label": "s24 three",
+  "phrase": "Three months",
+  "after": 144640,
+  "expect": 145080,
+  "blockFrom": 144640
+ },
+ {
+  "label": "s24 gone",
+  "phrase": "gone. So",
+  "after": 144640,
+  "expect": 146900,
+  "blockFrom": 144640
+ },
+ {
+  "label": "s25 see",
+  "phrase": "see a",
+  "after": 147270,
+  "expect": 148360,
+  "blockFrom": 147270
+ },
+ {
+  "label": "s25 peak",
+  "phrase": "peak sales",
+  "after": 147270,
+  "expect": 148660,
+  "blockFrom": 147270
+ },
+ {
+  "label": "s25 ask",
+  "phrase": "ask for",
+  "after": 147270,
+  "expect": 149520,
+  "blockFrom": 147270
+ },
+ {
+  "label": "s25 partner",
+  "phrase": "partner: the",
+  "after": 147270,
+  "expect": 150520,
+  "blockFrom": 147270
+ },
+ {
+  "label": "s25 odds",
+  "phrase": "odds of",
+  "after": 147270,
+  "expect": 151540,
+  "blockFrom": 147270
+ },
+ {
+  "label": "s26 slide",
+  "phrase": "slide didn't",
+  "after": 152730,
+  "expect": 153440,
+  "blockFrom": 152730
+ },
+ {
+  "label": "s26 any",
+  "phrase": "any. None",
+  "after": 152730,
+  "expect": 154230,
+  "blockFrom": 152730
+ },
+ {
+  "label": "s27 idea",
+  "phrase": "idea is",
+  "after": 154570,
+  "expect": 156500,
+  "blockFrom": 154570
+ },
+ {
+  "label": "s27 cado",
+  "phrase": "cadonilimab hits",
+  "after": 154570,
+  "expect": 157950,
+  "blockFrom": 154570
+ },
+ {
+  "label": "s27 hits",
+  "phrase": "hits the",
+  "after": 154570,
+  "expect": 158870,
+  "blockFrom": 154570
+ },
+ {
+  "label": "s27 two",
+  "phrase": "two targets,",
+  "after": 154570,
+  "expect": 159790,
+  "blockFrom": 154570
+ },
+ {
+  "label": "s27 three",
+  "phrase": "three approved",
+  "after": 154570,
+  "expect": 161360,
+  "blockFrom": 154570
+ },
+ {
+  "label": "s27 china",
+  "phrase": "China. AstraZeneca",
+  "after": 154570,
+  "expect": 162620,
+  "blockFrom": 154570
+ },
+ {
+  "label": "s28 another",
+  "phrase": "another two-in-one",
+  "after": 162960,
+  "expect": 164620,
+  "blockFrom": 162960
+ },
+ {
+  "label": "s28 ril",
+  "phrase": "rilvegostomig, which",
+  "after": 162960,
+  "expect": 166600,
+  "blockFrom": 162960
+ },
+ {
+  "label": "s28 swaps",
+  "phrase": "swaps CTLA-4",
+  "after": 162960,
+  "expect": 168180,
+  "blockFrom": 162960
+ },
+ {
+  "label": "s28 target",
+  "phrase": "target called",
+  "after": 162960,
+  "expect": 169920,
+  "blockFrom": 162960
+ },
+ {
+  "label": "s28 tigit",
+  "phrase": "TIGIT. In",
+  "after": 162960,
+  "expect": 170870,
+  "blockFrom": 162960
+ },
+ {
+  "label": "s29 oct",
+  "phrase": "October it",
+  "after": 171340,
+  "expect": 172050,
+  "blockFrom": 171340
+ },
+ {
+  "label": "s29 tier",
+  "phrase": "tier above",
+  "after": 171340,
+  "expect": 173250,
+  "blockFrom": 171340
+ },
+ {
+  "label": "s29 five",
+  "phrase": "$5 billion,",
+  "after": 171340,
+  "expect": 173930,
+  "blockFrom": 171340
+ },
+ {
+  "label": "s29 same",
+  "phrase": "same small",
+  "after": 171340,
+  "expect": 175551,
+  "blockFrom": 171340
+ },
+ {
+  "label": "s30 bile",
+  "phrase": "bile duct",
+  "after": 176930,
+  "expect": 178130,
+  "blockFrom": 176930
+ },
+ {
+  "label": "s30 exp",
+  "phrase": "expected in",
+  "after": 176930,
+  "expect": 179200,
+  "blockFrom": 176930
+ },
+ {
+  "label": "s30 second",
+  "phrase": "second half",
+  "after": 176930,
+  "expect": 180200,
+  "blockFrom": 176930
+ },
+ {
+  "label": "s30 y27",
+  "phrase": "2027. And",
+  "after": 176930,
+  "expect": 181200,
+  "blockFrom": 176930
+ },
+ {
+  "label": "s31 results",
+  "phrase": "results themselves?",
+  "after": 182320,
+  "expect": 183800,
+  "blockFrom": 182320
+ },
+ {
+  "label": "s31 share",
+  "phrase": "share them,",
+  "after": 182320,
+  "expect": 186600,
+  "blockFrom": 182320
+ },
+ {
+  "label": "s31 gives",
+  "phrase": "gives no",
+  "after": 182320,
+  "expect": 187580,
+  "blockFrom": 182320
+ },
+ {
+  "label": "s31 no",
+  "phrase": "no date.",
+  "after": 182320,
+  "expect": 187870,
+  "blockFrom": 182320
+ },
+ {
+  "label": "cta headline",
+  "phrase": "every week,",
+  "after": 188680,
+  "expect": 192680,
+  "blockFrom": 188680
+ },
+ {
+  "label": "cta sub",
+  "phrase": "Catalyst Brief",
+  "after": 188680,
+  "expect": 191392,
+  "blockFrom": 188680
+ },
+ {
+  "label": "cta button",
+  "phrase": "free. The",
+  "after": 188680,
+  "expect": 194100,
+  "blockFrom": 188680
+ },
+ {
+  "label": "cta link",
+  "phrase": "this video.",
+  "after": 188680,
+  "expect": 196370,
+  "blockFrom": 188680
+ },
+ {
+  "label": "cta tail",
+  "phrase": "Signal over",
+  "after": 188680,
+  "expect": 197040,
+  "blockFrom": 188680
+ }
+]

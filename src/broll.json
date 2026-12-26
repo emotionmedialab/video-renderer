@@ -1,0 +1,14 @@
+[
+  {
+    "id": "chest-xray",
+    "sceneKey": "context",
+    "query": "chest x-ray doctor",
+    "pexelsId": 8771133,
+    "targetHeight": 2160,
+    "start": 90,
+    "end": 99,
+    "file": "broll/chest-xray.mp4",
+    "credit": "Gustavo Fring",
+    "pexelsUrl": "https://www.pexels.com/video/people-looking-a-x-ray-8771133/"
+  }
+]

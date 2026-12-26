@@ -1,0 +1,32 @@
+[
+  {
+    "index": 0,
+    "title": "Hook",
+    "firstBeat": 0
+  },
+  {
+    "index": 1,
+    "title": "What Happened",
+    "firstBeat": 2
+  },
+  {
+    "index": 2,
+    "title": "Context",
+    "firstBeat": 5
+  },
+  {
+    "index": 3,
+    "title": "Why It Matters",
+    "firstBeat": 7
+  },
+  {
+    "index": 4,
+    "title": "Signal",
+    "firstBeat": 9
+  },
+  {
+    "index": 5,
+    "title": "CTA",
+    "firstBeat": 11
+  }
+]

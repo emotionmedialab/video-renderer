@@ -1,0 +1,231 @@
+{
+ "composition": "Volrustomig",
+ "chunk": 6,
+ "kit": [
+  "src/kit/vr6.tsx",
+  "src/kit/vr0.tsx"
+ ],
+ "scenes": [
+  {
+   "n": 27,
+   "title": "Same two brakes, another drug",
+   "peakFrame": 4881,
+   "world": "ink",
+   "hero": "the T cell and its brakes",
+   "supports": [
+    "cadonilimab",
+    "three approved uses in China"
+   ],
+   "move": "NEW: tool-swapped-for-another",
+   "note": "callback to scene 6: volrustomig's tool leaves and the brakes close; cadonilimab's tool drops in and lifts both; camera goes to the shelf where three cartons land",
+   "camera": [
+    {
+     "cue": "three approved",
+     "after": 154570
+    }
+   ],
+   "movers": [
+    {
+     "what": "volrustomig's tool leaves",
+     "cue": "idea is",
+     "after": 154570,
+     "offsetMs": -200,
+     "durMs": 900
+    },
+    {
+     "what": "cadonilimab lands",
+     "cue": "cadonilimab hits",
+     "after": 154570,
+     "offsetMs": -280,
+     "durMs": 340
+    },
+    {
+     "what": "tool docks",
+     "cue": "hits the",
+     "after": 154570,
+     "offsetMs": -860,
+     "durMs": 800
+    },
+    {
+     "what": "both brakes lift",
+     "cue": "two targets,",
+     "after": 154570,
+     "offsetMs": -100,
+     "durMs": 520
+    },
+    {
+     "what": "cartons land",
+     "cue": "three approved",
+     "after": 154570,
+     "offsetMs": -600,
+     "durMs": 740
+    }
+   ]
+  },
+  {
+   "n": 28,
+   "title": "The jaw swaps",
+   "peakFrame": 5130,
+   "world": "red",
+   "hero": "the two-jaw tool",
+   "supports": [
+    "rilvegostomig",
+    "TIGIT jaw"
+   ],
+   "move": "split-to-chip",
+   "note": "the CTLA-4 jaw slides off, a TIGIT jaw slides on",
+   "camera": [
+    {
+     "cue": "swaps CTLA-4",
+     "after": 162960
+    }
+   ],
+   "movers": [
+    {
+     "what": "vial lands",
+     "cue": "rilvegostomig, which",
+     "after": 162960,
+     "offsetMs": -440,
+     "durMs": 340
+    },
+    {
+     "what": "CTLA-4 jaw off",
+     "cue": "swaps CTLA-4",
+     "after": 162960,
+     "offsetMs": 60,
+     "durMs": 800
+    },
+    {
+     "what": "TIGIT jaw on",
+     "cue": "target called",
+     "after": 162960,
+     "offsetMs": -640,
+     "durMs": 720
+    }
+   ]
+  },
+  {
+   "n": 29,
+   "title": "The same small print",
+   "peakFrame": 5298,
+   "world": "paper",
+   "hero": "AstraZeneca's real October slide",
+   "supports": [
+    "rings on rilvegostomig and its tier",
+    "magnifier"
+   ],
+   "move": "callback-grows-back",
+   "note": "callback to scene 1: another slide, the glass finds the same phrase",
+   "camera": [
+    {
+     "cue": "same small",
+     "after": 171340
+    }
+   ],
+   "movers": [
+    {
+     "what": "drug ringed",
+     "ms": 171340,
+     "offsetMs": 460,
+     "durMs": 460
+    },
+    {
+     "what": "tier ringed",
+     "cue": "tier above",
+     "after": 171340,
+     "offsetMs": -200,
+     "durMs": 460
+    },
+    {
+     "what": "glass comes in",
+     "cue": "same small",
+     "after": 171340,
+     "offsetMs": -860,
+     "durMs": 900
+    },
+    {
+     "what": "phrase ringed",
+     "cue": "same small",
+     "after": 171340,
+     "offsetMs": 40,
+     "durMs": 420
+    }
+   ]
+  },
+  {
+   "n": 30,
+   "title": "Bile duct, second half of 2027",
+   "peakFrame": 5457,
+   "world": "ink",
+   "hero": "a liver and its bile duct",
+   "supports": [
+    "2027 calendar, July to December lit"
+   ],
+   "move": "pages-flip-away",
+   "note": "tight on the duct; back as a 2027 calendar lands; the second half lights month by month",
+   "camera": [
+    {
+     "cue": "expected in",
+     "after": 176930
+    }
+   ],
+   "movers": [
+    {
+     "what": "duct lights",
+     "cue": "bile duct",
+     "after": 176930,
+     "offsetMs": -200,
+     "durMs": 800
+    },
+    {
+     "what": "calendar lands",
+     "cue": "expected in",
+     "after": 176930,
+     "offsetMs": -140,
+     "durMs": 340
+    },
+    {
+     "what": "months light",
+     "cue": "second half",
+     "after": 176930,
+     "offsetMs": -200,
+     "durMs": 610
+    }
+   ]
+  },
+  {
+   "n": 31,
+   "title": "No date",
+   "peakFrame": 5646,
+   "world": "paper",
+   "hero": "the sealed envelope: volrustomig results",
+   "supports": [
+    "release-date tag, blank side"
+   ],
+   "move": "door-sign-flips-blank",
+   "note": "callback to scene 15: the envelope is still sealed; the release-date tag tied to it turns over, and its other side is blank",
+   "camera": [
+    {
+     "cue": "share them,",
+     "after": 182320
+    }
+   ],
+   "movers": [
+    {
+     "what": "envelope lands",
+     "cue": "results themselves?",
+     "after": 182320,
+     "offsetMs": -340,
+     "durMs": 340
+    },
+    {
+     "what": "tag turns over",
+     "cue": "gives no",
+     "after": 182320,
+     "offsetMs": -560,
+     "durMs": 480
+    }
+   ]
+  }
+ ]
+}

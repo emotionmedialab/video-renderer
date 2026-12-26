@@ -1,0 +1,3530 @@
+{
+  "durationMs": 199720,
+  "fps": 30,
+  "meta": {
+    "title": "AstraZeneca Ends Volrustomig: The Small Print on a $5B Forecast",
+    "intro": "",
+    "cta": ""
+  },
+  "sections": [
+    {
+      "index": 0,
+      "title": "Hook",
+      "startMs": 70
+    },
+    {
+      "index": 1,
+      "title": "What Happened",
+      "startMs": 26046
+    },
+    {
+      "index": 2,
+      "title": "Context",
+      "startMs": 90936
+    },
+    {
+      "index": 3,
+      "title": "Why It Matters",
+      "startMs": 120760
+    },
+    {
+      "index": 4,
+      "title": "Signal",
+      "startMs": 155084
+    },
+    {
+      "index": 5,
+      "title": "CTA",
+      "startMs": 188950
+    }
+  ],
+  "beats": [
+    {
+      "index": 0,
+      "sectionIndex": 0,
+      "section": "Hook",
+      "text": "Take a $5 billion sales forecast. Now read the small print under it: not adjusted for risk. For one cancer drug, that phrase turned out to matter more than the number.",
+      "cue": null,
+      "startMs": 70,
+      "endMs": 12273
+    },
+    {
+      "index": 1,
+      "sectionIndex": 0,
+      "section": "Hook",
+      "text": "The drug is volrustomig. In July, AstraZeneca's slides still had it in the top tier, above $5 billion a year at its peak. On December 22nd, the company closed the whole program.",
+      "cue": null,
+      "startMs": 12273,
+      "endMs": 26046
+    },
+    {
+      "index": 2,
+      "sectionIndex": 1,
+      "section": "What Happened",
+      "text": "Volrustomig is one antibody built to do two jobs. It blocks PD-1 and CTLA-4, two brakes on the immune system's T cells. Doctors already use drugs against both. But at higher doses, blocking CTLA-4 can be hard on patients. The hope was to push harder on it, with side effects people could live with.",
+      "cue": null,
+      "startMs": 26046,
+      "endMs": 47886
+    },
+    {
+      "index": 3,
+      "sectionIndex": 1,
+      "section": "What Happened",
+      "text": "Four late-stage trials followed. Lung cancer fell first. In August, an independent committee looked at patients whose tumors lacked a marker called PD-L1. It judged that volrustomig plus chemotherapy was unlikely to beat Keytruda plus chemotherapy, either at holding off the cancer or at extending life.",
+      "cue": null,
+      "startMs": 47886,
+      "endMs": 69220
+    },
+    {
+      "index": 4,
+      "sectionIndex": 1,
+      "section": "What Happened",
+      "text": "Next came head and neck cancer. Here there was no rival drug to beat. After chemoradiation, patients got either volrustomig or observation. AstraZeneca says a planned futility check in that trial helped decide the program's fate. It hasn't said what the check found. The cervical cancer and mesothelioma trials are ending too.",
+      "cue": null,
+      "startMs": 69220,
+      "endMs": 90936
+    },
+    {
+      "index": 5,
+      "sectionIndex": 2,
+      "section": "Context",
+      "text": "Go back to 2022, and you can see both the promise and the problem. In a small lung cancer study, reported by OncLive, tumors responded in 5 of 9 PD-L1-negative patients on volrustomig, against 3 of 10 on Keytruda. Everyone also got chemotherapy.",
+      "cue": null,
+      "startMs": 90936,
+      "endMs": 109680
+    },
+    {
+      "index": 6,
+      "sectionIndex": 2,
+      "section": "Context",
+      "text": "But that was a high dose, and 14 of the 20 patients given it stopped treatment. The late-stage lung trial used half that dose, in a study of 895 people.",
+      "cue": null,
+      "startMs": 109680,
+      "endMs": 120760
+    },
+    {
+      "index": 7,
+      "sectionIndex": 3,
+      "section": "Why It Matters",
+      "text": "Our reading: 5 against 3 is a good reason to run a trial. It was never a good reason to expect a win.",
+      "cue": null,
+      "startMs": 120760,
+      "endMs": 128200
+    },
+    {
+      "index": 8,
+      "sectionIndex": 3,
+      "section": "Why It Matters",
+      "text": "And the forecast didn't claim otherwise. A figure that isn't risk-adjusted tells you what a drug might earn if things go right. It leaves out the chance that they don't. This one dated from May 2024. In September it was cut to between 3 and 5 billion. Three months later, the drug was gone. So when you see a peak sales number, ask for its partner: the odds of getting there. That slide didn't give any.",
+      "cue": null,
+      "startMs": 128200,
+      "endMs": 155084
+    },
+    {
+      "index": 9,
+      "sectionIndex": 4,
+      "section": "Signal",
+      "text": "None of this proves the idea is dead. Akeso's cadonilimab hits the same two targets, and it has three approved uses in China.",
+      "cue": null,
+      "startMs": 155084,
+      "endMs": 163400
+    },
+    {
+      "index": 10,
+      "sectionIndex": 4,
+      "section": "Signal",
+      "text": "AstraZeneca also has another two-in-one antibody, rilvegostomig, which swaps CTLA-4 for a target called TIGIT. In October it was still in the tier above $5 billion, with the same small print. Late-stage data in bile duct cancer is expected in the second half of 2027. And the volrustomig results themselves? AstraZeneca says it will share them, but gives no date.",
+      "cue": null,
+      "startMs": 163400,
+      "endMs": 188950
+    },
+    {
+      "index": 11,
+      "sectionIndex": 5,
+      "section": "CTA",
+      "text": "If you'd like someone to read the footnotes for you, The Catalyst Brief does it every week, by email, for free. The sign-up is linked under this video.",
+      "cue": null,
+      "startMs": 188950,
+      "endMs": 197040
+    },
+    {
+      "index": 12,
+      "sectionIndex": 5,
+      "section": "CTA",
+      "text": "Signal over noise.",
+      "cue": null,
+      "startMs": 197040,
+      "endMs": 199720
+    }
+  ],
+  "words": [
+    {
+      "raw": "Take",
+      "beat": 0,
+      "startMs": 70,
+      "endMs": 450
+    },
+    {
+      "raw": "a",
+      "beat": 0,
+      "startMs": 450,
+      "endMs": 510
+    },
+    {
+      "raw": "$5",
+      "beat": 0,
+      "startMs": 510,
+      "endMs": 850
+    },
+    {
+      "raw": "billion",
+      "beat": 0,
+      "startMs": 850,
+      "endMs": 1440
+    },
+    {
+      "raw": "sales",
+      "beat": 0,
+      "startMs": 1440,
+      "endMs": 1900
+    },
+    {
+      "raw": "forecast.",
+      "beat": 0,
+      "startMs": 1900,
+      "endMs": 2900
+    },
+    {
+      "raw": "Now",
+      "beat": 0,
+      "startMs": 2957,
+      "endMs": 3310
+    },
+    {
+      "raw": "read",
+      "beat": 0,
+      "startMs": 3310,
+      "endMs": 3660
+    },
+    {
+      "raw": "the",
+      "beat": 0,
+      "startMs": 3660,
+      "endMs": 3910
+    },
+    {
+      "raw": "small",
+      "beat": 0,
+      "startMs": 3910,
+      "endMs": 4340
+    },
+    {
+      "raw": "print",
+      "beat": 0,
+      "startMs": 4340,
+      "endMs": 4770
+    },
+    {
+      "raw": "under",
+      "beat": 0,
+      "startMs": 4770,
+      "endMs": 4992
+    },
+    {
+      "raw": "it:",
+      "beat": 0,
+      "startMs": 4992,
+      "endMs": 5400
+    },
+    {
+      "raw": "not",
+      "beat": 0,
+      "startMs": 5462,
+      "endMs": 5870
+    },
+    {
+      "raw": "adjusted",
+      "beat": 0,
+      "startMs": 5870,
+      "endMs": 6620
+    },
+    {
+      "raw": "for",
+      "beat": 0,
+      "startMs": 6620,
+      "endMs": 6920
+    },
+    {
+      "raw": "risk.",
+      "beat": 0,
+      "startMs": 6920,
+      "endMs": 7760
+    },
+    {
+      "raw": "For",
+      "beat": 0,
+      "startMs": 7805,
+      "endMs": 7980
+    },
+    {
+      "raw": "one",
+      "beat": 0,
+      "startMs": 7980,
+      "endMs": 8200
+    },
+    {
+      "raw": "cancer",
+      "beat": 0,
+      "startMs": 8200,
+      "endMs": 8640
+    },
+    {
+      "raw": "drug,",
+      "beat": 0,
+      "startMs": 8640,
+      "endMs": 9140
+    },
+    {
+      "raw": "that",
+      "beat": 0,
+      "startMs": 9140,
+      "endMs": 9510
+    },
+    {
+      "raw": "phrase",
+      "beat": 0,
+      "startMs": 9510,
+      "endMs": 9830
+    },
+    {
+      "raw": "turned",
+      "beat": 0,
+      "startMs": 9830,
+      "endMs": 10040
+    },
+    {
+      "raw": "out",
+      "beat": 0,
+      "startMs": 10040,
+      "endMs": 10200
+    },
+    {
+      "raw": "to",
+      "beat": 0,
+      "startMs": 10200,
+      "endMs": 10340
+    },
+    {
+      "raw": "matter",
+      "beat": 0,
+      "startMs": 10340,
+      "endMs": 10760
+    },
+    {
+      "raw": "more",
+      "beat": 0,
+      "startMs": 10760,
+      "endMs": 11040
+    },
+    {
+      "raw": "than",
+      "beat": 0,
+      "startMs": 11040,
+      "endMs": 11320
+    },
+    {
+      "raw": "the",
+      "beat": 0,
+      "startMs": 11320,
+      "endMs": 11530
+    },
+    {
+      "raw": "number.",
+      "beat": 0,
+      "startMs": 11530,
+      "endMs": 12200
+    },
+    {
+      "raw": "The",
+      "beat": 1,
+      "startMs": 12273,
+      "endMs": 12510
+    },
+    {
+      "raw": "drug",
+      "beat": 1,
+      "startMs": 12510,
+      "endMs": 12930
+    },
+    {
+      "raw": "is",
+      "beat": 1,
+      "startMs": 12930,
+      "endMs": 13140
+    },
+    {
+      "raw": "volrustomig.",
+      "beat": 1,
+      "startMs": 13140,
+      "endMs": 14620
+    },
+    {
+      "raw": "In",
+      "beat": 1,
+      "startMs": 14677,
+      "endMs": 14780
+    },
+    {
+      "raw": "July,",
+      "beat": 1,
+      "startMs": 14780,
+      "endMs": 15260
+    },
+    {
+      "raw": "AstraZeneca's",
+      "beat": 1,
+      "startMs": 15260,
+      "endMs": 16300
+    },
+    {
+      "raw": "slides",
+      "beat": 1,
+      "startMs": 16300,
+      "endMs": 16880
+    },
+    {
+      "raw": "still",
+      "beat": 1,
+      "startMs": 16880,
+      "endMs": 17260
+    },
+    {
+      "raw": "had",
+      "beat": 1,
+      "startMs": 17260,
+      "endMs": 17480
+    },
+    {
+      "raw": "it",
+      "beat": 1,
+      "startMs": 17480,
+      "endMs": 17650
+    },
+    {
+      "raw": "in",
+      "beat": 1,
+      "startMs": 17650,
+      "endMs": 17820
+    },
+    {
+      "raw": "the",
+      "beat": 1,
+      "startMs": 17820,
+      "endMs": 18080
+    },
+    {
+      "raw": "top",
+      "beat": 1,
+      "startMs": 18080,
+      "endMs": 18340
+    },
+    {
+      "raw": "tier,",
+      "beat": 1,
+      "startMs": 18340,
+      "endMs": 18720
+    },
+    {
+      "raw": "above",
+      "beat": 1,
+      "startMs": 18774,
+      "endMs": 19270
+    },
+    {
+      "raw": "$5",
+      "beat": 1,
+      "startMs": 19270,
+      "endMs": 19630
+    },
+    {
+      "raw": "billion",
+      "beat": 1,
+      "startMs": 19630,
+      "endMs": 20190
+    },
+    {
+      "raw": "a",
+      "beat": 1,
+      "startMs": 20190,
+      "endMs": 20290
+    },
+    {
+      "raw": "year",
+      "beat": 1,
+      "startMs": 20290,
+      "endMs": 20660
+    },
+    {
+      "raw": "at",
+      "beat": 1,
+      "startMs": 20660,
+      "endMs": 20830
+    },
+    {
+      "raw": "its",
+      "beat": 1,
+      "startMs": 20830,
+      "endMs": 21120
+    },
+    {
+      "raw": "peak.",
+      "beat": 1,
+      "startMs": 21120,
+      "endMs": 21820
+    },
+    {
+      "raw": "On",
+      "beat": 1,
+      "startMs": 21886,
+      "endMs": 21960
+    },
+    {
+      "raw": "December",
+      "beat": 1,
+      "startMs": 21960,
+      "endMs": 22550
+    },
+    {
+      "raw": "22nd,",
+      "beat": 1,
+      "startMs": 22550,
+      "endMs": 23370
+    },
+    {
+      "raw": "the",
+      "beat": 1,
+      "startMs": 23370,
+      "endMs": 23530
+    },
+    {
+      "raw": "company",
+      "beat": 1,
+      "startMs": 23530,
+      "endMs": 24080
+    },
+    {
+      "raw": "closed",
+      "beat": 1,
+      "startMs": 24080,
+      "endMs": 24600
+    },
+    {
+      "raw": "the",
+      "beat": 1,
+      "startMs": 24600,
+      "endMs": 24900
+    },
+    {
+      "raw": "whole",
+      "beat": 1,
+      "startMs": 24900,
+      "endMs": 25160
+    },
+    {
+      "raw": "program.",
+      "beat": 1,
+      "startMs": 25160,
+      "endMs": 26000
+    },
+    {
+      "raw": "Volrustomig",
+      "beat": 2,
+      "startMs": 26046,
+      "endMs": 26870
+    },
+    {
+      "raw": "is",
+      "beat": 2,
+      "startMs": 26870,
+      "endMs": 27040
+    },
+    {
+      "raw": "one",
+      "beat": 2,
+      "startMs": 27040,
+      "endMs": 27280
+    },
+    {
+      "raw": "antibody",
+      "beat": 2,
+      "startMs": 27280,
+      "endMs": 27930
+    },
+    {
+      "raw": "built",
+      "beat": 2,
+      "startMs": 27930,
+      "endMs": 28430
+    },
+    {
+      "raw": "to",
+      "beat": 2,
+      "startMs": 28430,
+      "endMs": 28580
+    },
+    {
+      "raw": "do",
+      "beat": 2,
+      "startMs": 28580,
+      "endMs": 28800
+    },
+    {
+      "raw": "two",
+      "beat": 2,
+      "startMs": 28800,
+      "endMs": 29130
+    },
+    {
+      "raw": "jobs.",
+      "beat": 2,
+      "startMs": 29130,
+      "endMs": 29920
+    },
+    {
+      "raw": "It",
+      "beat": 2,
+      "startMs": 29990,
+      "endMs": 30170
+    },
+    {
+      "raw": "blocks",
+      "beat": 2,
+      "startMs": 30170,
+      "endMs": 30890
+    },
+    {
+      "raw": "PD-1",
+      "beat": 2,
+      "startMs": 30890,
+      "endMs": 31610
+    },
+    {
+      "raw": "and",
+      "beat": 2,
+      "startMs": 31610,
+      "endMs": 31970
+    },
+    {
+      "raw": "CTLA-4,",
+      "beat": 2,
+      "startMs": 31970,
+      "endMs": 33300
+    },
+    {
+      "raw": "two",
+      "beat": 2,
+      "startMs": 33300,
+      "endMs": 33480
+    },
+    {
+      "raw": "brakes",
+      "beat": 2,
+      "startMs": 33480,
+      "endMs": 33960
+    },
+    {
+      "raw": "on",
+      "beat": 2,
+      "startMs": 33960,
+      "endMs": 34080
+    },
+    {
+      "raw": "the",
+      "beat": 2,
+      "startMs": 34080,
+      "endMs": 34240
+    },
+    {
+      "raw": "immune",
+      "beat": 2,
+      "startMs": 34240,
+      "endMs": 34510
+    },
+    {
+      "raw": "system's",
+      "beat": 2,
+      "startMs": 34510,
+      "endMs": 35000
+    },
+    {
+      "raw": "T",
+      "beat": 2,
+      "startMs": 35000,
+      "endMs": 35120
+    },
+    {
+      "raw": "cells.",
+      "beat": 2,
+      "startMs": 35120,
+      "endMs": 36160
+    },
+    {
+      "raw": "Doctors",
+      "beat": 2,
+      "startMs": 36207,
+      "endMs": 36680
+    },
+    {
+      "raw": "already",
+      "beat": 2,
+      "startMs": 36680,
+      "endMs": 37180
+    },
+    {
+      "raw": "use",
+      "beat": 2,
+      "startMs": 37180,
+      "endMs": 37390
+    },
+    {
+      "raw": "drugs",
+      "beat": 2,
+      "startMs": 37390,
+      "endMs": 37760
+    },
+    {
+      "raw": "against",
+      "beat": 2,
+      "startMs": 37760,
+      "endMs": 38270
+    },
+    {
+      "raw": "both.",
+      "beat": 2,
+      "startMs": 38270,
+      "endMs": 38800
+    },
+    {
+      "raw": "But",
+      "beat": 2,
+      "startMs": 38912,
+      "endMs": 39090
+    },
+    {
+      "raw": "at",
+      "beat": 2,
+      "startMs": 39090,
+      "endMs": 39230
+    },
+    {
+      "raw": "higher",
+      "beat": 2,
+      "startMs": 39230,
+      "endMs": 39740
+    },
+    {
+      "raw": "doses,",
+      "beat": 2,
+      "startMs": 39740,
+      "endMs": 40360
+    },
+    {
+      "raw": "blocking",
+      "beat": 2,
+      "startMs": 40360,
+      "endMs": 41060
+    },
+    {
+      "raw": "CTLA-4",
+      "beat": 2,
+      "startMs": 41060,
+      "endMs": 41880
+    },
+    {
+      "raw": "can",
+      "beat": 2,
+      "startMs": 41880,
+      "endMs": 42020
+    },
+    {
+      "raw": "be",
+      "beat": 2,
+      "startMs": 42020,
+      "endMs": 42230
+    },
+    {
+      "raw": "hard",
+      "beat": 2,
+      "startMs": 42230,
+      "endMs": 42480
+    },
+    {
+      "raw": "on",
+      "beat": 2,
+      "startMs": 42480,
+      "endMs": 42630
+    },
+    {
+      "raw": "patients.",
+      "beat": 2,
+      "startMs": 42630,
+      "endMs": 43600
+    },
+    {
+      "raw": "The",
+      "beat": 2,
+      "startMs": 43648,
+      "endMs": 43850
+    },
+    {
+      "raw": "hope",
+      "beat": 2,
+      "startMs": 43850,
+      "endMs": 44120
+    },
+    {
+      "raw": "was",
+      "beat": 2,
+      "startMs": 44120,
+      "endMs": 44300
+    },
+    {
+      "raw": "to",
+      "beat": 2,
+      "startMs": 44300,
+      "endMs": 44450
+    },
+    {
+      "raw": "push",
+      "beat": 2,
+      "startMs": 44450,
+      "endMs": 44780
+    },
+    {
+      "raw": "harder",
+      "beat": 2,
+      "startMs": 44780,
+      "endMs": 45150
+    },
+    {
+      "raw": "on",
+      "beat": 2,
+      "startMs": 45150,
+      "endMs": 45280
+    },
+    {
+      "raw": "it,",
+      "beat": 2,
+      "startMs": 45280,
+      "endMs": 45480
+    },
+    {
+      "raw": "with",
+      "beat": 2,
+      "startMs": 45563,
+      "endMs": 45730
+    },
+    {
+      "raw": "side",
+      "beat": 2,
+      "startMs": 45730,
+      "endMs": 45980
+    },
+    {
+      "raw": "effects",
+      "beat": 2,
+      "startMs": 45980,
+      "endMs": 46420
+    },
+    {
+      "raw": "people",
+      "beat": 2,
+      "startMs": 46420,
+      "endMs": 46800
+    },
+    {
+      "raw": "could",
+      "beat": 2,
+      "startMs": 46800,
+      "endMs": 47110
+    },
+    {
+      "raw": "live",
+      "beat": 2,
+      "startMs": 47110,
+      "endMs": 47296
+    },
+    {
+      "raw": "with.",
+      "beat": 2,
+      "startMs": 47296,
+      "endMs": 47840
+    },
+    {
+      "raw": "Four",
+      "beat": 3,
+      "startMs": 47886,
+      "endMs": 48240
+    },
+    {
+      "raw": "late-stage",
+      "beat": 3,
+      "startMs": 48240,
+      "endMs": 49240
+    },
+    {
+      "raw": "trials",
+      "beat": 3,
+      "startMs": 49240,
+      "endMs": 49830
+    },
+    {
+      "raw": "followed.",
+      "beat": 3,
+      "startMs": 49830,
+      "endMs": 50594
+    },
+    {
+      "raw": "Lung",
+      "beat": 3,
+      "startMs": 50594,
+      "endMs": 50620
+    },
+    {
+      "raw": "cancer",
+      "beat": 3,
+      "startMs": 50900,
+      "endMs": 51250
+    },
+    {
+      "raw": "fell",
+      "beat": 3,
+      "startMs": 51250,
+      "endMs": 51720
+    },
+    {
+      "raw": "first.",
+      "beat": 3,
+      "startMs": 51720,
+      "endMs": 52720
+    },
+    {
+      "raw": "In",
+      "beat": 3,
+      "startMs": 52720,
+      "endMs": 52830
+    },
+    {
+      "raw": "August,",
+      "beat": 3,
+      "startMs": 52830,
+      "endMs": 53280
+    },
+    {
+      "raw": "an",
+      "beat": 3,
+      "startMs": 53280,
+      "endMs": 53470
+    },
+    {
+      "raw": "independent",
+      "beat": 3,
+      "startMs": 53470,
+      "endMs": 54020
+    },
+    {
+      "raw": "committee",
+      "beat": 3,
+      "startMs": 54020,
+      "endMs": 54520
+    },
+    {
+      "raw": "looked",
+      "beat": 3,
+      "startMs": 54520,
+      "endMs": 54870
+    },
+    {
+      "raw": "at",
+      "beat": 3,
+      "startMs": 54870,
+      "endMs": 54990
+    },
+    {
+      "raw": "patients",
+      "beat": 3,
+      "startMs": 54990,
+      "endMs": 55460
+    },
+    {
+      "raw": "whose",
+      "beat": 3,
+      "startMs": 55460,
+      "endMs": 55710
+    },
+    {
+      "raw": "tumors",
+      "beat": 3,
+      "startMs": 55710,
+      "endMs": 56050
+    },
+    {
+      "raw": "lacked",
+      "beat": 3,
+      "startMs": 56050,
+      "endMs": 56430
+    },
+    {
+      "raw": "a",
+      "beat": 3,
+      "startMs": 56430,
+      "endMs": 56440
+    },
+    {
+      "raw": "marker",
+      "beat": 3,
+      "startMs": 56440,
+      "endMs": 56810
+    },
+    {
+      "raw": "called",
+      "beat": 3,
+      "startMs": 56810,
+      "endMs": 57200
+    },
+    {
+      "raw": "PD-L1.",
+      "beat": 3,
+      "startMs": 57200,
+      "endMs": 59000
+    },
+    {
+      "raw": "It",
+      "beat": 3,
+      "startMs": 59000,
+      "endMs": 59140
+    },
+    {
+      "raw": "judged",
+      "beat": 3,
+      "startMs": 59140,
+      "endMs": 59600
+    },
+    {
+      "raw": "that",
+      "beat": 3,
+      "startMs": 59600,
+      "endMs": 59900
+    },
+    {
+      "raw": "volrustomig",
+      "beat": 3,
+      "startMs": 59900,
+      "endMs": 60740
+    },
+    {
+      "raw": "plus",
+      "beat": 3,
+      "startMs": 60740,
+      "endMs": 61010
+    },
+    {
+      "raw": "chemotherapy",
+      "beat": 3,
+      "startMs": 61010,
+      "endMs": 61920
+    },
+    {
+      "raw": "was",
+      "beat": 3,
+      "startMs": 61920,
+      "endMs": 62140
+    },
+    {
+      "raw": "unlikely",
+      "beat": 3,
+      "startMs": 62140,
+      "endMs": 62740
+    },
+    {
+      "raw": "to",
+      "beat": 3,
+      "startMs": 62740,
+      "endMs": 62890
+    },
+    {
+      "raw": "beat",
+      "beat": 3,
+      "startMs": 62890,
+      "endMs": 63270
+    },
+    {
+      "raw": "Keytruda",
+      "beat": 3,
+      "startMs": 63270,
+      "endMs": 63780
+    },
+    {
+      "raw": "plus",
+      "beat": 3,
+      "startMs": 63780,
+      "endMs": 64080
+    },
+    {
+      "raw": "chemotherapy,",
+      "beat": 3,
+      "startMs": 64080,
+      "endMs": 65120
+    },
+    {
+      "raw": "either",
+      "beat": 3,
+      "startMs": 65159,
+      "endMs": 65640
+    },
+    {
+      "raw": "at",
+      "beat": 3,
+      "startMs": 65640,
+      "endMs": 65810
+    },
+    {
+      "raw": "holding",
+      "beat": 3,
+      "startMs": 65810,
+      "endMs": 66410
+    },
+    {
+      "raw": "off",
+      "beat": 3,
+      "startMs": 66410,
+      "endMs": 66830
+    },
+    {
+      "raw": "the",
+      "beat": 3,
+      "startMs": 66834,
+      "endMs": 66940
+    },
+    {
+      "raw": "cancer",
+      "beat": 3,
+      "startMs": 66940,
+      "endMs": 67460
+    },
+    {
+      "raw": "or",
+      "beat": 3,
+      "startMs": 67460,
+      "endMs": 67630
+    },
+    {
+      "raw": "at",
+      "beat": 3,
+      "startMs": 67630,
+      "endMs": 67800
+    },
+    {
+      "raw": "extending",
+      "beat": 3,
+      "startMs": 67800,
+      "endMs": 68165
+    },
+    {
+      "raw": "life.",
+      "beat": 3,
+      "startMs": 68165,
+      "endMs": 69220
+    },
+    {
+      "raw": "Next",
+      "beat": 4,
+      "startMs": 69220,
+      "endMs": 69500
+    },
+    {
+      "raw": "came",
+      "beat": 4,
+      "startMs": 69500,
+      "endMs": 69780
+    },
+    {
+      "raw": "head",
+      "beat": 4,
+      "startMs": 69780,
+      "endMs": 70060
+    },
+    {
+      "raw": "and",
+      "beat": 4,
+      "startMs": 70060,
+      "endMs": 70320
+    },
+    {
+      "raw": "neck",
+      "beat": 4,
+      "startMs": 70320,
+      "endMs": 70550
+    },
+    {
+      "raw": "cancer.",
+      "beat": 4,
+      "startMs": 70550,
+      "endMs": 71200
+    },
+    {
+      "raw": "Here",
+      "beat": 4,
+      "startMs": 71277,
+      "endMs": 71870
+    },
+    {
+      "raw": "there",
+      "beat": 4,
+      "startMs": 71870,
+      "endMs": 72210
+    },
+    {
+      "raw": "was",
+      "beat": 4,
+      "startMs": 72210,
+      "endMs": 72480
+    },
+    {
+      "raw": "no",
+      "beat": 4,
+      "startMs": 72480,
+      "endMs": 72660
+    },
+    {
+      "raw": "rival",
+      "beat": 4,
+      "startMs": 72660,
+      "endMs": 73120
+    },
+    {
+      "raw": "drug",
+      "beat": 4,
+      "startMs": 73120,
+      "endMs": 73490
+    },
+    {
+      "raw": "to",
+      "beat": 4,
+      "startMs": 73490,
+      "endMs": 73614
+    },
+    {
+      "raw": "beat.",
+      "beat": 4,
+      "startMs": 73614,
+      "endMs": 74360
+    },
+    {
+      "raw": "After",
+      "beat": 4,
+      "startMs": 74360,
+      "endMs": 74720
+    },
+    {
+      "raw": "chemoradiation,",
+      "beat": 4,
+      "startMs": 74720,
+      "endMs": 75880
+    },
+    {
+      "raw": "patients",
+      "beat": 4,
+      "startMs": 75880,
+      "endMs": 76500
+    },
+    {
+      "raw": "got",
+      "beat": 4,
+      "startMs": 76500,
+      "endMs": 76680
+    },
+    {
+      "raw": "either",
+      "beat": 4,
+      "startMs": 76680,
+      "endMs": 77130
+    },
+    {
+      "raw": "volrustomig",
+      "beat": 4,
+      "startMs": 77130,
+      "endMs": 77910
+    },
+    {
+      "raw": "or",
+      "beat": 4,
+      "startMs": 77910,
+      "endMs": 78050
+    },
+    {
+      "raw": "observation.",
+      "beat": 4,
+      "startMs": 78050,
+      "endMs": 79160
+    },
+    {
+      "raw": "AstraZeneca",
+      "beat": 4,
+      "startMs": 79180,
+      "endMs": 79890
+    },
+    {
+      "raw": "says",
+      "beat": 4,
+      "startMs": 79890,
+      "endMs": 80160
+    },
+    {
+      "raw": "a",
+      "beat": 4,
+      "startMs": 80160,
+      "endMs": 80230
+    },
+    {
+      "raw": "planned",
+      "beat": 4,
+      "startMs": 80230,
+      "endMs": 80790
+    },
+    {
+      "raw": "futility",
+      "beat": 4,
+      "startMs": 80790,
+      "endMs": 81250
+    },
+    {
+      "raw": "check",
+      "beat": 4,
+      "startMs": 81250,
+      "endMs": 81630
+    },
+    {
+      "raw": "in",
+      "beat": 4,
+      "startMs": 81630,
+      "endMs": 81730
+    },
+    {
+      "raw": "that",
+      "beat": 4,
+      "startMs": 81730,
+      "endMs": 82000
+    },
+    {
+      "raw": "trial",
+      "beat": 4,
+      "startMs": 82000,
+      "endMs": 82340
+    },
+    {
+      "raw": "helped",
+      "beat": 4,
+      "startMs": 82340,
+      "endMs": 82810
+    },
+    {
+      "raw": "decide",
+      "beat": 4,
+      "startMs": 82810,
+      "endMs": 83160
+    },
+    {
+      "raw": "the",
+      "beat": 4,
+      "startMs": 83160,
+      "endMs": 83390
+    },
+    {
+      "raw": "program's",
+      "beat": 4,
+      "startMs": 83390,
+      "endMs": 84130
+    },
+    {
+      "raw": "fate.",
+      "beat": 4,
+      "startMs": 84130,
+      "endMs": 84760
+    },
+    {
+      "raw": "It",
+      "beat": 4,
+      "startMs": 84760,
+      "endMs": 84900
+    },
+    {
+      "raw": "hasn't",
+      "beat": 4,
+      "startMs": 84900,
+      "endMs": 85320
+    },
+    {
+      "raw": "said",
+      "beat": 4,
+      "startMs": 85320,
+      "endMs": 85640
+    },
+    {
+      "raw": "what",
+      "beat": 4,
+      "startMs": 85640,
+      "endMs": 85880
+    },
+    {
+      "raw": "the",
+      "beat": 4,
+      "startMs": 85880,
+      "endMs": 86090
+    },
+    {
+      "raw": "check",
+      "beat": 4,
+      "startMs": 86090,
+      "endMs": 86416
+    },
+    {
+      "raw": "found.",
+      "beat": 4,
+      "startMs": 86416,
+      "endMs": 87040
+    },
+    {
+      "raw": "The",
+      "beat": 4,
+      "startMs": 87040,
+      "endMs": 87250
+    },
+    {
+      "raw": "cervical",
+      "beat": 4,
+      "startMs": 87250,
+      "endMs": 87830
+    },
+    {
+      "raw": "cancer",
+      "beat": 4,
+      "startMs": 87830,
+      "endMs": 88260
+    },
+    {
+      "raw": "and",
+      "beat": 4,
+      "startMs": 88260,
+      "endMs": 88490
+    },
+    {
+      "raw": "mesothelioma",
+      "beat": 4,
+      "startMs": 88490,
+      "endMs": 89310
+    },
+    {
+      "raw": "trials",
+      "beat": 4,
+      "startMs": 89310,
+      "endMs": 89740
+    },
+    {
+      "raw": "are",
+      "beat": 4,
+      "startMs": 89740,
+      "endMs": 89970
+    },
+    {
+      "raw": "ending",
+      "beat": 4,
+      "startMs": 89970,
+      "endMs": 90286
+    },
+    {
+      "raw": "too.",
+      "beat": 4,
+      "startMs": 90286,
+      "endMs": 90920
+    },
+    {
+      "raw": "Go",
+      "beat": 5,
+      "startMs": 90936,
+      "endMs": 91080
+    },
+    {
+      "raw": "back",
+      "beat": 5,
+      "startMs": 91080,
+      "endMs": 91400
+    },
+    {
+      "raw": "to",
+      "beat": 5,
+      "startMs": 91400,
+      "endMs": 91560
+    },
+    {
+      "raw": "2022,",
+      "beat": 5,
+      "startMs": 91560,
+      "endMs": 92680
+    },
+    {
+      "raw": "and",
+      "beat": 5,
+      "startMs": 92680,
+      "endMs": 92770
+    },
+    {
+      "raw": "you",
+      "beat": 5,
+      "startMs": 92770,
+      "endMs": 93010
+    },
+    {
+      "raw": "can",
+      "beat": 5,
+      "startMs": 93010,
+      "endMs": 93250
+    },
+    {
+      "raw": "see",
+      "beat": 5,
+      "startMs": 93250,
+      "endMs": 93490
+    },
+    {
+      "raw": "both",
+      "beat": 5,
+      "startMs": 93490,
+      "endMs": 93860
+    },
+    {
+      "raw": "the",
+      "beat": 5,
+      "startMs": 93860,
+      "endMs": 94050
+    },
+    {
+      "raw": "promise",
+      "beat": 5,
+      "startMs": 94050,
+      "endMs": 94610
+    },
+    {
+      "raw": "and",
+      "beat": 5,
+      "startMs": 94610,
+      "endMs": 94950
+    },
+    {
+      "raw": "the",
+      "beat": 5,
+      "startMs": 94950,
+      "endMs": 95090
+    },
+    {
+      "raw": "problem.",
+      "beat": 5,
+      "startMs": 95090,
+      "endMs": 95960
+    },
+    {
+      "raw": "In",
+      "beat": 5,
+      "startMs": 95960,
+      "endMs": 96100
+    },
+    {
+      "raw": "a",
+      "beat": 5,
+      "startMs": 96100,
+      "endMs": 96210
+    },
+    {
+      "raw": "small",
+      "beat": 5,
+      "startMs": 96210,
+      "endMs": 96510
+    },
+    {
+      "raw": "lung",
+      "beat": 5,
+      "startMs": 96510,
+      "endMs": 96810
+    },
+    {
+      "raw": "cancer",
+      "beat": 5,
+      "startMs": 96810,
+      "endMs": 97220
+    },
+    {
+      "raw": "study,",
+      "beat": 5,
+      "startMs": 97220,
+      "endMs": 97800
+    },
+    {
+      "raw": "reported",
+      "beat": 5,
+      "startMs": 97800,
+      "endMs": 98280
+    },
+    {
+      "raw": "by",
+      "beat": 5,
+      "startMs": 98280,
+      "endMs": 98510
+    },
+    {
+      "raw": "OncLive,",
+      "beat": 5,
+      "startMs": 98510,
+      "endMs": 99000
+    },
+    {
+      "raw": "tumors",
+      "beat": 5,
+      "startMs": 99204,
+      "endMs": 99500
+    },
+    {
+      "raw": "responded",
+      "beat": 5,
+      "startMs": 99500,
+      "endMs": 100270
+    },
+    {
+      "raw": "in",
+      "beat": 5,
+      "startMs": 100270,
+      "endMs": 100480
+    },
+    {
+      "raw": "5",
+      "beat": 5,
+      "startMs": 100480,
+      "endMs": 100700
+    },
+    {
+      "raw": "of",
+      "beat": 5,
+      "startMs": 100700,
+      "endMs": 100870
+    },
+    {
+      "raw": "9",
+      "beat": 5,
+      "startMs": 100870,
+      "endMs": 101130
+    },
+    {
+      "raw": "PD-L1-negative",
+      "beat": 5,
+      "startMs": 101765,
+      "endMs": 101765
+    },
+    {
+      "raw": "patients",
+      "beat": 5,
+      "startMs": 102400,
+      "endMs": 103160
+    },
+    {
+      "raw": "on",
+      "beat": 5,
+      "startMs": 103160,
+      "endMs": 103340
+    },
+    {
+      "raw": "volrustomig,",
+      "beat": 5,
+      "startMs": 103340,
+      "endMs": 104490
+    },
+    {
+      "raw": "against",
+      "beat": 5,
+      "startMs": 104495,
+      "endMs": 104870
+    },
+    {
+      "raw": "3",
+      "beat": 5,
+      "startMs": 104870,
+      "endMs": 105100
+    },
+    {
+      "raw": "of",
+      "beat": 5,
+      "startMs": 105100,
+      "endMs": 105270
+    },
+    {
+      "raw": "10",
+      "beat": 5,
+      "startMs": 105270,
+      "endMs": 105800
+    },
+    {
+      "raw": "on",
+      "beat": 5,
+      "startMs": 105800,
+      "endMs": 106000
+    },
+    {
+      "raw": "Keytruda.",
+      "beat": 5,
+      "startMs": 106000,
+      "endMs": 107000
+    },
+    {
+      "raw": "Everyone",
+      "beat": 5,
+      "startMs": 107093,
+      "endMs": 107710
+    },
+    {
+      "raw": "also",
+      "beat": 5,
+      "startMs": 107710,
+      "endMs": 108060
+    },
+    {
+      "raw": "got",
+      "beat": 5,
+      "startMs": 108060,
+      "endMs": 108320
+    },
+    {
+      "raw": "chemotherapy.",
+      "beat": 5,
+      "startMs": 108320,
+      "endMs": 109680
+    },
+    {
+      "raw": "But",
+      "beat": 6,
+      "startMs": 109680,
+      "endMs": 109880
+    },
+    {
+      "raw": "that",
+      "beat": 6,
+      "startMs": 109880,
+      "endMs": 110150
+    },
+    {
+      "raw": "was",
+      "beat": 6,
+      "startMs": 110150,
+      "endMs": 110350
+    },
+    {
+      "raw": "a",
+      "beat": 6,
+      "startMs": 110350,
+      "endMs": 110410
+    },
+    {
+      "raw": "high",
+      "beat": 6,
+      "startMs": 110410,
+      "endMs": 110680
+    },
+    {
+      "raw": "dose,",
+      "beat": 6,
+      "startMs": 110680,
+      "endMs": 111240
+    },
+    {
+      "raw": "and",
+      "beat": 6,
+      "startMs": 111240,
+      "endMs": 111280
+    },
+    {
+      "raw": "14",
+      "beat": 6,
+      "startMs": 111280,
+      "endMs": 111730
+    },
+    {
+      "raw": "of",
+      "beat": 6,
+      "startMs": 111730,
+      "endMs": 111820
+    },
+    {
+      "raw": "the",
+      "beat": 6,
+      "startMs": 111820,
+      "endMs": 112020
+    },
+    {
+      "raw": "20",
+      "beat": 6,
+      "startMs": 112020,
+      "endMs": 112430
+    },
+    {
+      "raw": "patients",
+      "beat": 6,
+      "startMs": 112430,
+      "endMs": 113030
+    },
+    {
+      "raw": "given",
+      "beat": 6,
+      "startMs": 113030,
+      "endMs": 113320
+    },
+    {
+      "raw": "it",
+      "beat": 6,
+      "startMs": 113320,
+      "endMs": 113450
+    },
+    {
+      "raw": "stopped",
+      "beat": 6,
+      "startMs": 113450,
+      "endMs": 113930
+    },
+    {
+      "raw": "treatment.",
+      "beat": 6,
+      "startMs": 113930,
+      "endMs": 114880
+    },
+    {
+      "raw": "The",
+      "beat": 6,
+      "startMs": 114880,
+      "endMs": 115180
+    },
+    {
+      "raw": "late-stage",
+      "beat": 6,
+      "startMs": 115180,
+      "endMs": 116010
+    },
+    {
+      "raw": "lung",
+      "beat": 6,
+      "startMs": 116010,
+      "endMs": 116360
+    },
+    {
+      "raw": "trial",
+      "beat": 6,
+      "startMs": 116360,
+      "endMs": 116900
+    },
+    {
+      "raw": "used",
+      "beat": 6,
+      "startMs": 116900,
+      "endMs": 117150
+    },
+    {
+      "raw": "half",
+      "beat": 6,
+      "startMs": 117150,
+      "endMs": 117640
+    },
+    {
+      "raw": "that",
+      "beat": 6,
+      "startMs": 117640,
+      "endMs": 117850
+    },
+    {
+      "raw": "dose,",
+      "beat": 6,
+      "startMs": 117850,
+      "endMs": 118200
+    },
+    {
+      "raw": "in",
+      "beat": 6,
+      "startMs": 118200,
+      "endMs": 118430
+    },
+    {
+      "raw": "a",
+      "beat": 6,
+      "startMs": 118430,
+      "endMs": 118450
+    },
+    {
+      "raw": "study",
+      "beat": 6,
+      "startMs": 118450,
+      "endMs": 118890
+    },
+    {
+      "raw": "of",
+      "beat": 6,
+      "startMs": 118890,
+      "endMs": 119060
+    },
+    {
+      "raw": "895",
+      "beat": 6,
+      "startMs": 119060,
+      "endMs": 119850
+    },
+    {
+      "raw": "people.",
+      "beat": 6,
+      "startMs": 119850,
+      "endMs": 120760
+    },
+    {
+      "raw": "Our",
+      "beat": 7,
+      "startMs": 120760,
+      "endMs": 120990
+    },
+    {
+      "raw": "reading:",
+      "beat": 7,
+      "startMs": 120990,
+      "endMs": 121760
+    },
+    {
+      "raw": "5",
+      "beat": 7,
+      "startMs": 121760,
+      "endMs": 122010
+    },
+    {
+      "raw": "against",
+      "beat": 7,
+      "startMs": 122010,
+      "endMs": 122610
+    },
+    {
+      "raw": "3",
+      "beat": 7,
+      "startMs": 122610,
+      "endMs": 122860
+    },
+    {
+      "raw": "is",
+      "beat": 7,
+      "startMs": 122860,
+      "endMs": 123030
+    },
+    {
+      "raw": "a",
+      "beat": 7,
+      "startMs": 123030,
+      "endMs": 123110
+    },
+    {
+      "raw": "good",
+      "beat": 7,
+      "startMs": 123110,
+      "endMs": 123450
+    },
+    {
+      "raw": "reason",
+      "beat": 7,
+      "startMs": 123450,
+      "endMs": 123960
+    },
+    {
+      "raw": "to",
+      "beat": 7,
+      "startMs": 123960,
+      "endMs": 124130
+    },
+    {
+      "raw": "run",
+      "beat": 7,
+      "startMs": 124130,
+      "endMs": 124380
+    },
+    {
+      "raw": "a",
+      "beat": 7,
+      "startMs": 124380,
+      "endMs": 124460
+    },
+    {
+      "raw": "trial.",
+      "beat": 7,
+      "startMs": 124460,
+      "endMs": 125200
+    },
+    {
+      "raw": "It",
+      "beat": 7,
+      "startMs": 125200,
+      "endMs": 125360
+    },
+    {
+      "raw": "was",
+      "beat": 7,
+      "startMs": 125360,
+      "endMs": 125610
+    },
+    {
+      "raw": "never",
+      "beat": 7,
+      "startMs": 125610,
+      "endMs": 126020
+    },
+    {
+      "raw": "a",
+      "beat": 7,
+      "startMs": 126020,
+      "endMs": 126100
+    },
+    {
+      "raw": "good",
+      "beat": 7,
+      "startMs": 126100,
+      "endMs": 126430
+    },
+    {
+      "raw": "reason",
+      "beat": 7,
+      "startMs": 126430,
+      "endMs": 126940
+    },
+    {
+      "raw": "to",
+      "beat": 7,
+      "startMs": 126940,
+      "endMs": 127120
+    },
+    {
+      "raw": "expect",
+      "beat": 7,
+      "startMs": 127120,
+      "endMs": 127560
+    },
+    {
+      "raw": "a",
+      "beat": 7,
+      "startMs": 127560,
+      "endMs": 127607
+    },
+    {
+      "raw": "win.",
+      "beat": 7,
+      "startMs": 127607,
+      "endMs": 128200
+    },
+    {
+      "raw": "And",
+      "beat": 8,
+      "startMs": 128200,
+      "endMs": 128420
+    },
+    {
+      "raw": "the",
+      "beat": 8,
+      "startMs": 128420,
+      "endMs": 128640
+    },
+    {
+      "raw": "forecast",
+      "beat": 8,
+      "startMs": 128640,
+      "endMs": 129230
+    },
+    {
+      "raw": "didn't",
+      "beat": 8,
+      "startMs": 129230,
+      "endMs": 129660
+    },
+    {
+      "raw": "claim",
+      "beat": 8,
+      "startMs": 129660,
+      "endMs": 130030
+    },
+    {
+      "raw": "otherwise.",
+      "beat": 8,
+      "startMs": 130030,
+      "endMs": 130960
+    },
+    {
+      "raw": "A",
+      "beat": 8,
+      "startMs": 130976,
+      "endMs": 131030
+    },
+    {
+      "raw": "figure",
+      "beat": 8,
+      "startMs": 131030,
+      "endMs": 131450
+    },
+    {
+      "raw": "that",
+      "beat": 8,
+      "startMs": 131450,
+      "endMs": 131730
+    },
+    {
+      "raw": "isn't",
+      "beat": 8,
+      "startMs": 131730,
+      "endMs": 132080
+    },
+    {
+      "raw": "risk-adjusted",
+      "beat": 8,
+      "startMs": 132080,
+      "endMs": 132990
+    },
+    {
+      "raw": "tells",
+      "beat": 8,
+      "startMs": 132990,
+      "endMs": 133340
+    },
+    {
+      "raw": "you",
+      "beat": 8,
+      "startMs": 133340,
+      "endMs": 133540
+    },
+    {
+      "raw": "what",
+      "beat": 8,
+      "startMs": 133540,
+      "endMs": 133830
+    },
+    {
+      "raw": "a",
+      "beat": 8,
+      "startMs": 133830,
+      "endMs": 133900
+    },
+    {
+      "raw": "drug",
+      "beat": 8,
+      "startMs": 133900,
+      "endMs": 134200
+    },
+    {
+      "raw": "might",
+      "beat": 8,
+      "startMs": 134200,
+      "endMs": 134540
+    },
+    {
+      "raw": "earn",
+      "beat": 8,
+      "startMs": 134540,
+      "endMs": 134810
+    },
+    {
+      "raw": "if",
+      "beat": 8,
+      "startMs": 134810,
+      "endMs": 134950
+    },
+    {
+      "raw": "things",
+      "beat": 8,
+      "startMs": 134950,
+      "endMs": 135370
+    },
+    {
+      "raw": "go",
+      "beat": 8,
+      "startMs": 135370,
+      "endMs": 135510
+    },
+    {
+      "raw": "right.",
+      "beat": 8,
+      "startMs": 135510,
+      "endMs": 136120
+    },
+    {
+      "raw": "It",
+      "beat": 8,
+      "startMs": 136120,
+      "endMs": 136230
+    },
+    {
+      "raw": "leaves",
+      "beat": 8,
+      "startMs": 136230,
+      "endMs": 136560
+    },
+    {
+      "raw": "out",
+      "beat": 8,
+      "startMs": 136560,
+      "endMs": 136730
+    },
+    {
+      "raw": "the",
+      "beat": 8,
+      "startMs": 136730,
+      "endMs": 136900
+    },
+    {
+      "raw": "chance",
+      "beat": 8,
+      "startMs": 136900,
+      "endMs": 137230
+    },
+    {
+      "raw": "that",
+      "beat": 8,
+      "startMs": 137230,
+      "endMs": 137450
+    },
+    {
+      "raw": "they",
+      "beat": 8,
+      "startMs": 137450,
+      "endMs": 137670
+    },
+    {
+      "raw": "don't.",
+      "beat": 8,
+      "startMs": 137670,
+      "endMs": 138160
+    },
+    {
+      "raw": "This",
+      "beat": 8,
+      "startMs": 138165,
+      "endMs": 138510
+    },
+    {
+      "raw": "one",
+      "beat": 8,
+      "startMs": 138510,
+      "endMs": 138770
+    },
+    {
+      "raw": "dated",
+      "beat": 8,
+      "startMs": 138770,
+      "endMs": 139210
+    },
+    {
+      "raw": "from",
+      "beat": 8,
+      "startMs": 139210,
+      "endMs": 139590
+    },
+    {
+      "raw": "May",
+      "beat": 8,
+      "startMs": 139590,
+      "endMs": 139820
+    },
+    {
+      "raw": "2024.",
+      "beat": 8,
+      "startMs": 139820,
+      "endMs": 141160
+    },
+    {
+      "raw": "In",
+      "beat": 8,
+      "startMs": 141160,
+      "endMs": 141290
+    },
+    {
+      "raw": "September",
+      "beat": 8,
+      "startMs": 141290,
+      "endMs": 142020
+    },
+    {
+      "raw": "it",
+      "beat": 8,
+      "startMs": 142020,
+      "endMs": 142150
+    },
+    {
+      "raw": "was",
+      "beat": 8,
+      "startMs": 142150,
+      "endMs": 142350
+    },
+    {
+      "raw": "cut",
+      "beat": 8,
+      "startMs": 142350,
+      "endMs": 142550
+    },
+    {
+      "raw": "to",
+      "beat": 8,
+      "startMs": 142550,
+      "endMs": 142680
+    },
+    {
+      "raw": "between",
+      "beat": 8,
+      "startMs": 142680,
+      "endMs": 143140
+    },
+    {
+      "raw": "3",
+      "beat": 8,
+      "startMs": 143140,
+      "endMs": 143410
+    },
+    {
+      "raw": "and",
+      "beat": 8,
+      "startMs": 143410,
+      "endMs": 143610
+    },
+    {
+      "raw": "5",
+      "beat": 8,
+      "startMs": 143610,
+      "endMs": 143870
+    },
+    {
+      "raw": "billion.",
+      "beat": 8,
+      "startMs": 143870,
+      "endMs": 144600
+    },
+    {
+      "raw": "Three",
+      "beat": 8,
+      "startMs": 145080,
+      "endMs": 145150
+    },
+    {
+      "raw": "months",
+      "beat": 8,
+      "startMs": 145270,
+      "endMs": 145270
+    },
+    {
+      "raw": "later,",
+      "beat": 8,
+      "startMs": 145560,
+      "endMs": 145760
+    },
+    {
+      "raw": "the",
+      "beat": 8,
+      "startMs": 146285,
+      "endMs": 146290
+    },
+    {
+      "raw": "drug",
+      "beat": 8,
+      "startMs": 146430,
+      "endMs": 146570
+    },
+    {
+      "raw": "was",
+      "beat": 8,
+      "startMs": 146720,
+      "endMs": 146900
+    },
+    {
+      "raw": "gone.",
+      "beat": 8,
+      "startMs": 146900,
+      "endMs": 147800
+    },
+    {
+      "raw": "So",
+      "beat": 8,
+      "startMs": 147800,
+      "endMs": 147920
+    },
+    {
+      "raw": "when",
+      "beat": 8,
+      "startMs": 147940,
+      "endMs": 148150
+    },
+    {
+      "raw": "you",
+      "beat": 8,
+      "startMs": 148170,
+      "endMs": 148330
+    },
+    {
+      "raw": "see",
+      "beat": 8,
+      "startMs": 148360,
+      "endMs": 148570
+    },
+    {
+      "raw": "a",
+      "beat": 8,
+      "startMs": 148570,
+      "endMs": 148570
+    },
+    {
+      "raw": "peak",
+      "beat": 8,
+      "startMs": 148660,
+      "endMs": 148800
+    },
+    {
+      "raw": "sales",
+      "beat": 8,
+      "startMs": 148840,
+      "endMs": 149090
+    },
+    {
+      "raw": "number,",
+      "beat": 8,
+      "startMs": 149180,
+      "endMs": 149520
+    },
+    {
+      "raw": "ask",
+      "beat": 8,
+      "startMs": 149520,
+      "endMs": 150210
+    },
+    {
+      "raw": "for",
+      "beat": 8,
+      "startMs": 150210,
+      "endMs": 150340
+    },
+    {
+      "raw": "its",
+      "beat": 8,
+      "startMs": 150340,
+      "endMs": 150520
+    },
+    {
+      "raw": "partner:",
+      "beat": 8,
+      "startMs": 150520,
+      "endMs": 151470
+    },
+    {
+      "raw": "the",
+      "beat": 8,
+      "startMs": 151471,
+      "endMs": 151540
+    },
+    {
+      "raw": "odds",
+      "beat": 8,
+      "startMs": 151540,
+      "endMs": 151980
+    },
+    {
+      "raw": "of",
+      "beat": 8,
+      "startMs": 151980,
+      "endMs": 152050
+    },
+    {
+      "raw": "getting",
+      "beat": 8,
+      "startMs": 152050,
+      "endMs": 152400
+    },
+    {
+      "raw": "there.",
+      "beat": 8,
+      "startMs": 152400,
+      "endMs": 152620
+    },
+    {
+      "raw": "That",
+      "beat": 8,
+      "startMs": 153250,
+      "endMs": 153250
+    },
+    {
+      "raw": "slide",
+      "beat": 8,
+      "startMs": 153440,
+      "endMs": 153440
+    },
+    {
+      "raw": "didn't",
+      "beat": 8,
+      "startMs": 153720,
+      "endMs": 153880
+    },
+    {
+      "raw": "give",
+      "beat": 8,
+      "startMs": 154000,
+      "endMs": 154190
+    },
+    {
+      "raw": "any.",
+      "beat": 8,
+      "startMs": 154230,
+      "endMs": 155030
+    },
+    {
+      "raw": "None",
+      "beat": 9,
+      "startMs": 155084,
+      "endMs": 155084
+    },
+    {
+      "raw": "of",
+      "beat": 9,
+      "startMs": 155280,
+      "endMs": 155280
+    },
+    {
+      "raw": "this",
+      "beat": 9,
+      "startMs": 155440,
+      "endMs": 155460
+    },
+    {
+      "raw": "proves",
+      "beat": 9,
+      "startMs": 155770,
+      "endMs": 155920
+    },
+    {
+      "raw": "the",
+      "beat": 9,
+      "startMs": 156260,
+      "endMs": 156260
+    },
+    {
+      "raw": "idea",
+      "beat": 9,
+      "startMs": 156500,
+      "endMs": 156500
+    },
+    {
+      "raw": "is",
+      "beat": 9,
+      "startMs": 156830,
+      "endMs": 156830
+    },
+    {
+      "raw": "dead.",
+      "beat": 9,
+      "startMs": 156990,
+      "endMs": 156990
+    },
+    {
+      "raw": "Akeso's",
+      "beat": 9,
+      "startMs": 157500,
+      "endMs": 157950
+    },
+    {
+      "raw": "cadonilimab",
+      "beat": 9,
+      "startMs": 157950,
+      "endMs": 158870
+    },
+    {
+      "raw": "hits",
+      "beat": 9,
+      "startMs": 158870,
+      "endMs": 159190
+    },
+    {
+      "raw": "the",
+      "beat": 9,
+      "startMs": 159190,
+      "endMs": 159430
+    },
+    {
+      "raw": "same",
+      "beat": 9,
+      "startMs": 159430,
+      "endMs": 159790
+    },
+    {
+      "raw": "two",
+      "beat": 9,
+      "startMs": 159790,
+      "endMs": 159990
+    },
+    {
+      "raw": "targets,",
+      "beat": 9,
+      "startMs": 159990,
+      "endMs": 160800
+    },
+    {
+      "raw": "and",
+      "beat": 9,
+      "startMs": 160800,
+      "endMs": 160940
+    },
+    {
+      "raw": "it",
+      "beat": 9,
+      "startMs": 160940,
+      "endMs": 161100
+    },
+    {
+      "raw": "has",
+      "beat": 9,
+      "startMs": 161100,
+      "endMs": 161360
+    },
+    {
+      "raw": "three",
+      "beat": 9,
+      "startMs": 161360,
+      "endMs": 161770
+    },
+    {
+      "raw": "approved",
+      "beat": 9,
+      "startMs": 161770,
+      "endMs": 162200
+    },
+    {
+      "raw": "uses",
+      "beat": 9,
+      "startMs": 162200,
+      "endMs": 162500
+    },
+    {
+      "raw": "in",
+      "beat": 9,
+      "startMs": 162500,
+      "endMs": 162590
+    },
+    {
+      "raw": "China.",
+      "beat": 9,
+      "startMs": 162620,
+      "endMs": 162700
+    },
+    {
+      "raw": "AstraZeneca",
+      "beat": 10,
+      "startMs": 163400,
+      "endMs": 163620
+    },
+    {
+      "raw": "also",
+      "beat": 10,
+      "startMs": 164270,
+      "endMs": 164270
+    },
+    {
+      "raw": "has",
+      "beat": 10,
+      "startMs": 164460,
+      "endMs": 164460
+    },
+    {
+      "raw": "another",
+      "beat": 10,
+      "startMs": 164620,
+      "endMs": 164710
+    },
+    {
+      "raw": "two-in-one",
+      "beat": 10,
+      "startMs": 165100,
+      "endMs": 165560
+    },
+    {
+      "raw": "antibody,",
+      "beat": 10,
+      "startMs": 165660,
+      "endMs": 166290
+    },
+    {
+      "raw": "rilvegostomig,",
+      "beat": 10,
+      "startMs": 166600,
+      "endMs": 168070
+    },
+    {
+      "raw": "which",
+      "beat": 10,
+      "startMs": 168073,
+      "endMs": 168180
+    },
+    {
+      "raw": "swaps",
+      "beat": 10,
+      "startMs": 168180,
+      "endMs": 168570
+    },
+    {
+      "raw": "CTLA-4",
+      "beat": 10,
+      "startMs": 168570,
+      "endMs": 169620
+    },
+    {
+      "raw": "for",
+      "beat": 10,
+      "startMs": 169620,
+      "endMs": 169880
+    },
+    {
+      "raw": "a",
+      "beat": 10,
+      "startMs": 169880,
+      "endMs": 169920
+    },
+    {
+      "raw": "target",
+      "beat": 10,
+      "startMs": 169920,
+      "endMs": 170280
+    },
+    {
+      "raw": "called",
+      "beat": 10,
+      "startMs": 170280,
+      "endMs": 170700
+    },
+    {
+      "raw": "TIGIT.",
+      "beat": 10,
+      "startMs": 170870,
+      "endMs": 171240
+    },
+    {
+      "raw": "In",
+      "beat": 10,
+      "startMs": 171800,
+      "endMs": 171800
+    },
+    {
+      "raw": "October",
+      "beat": 10,
+      "startMs": 172050,
+      "endMs": 172140
+    },
+    {
+      "raw": "it",
+      "beat": 10,
+      "startMs": 172140,
+      "endMs": 172320
+    },
+    {
+      "raw": "was",
+      "beat": 10,
+      "startMs": 172320,
+      "endMs": 172580
+    },
+    {
+      "raw": "still",
+      "beat": 10,
+      "startMs": 172580,
+      "endMs": 172880
+    },
+    {
+      "raw": "in",
+      "beat": 10,
+      "startMs": 172880,
+      "endMs": 173030
+    },
+    {
+      "raw": "the",
+      "beat": 10,
+      "startMs": 173030,
+      "endMs": 173250
+    },
+    {
+      "raw": "tier",
+      "beat": 10,
+      "startMs": 173250,
+      "endMs": 173550
+    },
+    {
+      "raw": "above",
+      "beat": 10,
+      "startMs": 173550,
+      "endMs": 173930
+    },
+    {
+      "raw": "$5",
+      "beat": 10,
+      "startMs": 173930,
+      "endMs": 174280
+    },
+    {
+      "raw": "billion,",
+      "beat": 10,
+      "startMs": 174280,
+      "endMs": 174880
+    },
+    {
+      "raw": "with",
+      "beat": 10,
+      "startMs": 174880,
+      "endMs": 175180
+    },
+    {
+      "raw": "the",
+      "beat": 10,
+      "startMs": 175180,
+      "endMs": 175550
+    },
+    {
+      "raw": "same",
+      "beat": 10,
+      "startMs": 175551,
+      "endMs": 175700
+    },
+    {
+      "raw": "small",
+      "beat": 10,
+      "startMs": 175700,
+      "endMs": 176070
+    },
+    {
+      "raw": "print.",
+      "beat": 10,
+      "startMs": 176070,
+      "endMs": 176760
+    },
+    {
+      "raw": "Late-stage",
+      "beat": 10,
+      "startMs": 177300,
+      "endMs": 177550
+    },
+    {
+      "raw": "data",
+      "beat": 10,
+      "startMs": 177800,
+      "endMs": 177850
+    },
+    {
+      "raw": "in",
+      "beat": 10,
+      "startMs": 178010,
+      "endMs": 178010
+    },
+    {
+      "raw": "bile",
+      "beat": 10,
+      "startMs": 178130,
+      "endMs": 178280
+    },
+    {
+      "raw": "duct",
+      "beat": 10,
+      "startMs": 178380,
+      "endMs": 178590
+    },
+    {
+      "raw": "cancer",
+      "beat": 10,
+      "startMs": 178590,
+      "endMs": 179050
+    },
+    {
+      "raw": "is",
+      "beat": 10,
+      "startMs": 179050,
+      "endMs": 179200
+    },
+    {
+      "raw": "expected",
+      "beat": 10,
+      "startMs": 179200,
+      "endMs": 179840
+    },
+    {
+      "raw": "in",
+      "beat": 10,
+      "startMs": 179840,
+      "endMs": 180030
+    },
+    {
+      "raw": "the",
+      "beat": 10,
+      "startMs": 180030,
+      "endMs": 180200
+    },
+    {
+      "raw": "second",
+      "beat": 10,
+      "startMs": 180200,
+      "endMs": 180660
+    },
+    {
+      "raw": "half",
+      "beat": 10,
+      "startMs": 180660,
+      "endMs": 180970
+    },
+    {
+      "raw": "of",
+      "beat": 10,
+      "startMs": 180970,
+      "endMs": 181200
+    },
+    {
+      "raw": "2027.",
+      "beat": 10,
+      "startMs": 181200,
+      "endMs": 182550
+    },
+    {
+      "raw": "And",
+      "beat": 10,
+      "startMs": 182762,
+      "endMs": 182762
+    },
+    {
+      "raw": "the",
+      "beat": 10,
+      "startMs": 182880,
+      "endMs": 182880
+    },
+    {
+      "raw": "volrustomig",
+      "beat": 10,
+      "startMs": 183030,
+      "endMs": 183450
+    },
+    {
+      "raw": "results",
+      "beat": 10,
+      "startMs": 183800,
+      "endMs": 183870
+    },
+    {
+      "raw": "themselves?",
+      "beat": 10,
+      "startMs": 184200,
+      "endMs": 184760
+    },
+    {
+      "raw": "AstraZeneca",
+      "beat": 10,
+      "startMs": 185300,
+      "endMs": 185550
+    },
+    {
+      "raw": "says",
+      "beat": 10,
+      "startMs": 186040,
+      "endMs": 186040
+    },
+    {
+      "raw": "it",
+      "beat": 10,
+      "startMs": 186290,
+      "endMs": 186290
+    },
+    {
+      "raw": "will",
+      "beat": 10,
+      "startMs": 186420,
+      "endMs": 186420
+    },
+    {
+      "raw": "share",
+      "beat": 10,
+      "startMs": 186600,
+      "endMs": 186600
+    },
+    {
+      "raw": "them,",
+      "beat": 10,
+      "startMs": 186900,
+      "endMs": 187040
+    },
+    {
+      "raw": "but",
+      "beat": 10,
+      "startMs": 187393,
+      "endMs": 187393
+    },
+    {
+      "raw": "gives",
+      "beat": 10,
+      "startMs": 187580,
+      "endMs": 187630
+    },
+    {
+      "raw": "no",
+      "beat": 10,
+      "startMs": 187870,
+      "endMs": 187870
+    },
+    {
+      "raw": "date.",
+      "beat": 10,
+      "startMs": 188040,
+      "endMs": 188300
+    },
+    {
+      "raw": "If",
+      "beat": 11,
+      "startMs": 188950,
+      "endMs": 188950
+    },
+    {
+      "raw": "you'd",
+      "beat": 11,
+      "startMs": 189060,
+      "endMs": 189060
+    },
+    {
+      "raw": "like",
+      "beat": 11,
+      "startMs": 189160,
+      "endMs": 189160
+    },
+    {
+      "raw": "someone",
+      "beat": 11,
+      "startMs": 189350,
+      "endMs": 189410
+    },
+    {
+      "raw": "to",
+      "beat": 11,
+      "startMs": 189620,
+      "endMs": 189620
+    },
+    {
+      "raw": "read",
+      "beat": 11,
+      "startMs": 189770,
+      "endMs": 189770
+    },
+    {
+      "raw": "the",
+      "beat": 11,
+      "startMs": 189960,
+      "endMs": 189960
+    },
+    {
+      "raw": "footnotes",
+      "beat": 11,
+      "startMs": 190100,
+      "endMs": 190510
+    },
+    {
+      "raw": "for",
+      "beat": 11,
+      "startMs": 190510,
+      "endMs": 190690
+    },
+    {
+      "raw": "you,",
+      "beat": 11,
+      "startMs": 190690,
+      "endMs": 191060
+    },
+    {
+      "raw": "The",
+      "beat": 11,
+      "startMs": 191060,
+      "endMs": 191390
+    },
+    {
+      "raw": "Catalyst",
+      "beat": 11,
+      "startMs": 191392,
+      "endMs": 191830
+    },
+    {
+      "raw": "Brief",
+      "beat": 11,
+      "startMs": 191830,
+      "endMs": 192200
+    },
+    {
+      "raw": "does",
+      "beat": 11,
+      "startMs": 192200,
+      "endMs": 192510
+    },
+    {
+      "raw": "it",
+      "beat": 11,
+      "startMs": 192510,
+      "endMs": 192680
+    },
+    {
+      "raw": "every",
+      "beat": 11,
+      "startMs": 192680,
+      "endMs": 193040
+    },
+    {
+      "raw": "week,",
+      "beat": 11,
+      "startMs": 193040,
+      "endMs": 193500
+    },
+    {
+      "raw": "by",
+      "beat": 11,
+      "startMs": 193500,
+      "endMs": 193500
+    },
+    {
+      "raw": "email,",
+      "beat": 11,
+      "startMs": 193680,
+      "endMs": 193880
+    },
+    {
+      "raw": "for",
+      "beat": 11,
+      "startMs": 193880,
+      "endMs": 194100
+    },
+    {
+      "raw": "free.",
+      "beat": 11,
+      "startMs": 194100,
+      "endMs": 194680
+    },
+    {
+      "raw": "The",
+      "beat": 11,
+      "startMs": 194680,
+      "endMs": 195180
+    },
+    {
+      "raw": "sign-up",
+      "beat": 11,
+      "startMs": 195237,
+      "endMs": 195390
+    },
+    {
+      "raw": "is",
+      "beat": 11,
+      "startMs": 195390,
+      "endMs": 195530
+    },
+    {
+      "raw": "linked",
+      "beat": 11,
+      "startMs": 195530,
+      "endMs": 195950
+    },
+    {
+      "raw": "under",
+      "beat": 11,
+      "startMs": 195950,
+      "endMs": 196370
+    },
+    {
+      "raw": "this",
+      "beat": 11,
+      "startMs": 196370,
+      "endMs": 196610
+    },
+    {
+      "raw": "video.",
+      "beat": 11,
+      "startMs": 196610,
+      "endMs": 197040
+    },
+    {
+      "raw": "Signal",
+      "beat": 12,
+      "startMs": 197040,
+      "endMs": 198110
+    },
+    {
+      "raw": "over",
+      "beat": 12,
+      "startMs": 198110,
+      "endMs": 198810
+    },
+    {
+      "raw": "noise.",
+      "beat": 12,
+      "startMs": 198810,
+      "endMs": 199720
+    }
+  ],
+  "captions": [
+    {
+      "text": "Take a $5 billion sales forecast.",
+      "startMs": 70,
+      "endMs": 2957
+    },
+    {
+      "text": "Now read the small print under it: not adjusted for risk.",
+      "startMs": 2957,
+      "endMs": 7805
+    },
+    {
+      "text": "For one cancer drug, that phrase turned out",
+      "startMs": 7805,
+      "endMs": 10200
+    },
+    {
+      "text": "to matter more than the number.",
+      "startMs": 10200,
+      "endMs": 12273
+    },
+    {
+      "text": "The drug is volrustomig.",
+      "startMs": 12273,
+      "endMs": 14677
+    },
+    {
+      "text": "In July, AstraZeneca's slides still had it",
+      "startMs": 14677,
+      "endMs": 17650
+    },
+    {
+      "text": "in the top tier, above $5 billion a year at its peak.",
+      "startMs": 17650,
+      "endMs": 21886
+    },
+    {
+      "text": "On December 22nd, the company closed the whole program.",
+      "startMs": 21886,
+      "endMs": 26046
+    },
+    {
+      "text": "Volrustomig is one antibody built to do two jobs.",
+      "startMs": 26046,
+      "endMs": 29990
+    },
+    {
+      "text": "It blocks PD-1 and CTLA-4, two brakes on the",
+      "startMs": 29990,
+      "endMs": 34240
+    },
+    {
+      "text": "immune system's T cells.",
+      "startMs": 34240,
+      "endMs": 36207
+    },
+    {
+      "text": "Doctors already use drugs against both.",
+      "startMs": 36207,
+      "endMs": 38912
+    },
+    {
+      "text": "But at higher doses, blocking CTLA-4 can be",
+      "startMs": 38912,
+      "endMs": 42230
+    },
+    {
+      "text": "hard on patients.",
+      "startMs": 42230,
+      "endMs": 43648
+    },
+    {
+      "text": "The hope was to push harder on it, with side",
+      "startMs": 43648,
+      "endMs": 45980
+    },
+    {
+      "text": "effects people could live with.",
+      "startMs": 45980,
+      "endMs": 47886
+    },
+    {
+      "text": "Four late-stage trials followed.",
+      "startMs": 47886,
+      "endMs": 50594
+    },
+    {
+      "text": "Lung cancer fell first.",
+      "startMs": 50594,
+      "endMs": 52720
+    },
+    {
+      "text": "In August, an independent committee looked",
+      "startMs": 52720,
+      "endMs": 54870
+    },
+    {
+      "text": "at patients whose tumors lacked a marker called PD-L1.",
+      "startMs": 54870,
+      "endMs": 59000
+    },
+    {
+      "text": "It judged that volrustomig plus chemotherapy",
+      "startMs": 59000,
+      "endMs": 61920
+    },
+    {
+      "text": "was unlikely to beat Keytruda plus chemotherapy,",
+      "startMs": 61920,
+      "endMs": 65159
+    },
+    {
+      "text": "either at holding off the cancer or at extending life.",
+      "startMs": 65159,
+      "endMs": 69220
+    },
+    {
+      "text": "Next came head and neck cancer.",
+      "startMs": 69220,
+      "endMs": 71277
+    },
+    {
+      "text": "Here there was no rival drug to beat.",
+      "startMs": 71277,
+      "endMs": 74360
+    },
+    {
+      "text": "After chemoradiation, patients got either",
+      "startMs": 74360,
+      "endMs": 77130
+    },
+    {
+      "text": "volrustomig or observation.",
+      "startMs": 77130,
+      "endMs": 79180
+    },
+    {
+      "text": "AstraZeneca says a planned futility check",
+      "startMs": 79180,
+      "endMs": 81630
+    },
+    {
+      "text": "in that trial helped decide the program's fate.",
+      "startMs": 81630,
+      "endMs": 84760
+    },
+    {
+      "text": "It hasn't said what the check found.",
+      "startMs": 84760,
+      "endMs": 87040
+    },
+    {
+      "text": "The cervical cancer and mesothelioma trials",
+      "startMs": 87040,
+      "endMs": 89740
+    },
+    {
+      "text": "are ending too.",
+      "startMs": 89740,
+      "endMs": 90936
+    },
+    {
+      "text": "Go back to 2022, and you can see both the",
+      "startMs": 90936,
+      "endMs": 94050
+    },
+    {
+      "text": "promise and the problem.",
+      "startMs": 94050,
+      "endMs": 95960
+    },
+    {
+      "text": "In a small lung cancer study, reported by",
+      "startMs": 95960,
+      "endMs": 98510
+    },
+    {
+      "text": "OncLive, tumors responded in 5 of 9 PD-L1-negative",
+      "startMs": 98510,
+      "endMs": 102400
+    },
+    {
+      "text": "patients on volrustomig, against 3 of 10 on Keytruda.",
+      "startMs": 102400,
+      "endMs": 107093
+    },
+    {
+      "text": "Everyone also got chemotherapy.",
+      "startMs": 107093,
+      "endMs": 109680
+    },
+    {
+      "text": "But that was a high dose, and 14 of the 20",
+      "startMs": 109680,
+      "endMs": 112430
+    },
+    {
+      "text": "patients given it stopped treatment.",
+      "startMs": 112430,
+      "endMs": 114880
+    },
+    {
+      "text": "The late-stage lung trial used half that dose,",
+      "startMs": 114880,
+      "endMs": 118200
+    },
+    {
+      "text": "in a study of 895 people.",
+      "startMs": 118200,
+      "endMs": 120760
+    },
+    {
+      "text": "Our reading: 5 against 3 is a good reason",
+      "startMs": 120760,
+      "endMs": 123960
+    },
+    {
+      "text": "to run a trial.",
+      "startMs": 123960,
+      "endMs": 125200
+    },
+    {
+      "text": "It was never a good reason to expect a win.",
+      "startMs": 125200,
+      "endMs": 128200
+    },
+    {
+      "text": "And the forecast didn't claim otherwise.",
+      "startMs": 128200,
+      "endMs": 130976
+    },
+    {
+      "text": "A figure that isn't risk-adjusted tells you",
+      "startMs": 130976,
+      "endMs": 133540
+    },
+    {
+      "text": "what a drug might earn if things go right.",
+      "startMs": 133540,
+      "endMs": 136120
+    },
+    {
+      "text": "It leaves out the chance that they don't.",
+      "startMs": 136120,
+      "endMs": 138165
+    },
+    {
+      "text": "This one dated from May 2024.",
+      "startMs": 138165,
+      "endMs": 141160
+    },
+    {
+      "text": "In September it was cut to between 3 and 5 billion.",
+      "startMs": 141160,
+      "endMs": 145080
+    },
+    {
+      "text": "Three months later, the drug was gone.",
+      "startMs": 145080,
+      "endMs": 147800
+    },
+    {
+      "text": "So when you see a peak sales number, ask for",
+      "startMs": 147800,
+      "endMs": 150340
+    },
+    {
+      "text": "its partner: the odds of getting there.",
+      "startMs": 150340,
+      "endMs": 153250
+    },
+    {
+      "text": "That slide didn't give any.",
+      "startMs": 153250,
+      "endMs": 155084
+    },
+    {
+      "text": "None of this proves the idea is dead.",
+      "startMs": 155084,
+      "endMs": 157500
+    },
+    {
+      "text": "Akeso's cadonilimab hits the same two targets,",
+      "startMs": 157500,
+      "endMs": 160800
+    },
+    {
+      "text": "and it has three approved uses in China.",
+      "startMs": 160800,
+      "endMs": 163400
+    },
+    {
+      "text": "AstraZeneca also has another two-in-one antibody,",
+      "startMs": 163400,
+      "endMs": 166600
+    },
+    {
+      "text": "rilvegostomig, which swaps CTLA-4 for a target",
+      "startMs": 166600,
+      "endMs": 170280
+    },
+    {
+      "text": "called TIGIT.",
+      "startMs": 170280,
+      "endMs": 171800
+    },
+    {
+      "text": "In October it was still in the tier above",
+      "startMs": 171800,
+      "endMs": 173930
+    },
+    {
+      "text": "$5 billion, with the same small print.",
+      "startMs": 173930,
+      "endMs": 177300
+    },
+    {
+      "text": "Late-stage data in bile duct cancer is expected",
+      "startMs": 177300,
+      "endMs": 179840
+    },
+    {
+      "text": "in the second half of 2027.",
+      "startMs": 179840,
+      "endMs": 182762
+    },
+    {
+      "text": "And the volrustomig results themselves?",
+      "startMs": 182762,
+      "endMs": 185300
+    },
+    {
+      "text": "AstraZeneca says it will share them, but gives no date.",
+      "startMs": 185300,
+      "endMs": 188950
+    },
+    {
+      "text": "If you'd like someone to read the footnotes",
+      "startMs": 188950,
+      "endMs": 190510
+    },
+    {
+      "text": "for you, The Catalyst Brief does it every",
+      "startMs": 190510,
+      "endMs": 193040
+    },
+    {
+      "text": "week, by email, for free.",
+      "startMs": 193040,
+      "endMs": 194680
+    },
+    {
+      "text": "The sign-up is linked under this video.",
+      "startMs": 194680,
+      "endMs": 197040
+    },
+    {
+      "text": "Signal over noise.",
+      "startMs": 197040,
+      "endMs": 200120
+    }
+  ]
+}
